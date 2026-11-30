@@ -1,6 +1,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![CI](https://github.com/freemkv/freemkv-i18n/actions/workflows/ci.yml/badge.svg)](https://github.com/freemkv/freemkv-i18n/actions/workflows/ci.yml)
 [![codecov](https://codecov.io/gh/freemkv/freemkv-i18n/branch/dev/graph/badge.svg)](https://codecov.io/gh/freemkv/freemkv-i18n)
+[![Translation status](https://hosted.weblate.org/widget/freemkv/svg-badge.svg)](https://hosted.weblate.org/engage/freemkv/)
 
 # freemkv-i18n
 
@@ -38,7 +39,13 @@ For each code, the bundled catalog is tried first, then these directories in ord
 3. `/usr/share/freemkv/locales/` (`%PROGRAMDATA%\freemkv\locales` on Windows)
 4. `locales/` in the working directory
 
+## Translating
+
+Translations are managed on [Weblate](https://hosted.weblate.org/engage/freemkv/). Sign in, pick a language and fix or finish its strings in the browser; Weblate opens a pull request against `dev` with the changes. Keep every `{placeholder}` exactly as it is in English: Weblate refuses a translation that drops or renames one.
+
 ## Adding a language
+
+You can start a new language on Weblate, or by hand:
 
 1. Copy `locales/en.json` to `locales/<code>.json`, for example `sw.json` or `pt-br.json`.
 2. Translate the values. Keep every key and every `{placeholder}` exactly as it is in English, and leave no value empty.
