@@ -1,0 +1,85 @@
+# yaml-language-server: $schema=https://modernci.dev/schema/ci.json
+# Imported from .github/workflows/ci.yml, .github/workflows/comment-guard.yml, .github/workflows/identity-guard.yml, .github/workflows/leak-guard.yml, .github/workflows/qa.yml by import-github-actions 0.0.0.
+# Would extend: pack/rust (check packs are not in the config yet; the flattened equivalent is below).
+# Scripts read GITHUB_* variables: needs env_compat: github.
+checks:
+  # from .github/workflows/ci.yml:38 (job resolve-msrv)
+  resolve-msrv:
+    run: "echo \"v=$(grep -m1 '^rust-version' Cargo.toml | sed -E 's/.*\\\"([^\\\"]+)\\\".*/\\1/')\" >> \"$GITHUB_OUTPUT\""
+  # from .github/workflows/ci.yml:55 (job changelog)
+  changelog:
+    run: |-
+      set -e
+      # Require a CHANGELOG entry for the crate version on main
+      set -euo pipefail
+      version=$(grep -m1 '^version = ' Cargo.toml | sed -E 's/.*"([^"]+)".*/\1/')
+      if grep -qE "^## \[${version}\]" CHANGELOG.md; then
+        echo "CHANGELOG.md has an entry for ${version}."
+        exit 0
+      fi
+      msg="CHANGELOG.md has no '## [${version}]' entry"
+      if [ "${GITHUB_REF_NAME:-}" = "main" ] || [ "${GITHUB_BASE_REF:-}" = "main" ]; then
+        echo "::error::${msg} — main requires a changelog entry for the released version."
+        exit 1
+      fi
+      echo "::warning::${msg} (allowed on ${GITHUB_REF_NAME:-unknown}; required before it can reach main)."
+  # from .github/workflows/ci.yml:76 (job lint)
+  # would extend: pack/rust (from dtolnay/rust-toolchain at line 85)
+  # would extend: pack/rust (build cache from Swatinem/rust-cache at line 92)
+  lint:
+    run: |-
+      set -e
+      cargo fmt --check
+      cargo +stable clippy --all-targets -- -D warnings
+    tools:
+      "rust": "stable"
+    needs: ["resolve-msrv"]
+  # from .github/workflows/ci.yml:98 (job test)
+  # would extend: pack/rust (build cache from Swatinem/rust-cache at line 106)
+  test:
+    run: "cargo test --tests"
+    needs: ["resolve-msrv"]
+  # from .github/workflows/ci.yml:111 (job deny)
+  # would extend: pack/rust (from dtolnay/rust-toolchain at line 116)
+  # NOT CONVERTED line 117: uses EmbarkStudios/cargo-deny-action@v2 (needs actions-compat)
+  deny:
+    run: "true"
+    tools:
+      "rust": "stable"
+  # from .github/workflows/ci.yml:137 (job error-code-drift)
+  error-code-drift:
+    run: |-
+      set -e
+      # Pick libfreemkv branch
+      ci/pick-libfreemkv-ref.sh
+      # Regenerate the error-code registry and fail on drift
+      ci/sync-error-codes.sh .libfreemkv-src/src/error.rs
+      git diff --exit-code -- src/error_codes.rs \
+        || { echo "::error::src/error_codes.rs is out of date with libfreemkv/src/error.rs. Run ci/sync-error-codes.sh and add an English string (in all 29 locales) for any new code."; exit 1; }
+  # from .github/workflows/ci.yml:164 (job freemkv-key-drift)
+  # would extend: pack/rust (build cache from Swatinem/rust-cache at line 199)
+  freemkv-key-drift:
+    run: |-
+      set -e
+      # Pick freemkv branch
+      want="${GITHUB_HEAD_REF:-$GITHUB_REF_NAME}"
+      if git ls-remote --exit-code --heads https://github.com/freemkv/freemkv.git "refs/heads/$want" >/dev/null 2>&1; then
+        ref="$want"
+      else
+        ref=dev
+      fi
+      echo "freemkv ref: $ref"
+      echo "ref=$ref" >> "$GITHUB_OUTPUT"
+      (
+      export FREEMKV_SRC=.freemkv-src/src
+      export FREEMKV_ENGINE_SRC=.freemkv-engine-src/src
+      cargo test --test freemkv_keys
+      )
+    needs: ["resolve-msrv"]
+  # from .github/workflows/ci.yml:213 (job coverage)
+  # would extend: pack/rust (build cache from Swatinem/rust-cache at line 222)
+  # NOT CONVERTED line 225: uses taiki-e/install-action@cargo-llvm-cov (needs actions-compat)
+  # NOT CONVERTED line 231: codecov/codecov-action (coverage upload; would be a compat step with required: false)
+  coverage:
+    run: "cargo llvm-cov --workspace --lcov --output-path lcov.info"
+    needs: ["resolve-msrv"]
