@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.8.12] — UNRELEASED
+
+### Changed
+
+- The README points translators to [Weblate](https://hosted.weblate.org/engage/freemkv/) (freemkv#109). No catalog changes.
+
 ## [1.8.11] — 2026-11-21
 
 ### Added
