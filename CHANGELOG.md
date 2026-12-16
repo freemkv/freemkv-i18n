@@ -6,6 +6,10 @@
 
 - The README points translators to [Weblate](https://hosted.weblate.org/engage/freemkv/) (freemkv#109). No catalog changes.
 
+### Fixed
+
+- The locked serde_json is 1.0.157, for RUSTSEC-2026-0649, -0650 and -0659.
+
 ## [1.8.11] — 2026-11-21
 
 ### Added
