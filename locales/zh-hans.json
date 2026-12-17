@@ -570,6 +570,7 @@
         "flag": {
             "title": "  -t, --title N       选择标题（从 1 起，可重复）。默认：主标题（标题 1）；用 -t all 选择每个标题。",
             "audio": "  -a, --audio LANGS   仅保留这些音频语言（名称或 ISO 代码，逗号分隔，不区分大小写），或 all/none。默认：全部保留。",
+            "default_audio_language": "      --default-audio-language de  MKV 中的默认输出音频轨道语言（默认：保留光盘自带的默认设置）",
             "presentation_language": "      --presentation-language de  优先选择该语言的影片版本（没有时保留主标题）",
             "subtitles": "  -s, --subtitles LANGS  仅保留这些字幕语言（名称或 ISO 代码，逗号分隔，不区分大小写），或 all/none。默认：全部保留。",
             "keydb": "      --keydb PATH    KEYDB.cfg 路径（本地密钥源）",
@@ -670,6 +671,8 @@
             "min_length": "最短标题长度（秒）：",
             "min_length_note": "较短的标题会从列表中隐藏 —— 大多是菜单和片头点缀。",
             "audio_langs": "首选音频语言：",
+            "default_audio_language": "默认输出音频：",
+            "default_audio_disc_default": "光盘默认",
             "sub_langs": "首选字幕语言：",
             "forced_sub_langs": "首选强制字幕语言：",
             "lang_prefs_note": "选择需要的语言。所有匹配的轨道都会被勾选；留空则全部保留。",

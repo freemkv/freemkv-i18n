@@ -570,6 +570,7 @@
         "flag": {
             "title": "  -t, --title N       타이틀 선택 (1부터 시작, 반복 가능). 기본값: 메인 타이틀(타이틀 1). 모든 타이틀은 -t all을 사용하세요.",
             "audio": "  -a, --audio LANGS   이 오디오 언어만 유지 (이름 또는 ISO 코드, 쉼표 구분, 대소문자 무시), 또는 all/none. 기본값: 모두 유지.",
+            "default_audio_language": "      --default-audio-language de  MKV의 기본 출력 오디오 트랙 언어 (기본값: 디스크 자체 기본값 유지)",
             "presentation_language": "      --presentation-language de  이 언어의 영화 버전을 우선 선택 (없으면 메인 타이틀 유지)",
             "subtitles": "  -s, --subtitles LANGS  이 자막 언어만 유지 (이름 또는 ISO 코드, 쉼표 구분, 대소문자 무시), 또는 all/none. 기본값: 모두 유지.",
             "keydb": "      --keydb PATH    KEYDB.cfg 경로 (로컬 키 소스)",
@@ -670,6 +671,8 @@
             "min_length": "최소 타이틀 길이 (초) :",
             "min_length_note": "이보다 짧은 타이틀은 목록에서 숨겨집니다 — 대부분 메뉴와 삽입 영상입니다.",
             "audio_langs": "선호하는 오디오 언어 :",
+            "default_audio_language": "기본 출력 오디오 :",
+            "default_audio_disc_default": "디스크 기본값",
             "sub_langs": "선호하는 자막 언어 :",
             "forced_sub_langs": "선호하는 강제 자막 언어 :",
             "lang_prefs_note": "원하는 언어를 선택하세요. 일치하는 모든 트랙이 선택됩니다. 비워 두면 모두 유지합니다.",

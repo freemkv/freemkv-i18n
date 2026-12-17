@@ -570,6 +570,7 @@
         "flag": {
             "title": "  -t, --title N       選擇標題（從 1 起算，可重複）。預設：主標題（標題 1）；使用 -t all 以擷取每個標題。",
             "audio": "  -a, --audio LANGS   僅保留這些音訊語言（名稱或 ISO 代碼，以逗號分隔，不分大小寫），或 all/none。預設：全部保留。",
+            "default_audio_language": "      --default-audio-language de  MKV 中的預設輸出音訊軌道語言（預設：保留光碟本身的預設設定）",
             "presentation_language": "      --presentation-language de  優先選擇該語言的影片版本（沒有時保留主標題）",
             "subtitles": "  -s, --subtitles LANGS  僅保留這些字幕語言（名稱或 ISO 代碼，以逗號分隔，不分大小寫），或 all/none。預設：全部保留。",
             "keydb": "      --keydb PATH    KEYDB.cfg 路徑（本機金鑰來源）",
@@ -670,6 +671,8 @@
             "min_length": "最短標題長度（秒）：",
             "min_length_note": "較短的標題會從清單中隱藏 — 多數為選單與過場。",
             "audio_langs": "首選音訊語言：",
+            "default_audio_language": "預設輸出音訊：",
+            "default_audio_disc_default": "光碟預設",
             "sub_langs": "首選字幕語言：",
             "forced_sub_langs": "首選強制字幕語言：",
             "lang_prefs_note": "選擇需要的語言。所有相符的軌道都會被勾選；留空則全部保留。",

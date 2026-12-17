@@ -570,6 +570,7 @@
         "flag": {
             "title": "  -t, --title N       Välj titel (1-baserad, upprepbar). Standard: huvudtiteln (titel 1); använd -t all för varje titel.",
             "audio": "  -a, --audio LANGS   Behåll endast dessa ljudspråk (namn eller ISO-koder, kommaseparerade, skiftlägesokänsliga), eller all/none. Standard: behåll alla.",
+            "default_audio_language": "      --default-audio-language de  Standardspråk för utdata-ljudspår i MKV (standard: behåll skivans egen standard)",
             "presentation_language": "      --presentation-language de  Föredra filmens version på det här språket (behåller huvudtiteln om det inte finns någon)",
             "subtitles": "  -s, --subtitles LANGS  Behåll endast dessa undertextspråk (namn eller ISO-koder, kommaseparerade, skiftlägesokänsliga), eller all/none. Standard: behåll alla.",
             "keydb": "      --keydb PATH    KEYDB.cfg-sökväg (lokal nyckelkälla)",
@@ -670,6 +671,8 @@
             "min_length": "Minsta titellängd (sekunder) :",
             "min_length_note": "Kortare titlar döljs från listan — de flesta är menyer och vinjetter.",
             "audio_langs": "Föredragna ljudspråk :",
+            "default_audio_language": "Standardljud för utdata :",
+            "default_audio_disc_default": "Skivans standard",
             "sub_langs": "Föredragna undertextspråk :",
             "forced_sub_langs": "Föredragna språk för tvingade undertexter :",
             "lang_prefs_note": "Välj de språk du vill ha. Alla matchande spår markeras; lämna tomt för att behålla alla.",

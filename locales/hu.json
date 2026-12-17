@@ -570,6 +570,7 @@
         "flag": {
             "title": "  -t, --title N       Cím kiválasztása (1-alapú, ismételhető). Alapértelmezés: a fő cím (1. cím); minden címhez használd a -t all kapcsolót.",
             "audio": "  -a, --audio LANGS   Csak ezeket a hangnyelveket tartsd meg (nevek vagy ISO-kódok, vesszővel elválasztva, kis- és nagybetűre érzéketlen), vagy all/none. Alapértelmezés: mind megtartva.",
+            "default_audio_language": "      --default-audio-language de  Alapértelmezett kimeneti hangsáv nyelve MKV-ban (alapértelmezés: a lemez saját alapértelmezésének megtartása)",
             "presentation_language": "      --presentation-language de  A film ilyen nyelvű változatának előnyben részesítése (ha nincs ilyen, a fő cím marad)",
             "subtitles": "  -s, --subtitles LANGS  Csak ezeket a feliratnyelveket tartsd meg (nevek vagy ISO-kódok, vesszővel elválasztva, kis- és nagybetűre érzéketlen), vagy all/none. Alapértelmezés: mind megtartva.",
             "keydb": "      --keydb PATH    KEYDB.cfg elérési út (helyi kulcsforrás)",
@@ -670,6 +671,8 @@
             "min_length": "Minimális címhossz (másodperc):",
             "min_length_note": "A rövidebb címek el vannak rejtve a listából — a legtöbb menü és rövid betét.",
             "audio_langs": "Előnyben részesített hangsávnyelvek:",
+            "default_audio_language": "Alapértelmezett kimeneti hang:",
+            "default_audio_disc_default": "Lemez alapértelmezése",
             "sub_langs": "Előnyben részesített feliratnyelvek:",
             "forced_sub_langs": "Előnyben részesített kényszerített feliratnyelvek:",
             "lang_prefs_note": "Válassza ki a kívánt nyelveket. Minden egyező sáv bejelölődik; hagyja üresen az összes megtartásához.",

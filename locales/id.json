@@ -570,6 +570,7 @@
         "flag": {
             "title": "  -t, --title N       Pilih judul (berbasis 1, dapat diulang). Default: judul utama (judul 1); gunakan -t all untuk setiap judul.",
             "audio": "  -a, --audio LANGS   Simpan hanya bahasa audio ini (nama atau kode ISO, dipisah koma, tidak peka huruf besar-kecil), atau all/none. Default: simpan semua.",
+            "default_audio_language": "      --default-audio-language de  Bahasa trek audio keluaran default dalam MKV (default: pertahankan default bawaan cakram)",
             "presentation_language": "      --presentation-language de  Utamakan versi film dalam bahasa ini (tetap memakai judul utama jika tidak ada)",
             "subtitles": "  -s, --subtitles LANGS  Simpan hanya bahasa subtitle ini (nama atau kode ISO, dipisah koma, tidak peka huruf besar-kecil), atau all/none. Default: simpan semua.",
             "keydb": "      --keydb PATH    Path KEYDB.cfg (sumber kunci lokal)",
@@ -670,6 +671,8 @@
             "min_length": "Durasi judul minimum (detik) :",
             "min_length_note": "Judul yang lebih pendek disembunyikan dari daftar — kebanyakan adalah menu dan sting.",
             "audio_langs": "Bahasa audio pilihan :",
+            "default_audio_language": "Audio keluaran default :",
+            "default_audio_disc_default": "Default cakram",
             "sub_langs": "Bahasa subtitle pilihan :",
             "forced_sub_langs": "Bahasa subtitle paksa pilihan :",
             "lang_prefs_note": "Pilih bahasa yang Anda inginkan. Setiap trek yang cocok akan dicentang; kosongkan untuk menyimpan semuanya.",

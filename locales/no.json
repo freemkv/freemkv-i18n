@@ -570,6 +570,7 @@
         "flag": {
             "title": "  -t, --title N       Velg tittel (1-basert, kan gjentas). Standard: hovedtittelen (tittel 1); bruk -t all for hver tittel.",
             "audio": "  -a, --audio LANGS   Behold kun disse lydspråkene (navn eller ISO-koder, kommaseparert, ikke versalfølsom), eller all/none. Standard: behold alle.",
+            "default_audio_language": "      --default-audio-language de  Standardspråk for lydspor i utdata-MKV (standard: behold platens egen standard)",
             "presentation_language": "      --presentation-language de  Foretrekk filmens versjon på dette språket (beholder hovedtittelen hvis det ikke finnes noen)",
             "subtitles": "  -s, --subtitles LANGS  Behold kun disse undertekstspråkene (navn eller ISO-koder, kommaseparert, ikke versalfølsom), eller all/none. Standard: behold alle.",
             "keydb": "      --keydb PATH    KEYDB.cfg-bane (lokal nøkkelkilde)",
@@ -670,6 +671,8 @@
             "min_length": "Minste tittellengde (sekunder):",
             "min_length_note": "Kortere titler skjules fra listen — de fleste er menyer og korte innslag.",
             "audio_langs": "Foretrukne lydspråk:",
+            "default_audio_language": "Standard utdatalyd:",
+            "default_audio_disc_default": "Platens standard",
             "sub_langs": "Foretrukne undertekstspråk:",
             "forced_sub_langs": "Foretrukne språk for tvungne undertekster:",
             "lang_prefs_note": "Velg språkene du vil ha. Alle samsvarende spor merkes; la stå tomt for å beholde alle.",

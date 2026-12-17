@@ -538,6 +538,7 @@
         "flag": {
             "title": "  -t, --title N       Titel auswählen (1-basiert, wiederholbar). Standard: der Hauptfilm (Titel 1); -t all für alle Titel.",
             "audio": "  -a, --audio SPR     Nur diese Audiosprachen behalten (Namen oder ISO-Codes, kommagetrennt, Groß-/Kleinschreibung egal), oder all/none. Standard: alle behalten.",
+            "default_audio_language": "      --default-audio-language de  Sprache der Standard-Ausgabeaudiospur in MKV (Standard: den Standard der Disc beibehalten)",
             "presentation_language": "      --presentation-language de  Die Fassung des Films in dieser Sprache bevorzugen (behält den Hauptfilm, wenn es keine gibt)",
             "subtitles": "  -s, --subtitles SPR    Nur diese Untertitelsprachen behalten (Namen oder ISO-Codes, kommagetrennt, Groß-/Kleinschreibung egal), oder all/none. Standard: alle behalten.",
             "keydb": "      --keydb PFAD    KEYDB.cfg-Pfad (lokale Schlüsselquelle)",
@@ -670,6 +671,8 @@
             "min_length": "Mindest-Titellänge (Sekunden):",
             "min_length_note": "Kürzere Titel werden in der Liste ausgeblendet, weil die meisten davon Menüs und kurze Einspieler sind.",
             "audio_langs": "Bevorzugte Audiosprachen:",
+            "default_audio_language": "Standard-Ausgabeaudio:",
+            "default_audio_disc_default": "Disc-Standard",
             "sub_langs": "Bevorzugte Untertitelsprachen:",
             "forced_sub_langs": "Bevorzugte Sprachen für erzwungene Untertitel:",
             "lang_prefs_note": "Wählen Sie die gewünschten Sprachen. Alle passenden Spuren werden automatisch ausgewählt. Lassen Sie das Feld leer, um alle Spuren zu behalten.",

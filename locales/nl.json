@@ -538,6 +538,7 @@
         "flag": {
             "title": "  -t, --title N       Titel selecteren (basis 1, herhaalbaar). Standaard: de hoofdtitel (titel 1); -t all voor alle titels.",
             "audio": "  -a, --audio TALEN   Alleen deze audiotalen behouden (namen of ISO-codes, kommagescheiden, niet hoofdlettergevoelig), of all/none. Standaard: alle behouden.",
+            "default_audio_language": "      --default-audio-language de  Taal van het standaard uitvoeraudiospoor in MKV (standaard: standaardinstelling van de disc behouden)",
             "presentation_language": "      --presentation-language de  Geef de voorkeur aan de versie van de film in deze taal (behoudt de hoofdtitel als er geen is)",
             "subtitles": "  -s, --subtitles TALEN    Alleen deze ondertiteltalen behouden (namen of ISO-codes, kommagescheiden, niet hoofdlettergevoelig), of all/none. Standaard: alle behouden.",
             "keydb": "      --keydb PAD     KEYDB.cfg-pad (lokale sleutelbron)",
@@ -670,6 +671,8 @@
             "min_length": "Minimale titelduur (seconden):",
             "min_length_note": "Kortere titels worden in de lijst verborgen, omdat het meestal menu's en leaders zijn.",
             "audio_langs": "Voorkeurstalen voor audio:",
+            "default_audio_language": "Standaard uitvoeraudio:",
+            "default_audio_disc_default": "Standaard van disc",
             "sub_langs": "Voorkeurstalen voor ondertiteling:",
             "forced_sub_langs": "Voorkeurstalen voor geforceerde ondertiteling:",
             "lang_prefs_note": "Kies de gewenste talen. Alle overeenkomende sporen worden automatisch geselecteerd. Laat dit veld leeg om alle sporen te behouden.",

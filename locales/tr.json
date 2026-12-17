@@ -570,6 +570,7 @@
         "flag": {
             "title": "  -t, --title N       Başlık seç (1 tabanlı, tekrarlanabilir). Varsayılan: ana başlık (başlık 1); her başlık için -t all kullanın.",
             "audio": "  -a, --audio LANGS   Yalnızca bu ses dillerini tut (adlar veya ISO kodları, virgülle ayrılmış, büyük/küçük harf duyarsız) ya da all/none. Varsayılan: tümünü tut.",
+            "default_audio_language": "      --default-audio-language de  MKV çıktısında varsayılan ses izi dili (varsayılan: diskin kendi varsayılanını koru)",
             "presentation_language": "      --presentation-language de  Filmin bu dildeki sürümünü tercih et (yoksa ana başlığı korur)",
             "subtitles": "  -s, --subtitles LANGS  Yalnızca bu altyazı dillerini tut (adlar veya ISO kodları, virgülle ayrılmış, büyük/küçük harf duyarsız) ya da all/none. Varsayılan: tümünü tut.",
             "keydb": "      --keydb PATH    KEYDB.cfg yolu (yerel anahtar kaynağı)",
@@ -670,6 +671,8 @@
             "min_length": "En kısa başlık uzunluğu (saniye) :",
             "min_length_note": "Daha kısa başlıklar listeden gizlenir — çoğu menü ve geçiş klibidir.",
             "audio_langs": "Tercih edilen ses dilleri :",
+            "default_audio_language": "Varsayılan çıktı sesi :",
+            "default_audio_disc_default": "Disk varsayılanı",
             "sub_langs": "Tercih edilen altyazı dilleri :",
             "forced_sub_langs": "Tercih edilen zorunlu altyazı dilleri :",
             "lang_prefs_note": "İstediğiniz dilleri seçin. Eşleşen her parça işaretlenir; tümünü korumak için boş bırakın.",

@@ -2,6 +2,10 @@
 
 ## [1.8.12] — UNRELEASED
 
+### Added
+
+- Strings for the default output audio language setting and CLI flag (`gui.set.default_audio_language`, `gui.set.default_audio_disc_default`, `usage.flag.default_audio_language`) across all 29 locales.
+
 ### Changed
 
 - The README points translators to [Weblate](https://hosted.weblate.org/engage/freemkv/) (freemkv#109).

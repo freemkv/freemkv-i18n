@@ -570,6 +570,7 @@
         "flag": {
             "title": "  -t, --title N       Vybrať titul (od 1, opakovateľné). Predvolene: hlavný titul (titul 1); použite -t all pre každý titul.",
             "audio": "  -a, --audio LANGS   Zachovať iba tieto jazyky zvuku (názvy alebo kódy ISO, oddelené čiarkou, nerozlišuje veľkosť písmen), alebo all/none. Predvolene: zachovať všetky.",
+            "default_audio_language": "      --default-audio-language de  Jazyk predvolenej výstupnej zvukovej stopy v MKV (predvolene: zachovať predvolené nastavenie disku)",
             "presentation_language": "      --presentation-language de  Uprednostniť verziu filmu v tomto jazyku (ak žiadna nie je, ponechá hlavný titul)",
             "subtitles": "  -s, --subtitles LANGS  Zachovať iba tieto jazyky titulkov (názvy alebo kódy ISO, oddelené čiarkou, nerozlišuje veľkosť písmen), alebo all/none. Predvolene: zachovať všetky.",
             "keydb": "      --keydb PATH    Cesta KEYDB.cfg (lokálny zdroj kľúčov)",
@@ -670,6 +671,8 @@
             "min_length": "Minimálna dĺžka titulu (sekundy) :",
             "min_length_note": "Kratšie tituly sú skryté zo zoznamu — väčšinou ide o menu a znelky.",
             "audio_langs": "Preferované jazyky zvuku :",
+            "default_audio_language": "Predvolený výstupný zvuk :",
+            "default_audio_disc_default": "Predvolené z disku",
             "sub_langs": "Preferované jazyky titulkov :",
             "forced_sub_langs": "Preferované jazyky vynútených titulkov :",
             "lang_prefs_note": "Vyberte požadované jazyky. Označí sa každá zodpovedajúca stopa; ponechajte prázdne na zachovanie všetkých.",

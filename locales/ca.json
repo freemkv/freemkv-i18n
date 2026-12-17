@@ -570,6 +570,7 @@
         "flag": {
             "title": "  -t, --title N       Selecciona el títol (des d'1, repetible). Per defecte: el títol principal (títol 1); useu -t all per a tots els títols.",
             "audio": "  -a, --audio LANGS   Conserva només aquests idiomes d'àudio (noms o codis ISO, separats per comes, sense distingir majúscules), o all/none. Per defecte: conserva'ls tots.",
+            "default_audio_language": "      --default-audio-language de  Idioma de la pista d'àudio de sortida per defecte en MKV (per defecte: conserva el valor per defecte del disc)",
             "presentation_language": "      --presentation-language de  Prefereix la versió de la pel·lícula en aquest idioma (conserva el títol principal si no n'hi ha cap)",
             "subtitles": "  -s, --subtitles LANGS  Conserva només aquests idiomes de subtítols (noms o codis ISO, separats per comes, sense distingir majúscules), o all/none. Per defecte: conserva'ls tots.",
             "keydb": "      --keydb PATH    Camí de KEYDB.cfg (font de claus local)",
@@ -670,6 +671,8 @@
             "min_length": "Durada mínima del títol (segons) :",
             "min_length_note": "Els títols més curts s'amaguen de la llista — la majoria són menús i falques.",
             "audio_langs": "Idiomes d'àudio preferits :",
+            "default_audio_language": "Àudio de sortida per defecte :",
+            "default_audio_disc_default": "Per defecte del disc",
             "sub_langs": "Idiomes de subtítols preferits :",
             "forced_sub_langs": "Idiomes de subtítols forçats preferits :",
             "lang_prefs_note": "Tria els idiomes que vulguis. Es marca cada pista coincident; deixa-ho buit per conservar-les totes.",

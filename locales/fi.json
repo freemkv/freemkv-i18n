@@ -570,6 +570,7 @@
         "flag": {
             "title": "  -t, --title N       Valitse nimike (1-pohjainen, toistettava). Oletus: päänimike (nimike 1); käytä -t all kaikille nimikkeille.",
             "audio": "  -a, --audio LANGS   Säilytä vain nämä äänikielet (nimet tai ISO-koodit, pilkuin eroteltuina, kirjainkoolla ei väliä) tai all/none. Oletus: säilytä kaikki.",
+            "default_audio_language": "      --default-audio-language de  Tulosteen oletusääniraidan kieli MKV:ssä (oletus: säilytä levyn oma oletus)",
             "presentation_language": "      --presentation-language de  Suosi elokuvan tämänkielistä versiota (säilyttää päänimikkeen, jos sellaista ei ole)",
             "subtitles": "  -s, --subtitles LANGS  Säilytä vain nämä tekstityskielet (nimet tai ISO-koodit, pilkuin eroteltuina, kirjainkoolla ei väliä) tai all/none. Oletus: säilytä kaikki.",
             "keydb": "      --keydb PATH    KEYDB.cfg-polku (paikallinen avainlähde)",
@@ -670,6 +671,8 @@
             "min_length": "Nimikkeen vähimmäispituus (sekuntia) :",
             "min_length_note": "Lyhyemmät nimikkeet piilotetaan luettelosta — useimmat ovat valikoita ja välikkeitä.",
             "audio_langs": "Ensisijaiset äänen kielet :",
+            "default_audio_language": "Tulosteen oletusääni :",
+            "default_audio_disc_default": "Levyn oletus",
             "sub_langs": "Ensisijaiset tekstityskielet :",
             "forced_sub_langs": "Ensisijaiset pakotettujen tekstitysten kielet :",
             "lang_prefs_note": "Valitse haluamasi kielet. Jokainen vastaava raita valitaan; jätä tyhjäksi säilyttääksesi kaikki.",

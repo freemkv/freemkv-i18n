@@ -570,6 +570,7 @@
         "flag": {
             "title": "  -t, --title N       Seleccionar título (base 1, repetible). Por defecto: el título principal (título 1); usa -t all para todos los títulos.",
             "audio": "  -a, --audio LANGS   Conservar solo estos idiomas de audio (nombres o códigos ISO, separados por comas, sin distinguir mayúsculas), o all/none. Por defecto: conservar todos.",
+            "default_audio_language": "      --default-audio-language de  Idioma predeterminado de la pista de audio de salida en MKV (por defecto: conservar el predeterminado del disco)",
             "presentation_language": "      --presentation-language de  Preferir la versión de la película en este idioma (conserva el título principal si no hay ninguna)",
             "subtitles": "  -s, --subtitles LANGS  Conservar solo estos idiomas de subtítulos (nombres o códigos ISO, separados por comas, sin distinguir mayúsculas), o all/none. Por defecto: conservar todos.",
             "keydb": "      --keydb PATH    Ruta de KEYDB.cfg (fuente de claves local)",
@@ -670,6 +671,8 @@
             "min_length": "Duración mínima del título (segundos):",
             "min_length_note": "Los títulos más cortos se ocultan de la lista porque la mayoría son menús y cortinillas.",
             "audio_langs": "Idiomas de audio preferidos:",
+            "default_audio_language": "Audio de salida predeterminado:",
+            "default_audio_disc_default": "Predeterminado del disco",
             "sub_langs": "Idiomas de subtítulos preferidos:",
             "forced_sub_langs": "Idiomas de subtítulos forzados preferidos:",
             "lang_prefs_note": "Elige los idiomas que quieras. Todas las pistas coincidentes se seleccionarán automáticamente. Deja este campo vacío para conservar todas las pistas.",

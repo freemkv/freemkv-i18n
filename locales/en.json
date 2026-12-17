@@ -570,6 +570,7 @@
         "flag": {
             "title": "  -t, --title N       Select title (1-based, repeatable). Default: the main title (title 1); use -t all for every title.",
             "audio": "  -a, --audio TRACKS  Keep these one-based audio track numbers (e.g. 1,3) or audio languages (names or ISO codes, comma-separated, case-insensitive), or all/none. Default: keep all.",
+            "default_audio_language": "      --default-audio-language de  Default output audio track language in MKV (default: keep the disc's own default)",
             "presentation_language": "      --presentation-language de  Prefer the version of the movie in this language (keeps the main title when none)",
             "subtitles": "  -s, --subtitles TRACKS  Keep these one-based subtitle track numbers (e.g. 2) or subtitle languages (names or ISO codes, comma-separated, case-insensitive), or all/none. Default: keep all.",
             "keydb": "      --keydb PATH    KEYDB.cfg path (local key source)",
@@ -670,6 +671,8 @@
             "min_length": "Minimum title length (seconds):",
             "min_length_note": "Shorter titles are hidden from the list because most of them are menus and short clips.",
             "audio_langs": "Preferred audio languages:",
+            "default_audio_language": "Default output audio:",
+            "default_audio_disc_default": "Disc default",
             "sub_langs": "Preferred subtitle languages:",
             "forced_sub_langs": "Preferred forced-subtitle languages:",
             "lang_any": "Any",

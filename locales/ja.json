@@ -570,6 +570,7 @@
         "flag": {
             "title": "  -t, --title N       タイトルを選択（1 始まり、繰り返し可）。デフォルト: メインタイトル（タイトル 1）。すべてのタイトルには -t all を使用。",
             "audio": "  -a, --audio LANGS   これらの音声言語のみを保持（名称または ISO コード、カンマ区切り、大文字小文字を区別しない）、または all/none。デフォルト: すべて保持。",
+            "default_audio_language": "      --default-audio-language de  MKV のデフォルト出力オーディオトラック言語（デフォルト: ディスクのデフォルトを維持）",
             "presentation_language": "      --presentation-language de  この言語の映画バージョンを優先（該当がなければメインタイトルを維持）",
             "subtitles": "  -s, --subtitles LANGS  これらの字幕言語のみを保持（名称または ISO コード、カンマ区切り、大文字小文字を区別しない）、または all/none。デフォルト: すべて保持。",
             "keydb": "      --keydb PATH    KEYDB.cfg のパス（ローカルキーソース）",
@@ -670,6 +671,8 @@
             "min_length": "最小タイトル長（秒） :",
             "min_length_note": "これより短いタイトルは一覧から隠されます — ほとんどはメニューやスティンガーです。",
             "audio_langs": "優先する音声言語 :",
+            "default_audio_language": "デフォルト出力音声 :",
+            "default_audio_disc_default": "ディスクのデフォルト",
             "sub_langs": "優先する字幕言語 :",
             "forced_sub_langs": "優先する強制字幕の言語 :",
             "lang_prefs_note": "必要な言語を選びます。一致するトラックがすべて選択されます。空のままにするとすべて保持します。",

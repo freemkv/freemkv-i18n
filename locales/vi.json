@@ -570,6 +570,7 @@
         "flag": {
             "title": "  -t, --title N       Chọn tiêu đề (đánh số từ 1, lặp lại được). Mặc định: tiêu đề chính (tiêu đề 1); dùng -t all cho mọi tiêu đề.",
             "audio": "  -a, --audio LANGS   Chỉ giữ các ngôn ngữ âm thanh này (tên hoặc mã ISO, phân tách bằng dấu phẩy, không phân biệt hoa thường), hoặc all/none. Mặc định: giữ tất cả.",
+            "default_audio_language": "      --default-audio-language de  Ngôn ngữ rãnh âm thanh đầu ra mặc định trong MKV (mặc định: giữ nguyên mặc định của đĩa)",
             "presentation_language": "      --presentation-language de  Ưu tiên phiên bản phim bằng ngôn ngữ này (giữ tiêu đề chính nếu không có)",
             "subtitles": "  -s, --subtitles LANGS  Chỉ giữ các ngôn ngữ phụ đề này (tên hoặc mã ISO, phân tách bằng dấu phẩy, không phân biệt hoa thường), hoặc all/none. Mặc định: giữ tất cả.",
             "keydb": "      --keydb PATH    Đường dẫn KEYDB.cfg (nguồn khóa cục bộ)",
@@ -670,6 +671,8 @@
             "min_length": "Độ dài tiêu đề tối thiểu (giây) :",
             "min_length_note": "Các tiêu đề ngắn hơn bị ẩn khỏi danh sách — phần lớn là menu và đoạn chèn.",
             "audio_langs": "Ngôn ngữ âm thanh ưu tiên :",
+            "default_audio_language": "Âm thanh đầu ra mặc định :",
+            "default_audio_disc_default": "Mặc định của đĩa",
             "sub_langs": "Ngôn ngữ phụ đề ưu tiên :",
             "forced_sub_langs": "Ngôn ngữ phụ đề bắt buộc ưu tiên :",
             "lang_prefs_note": "Chọn các ngôn ngữ bạn muốn. Mọi bản nhạc khớp sẽ được đánh dấu; để trống để giữ tất cả.",
