@@ -2,9 +2,9 @@
 
 ## [1.8.13] — UNRELEASED
 
-### Changed
+### Added
 
-- Aligned the component version with freemkv 1.8.13. No string changes.
+- Strings for the desktop app's TMDB matching: the search window, the match line, the key test and the file name preview (`gui.tmdb.*`, `gui.details.saves_as*`, `gui.set.tmdb_auto`, `gui.set.tmdb_test`), in every locale with English copy.
 
 ## [1.8.12] — 2026-12-18
 

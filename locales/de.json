@@ -729,7 +729,9 @@
             "keydb_age_unknown": "zu unbekanntem Zeitpunkt",
             "lang_any": "Beliebig",
             "notify_when_rip_finished": "Benachrichtigen, wenn ein Rip abgeschlossen ist",
-            "organize_library": "Organize into Movies/TV folders"
+            "organize_library": "Organize into Movies/TV folders",
+            "tmdb_auto": "Look discs up on TMDB when they open",
+            "tmdb_test": "Test TMDB key"
         },
         "btn": {
             "open_file": "Datei oder ISO öffnen…",
@@ -1000,7 +1002,28 @@
             "kind": "Kind",
             "season": "Season",
             "disc": "Disc",
-            "first_episode": "First episode"
+            "first_episode": "First episode",
+            "saves_as": "Saves as {file}",
+            "saves_as_more": "Saves as {file} and {n} more"
+        },
+        "tmdb": {
+            "open": "Search TMDB…",
+            "title": "Search TMDB",
+            "search": "Search",
+            "choose": "Use this",
+            "credit": "This product uses the TMDB API but is not endorsed or certified by TMDB.",
+            "matched": "Matched on TMDB: {entry}",
+            "searching": "Searching TMDB…",
+            "unsure": "No sure match on TMDB. Search to pick one.",
+            "nothing": "Nothing found on TMDB. Try a shorter or different name.",
+            "no_key": "Add a TMDB API key in Settings, on the Output tab, to search.",
+            "key_missing": "No TMDB API key set.",
+            "key_ok": "TMDB accepted the API key.",
+            "bad_key": "TMDB rejected the API key. Settings needs the short “API Key” from themoviedb.org, not the long “API Read Access Token”.",
+            "busy": "TMDB is getting too many requests. Try again in a moment.",
+            "http": "TMDB answered with an error (HTTP {code}). Try again later.",
+            "offline": "Could not reach TMDB. Check the network connection.",
+            "unreadable": "TMDB sent an answer that could not be read. Try again later."
         }
     },
     "warn": {
