@@ -350,6 +350,7 @@
         "fatal_diagnostic_hint": "Pour un journal de diagnostic, relancez avec --log-level 3 (écrit ./log.txt).",
         "flag_needs_value": "Erreur : {flag} requiert une valeur (par ex. {example}).",
         "presentation_language_unknown": "Langue de présentation inconnue « {value} ». Utilisez un code de langue ISO 639, comme en, de ou fra.",
+        "option_language_unknown": "Unknown language \"{value}\" for {option}. Use an ISO 639 language code such as en, de or fra.",
         "generic": "{code} {detail}",
         "invalid_title": "Erreur : titre invalide '{value}' — les titres commencent a 1, ce doit etre un nombre >= 1.",
         "interrupted_incomplete": "Interrompu — la sortie est incomplete et n'a pas ete finalisee.",
@@ -860,7 +861,8 @@
             "update_available": "Mise à jour disponible : {latest} (vous avez {current}) — https://freemkv.org",
             "update_no_version": "Échec de la recherche de mises à jour : aucune version dans la réponse",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
-            "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS."
+            "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
+            "folder_unreadable": "That folder could not be read: {error}"
         },
         "alert": {
             "rip_title": "Une extraction est en cours.",

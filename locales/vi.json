@@ -373,6 +373,7 @@
         "fatal_diagnostic_hint": "Để có nhật ký chẩn đoán, chạy lại với --log-level 3 (ghi vào ./log.txt).",
         "flag_needs_value": "Lỗi: {flag} cần một giá trị (ví dụ {example}).",
         "presentation_language_unknown": "Không nhận ra ngôn ngữ trình chiếu \"{value}\". Hãy dùng mã ngôn ngữ ISO 639 như en, de hoặc fra.",
+        "option_language_unknown": "Unknown language \"{value}\" for {option}. Use an ISO 639 language code such as en, de or fra.",
         "generic": "{code} {detail}",
         "invalid_title": "Lỗi: tiêu đề không hợp lệ '{value}' — tiêu đề đánh số từ 1, phải là số >= 1.",
         "interrupted_incomplete": "Bị gián đoạn — đầu ra chưa hoàn chỉnh và không được hoàn tất.",
@@ -860,7 +861,8 @@
             "update_available": "Có bản cập nhật: {latest} (bạn đang dùng {current}) — https://freemkv.org",
             "update_no_version": "Kiểm tra cập nhật thất bại: không có phiên bản trong phản hồi",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
-            "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS."
+            "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
+            "folder_unreadable": "That folder could not be read: {error}"
         },
         "alert": {
             "rip_title": "Quá trình trích xuất đang diễn ra.",

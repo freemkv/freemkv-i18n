@@ -373,6 +373,7 @@
         "fatal_diagnostic_hint": "若要取得診斷紀錄，請以 --log-level 3 重新執行（會寫入 ./log.txt）。",
         "flag_needs_value": "錯誤：{flag} 需要一個值（例如 {example}）。",
         "presentation_language_unknown": "未知的簡報語言「{value}」。請使用 ISO 639 語言代碼，例如 en、de 或 fra。",
+        "option_language_unknown": "Unknown language \"{value}\" for {option}. Use an ISO 639 language code such as en, de or fra.",
         "generic": "{code} {detail}",
         "invalid_title": "錯誤：無效的標題 '{value}' — 標題從 1 起算，必須是 >= 1 的數字。",
         "interrupted_incomplete": "已中斷 — 輸出不完整且未定案。",
@@ -860,7 +861,8 @@
             "update_available": "有可用更新：{latest}（目前版本 {current}）— https://freemkv.org",
             "update_no_version": "檢查更新失敗：回應中沒有版本資訊",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
-            "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS."
+            "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
+            "folder_unreadable": "That folder could not be read: {error}"
         },
         "alert": {
             "rip_title": "擷取正在進行中。",

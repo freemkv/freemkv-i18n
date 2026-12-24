@@ -373,6 +373,7 @@
         "fatal_diagnostic_hint": "Для діагностичного журналу перезапустіть із --log-level 3 (записує ./log.txt).",
         "flag_needs_value": "Помилка: {flag} потребує значення (напр., {example}).",
         "presentation_language_unknown": "Невідома мова презентації «{value}». Використайте код мови ISO 639, наприклад en, de або fra.",
+        "option_language_unknown": "Unknown language \"{value}\" for {option}. Use an ISO 639 language code such as en, de or fra.",
         "generic": "{code} {detail}",
         "invalid_title": "Помилка: недійсний розділ '{value}' — розділи нумеруються від 1, має бути числом >= 1.",
         "interrupted_incomplete": "Перервано — вивід неповний і не був фіналізований.",
@@ -860,7 +861,8 @@
             "update_available": "Доступне оновлення: {latest} (у вас {current}) — https://freemkv.org",
             "update_no_version": "Не вдалося перевірити оновлення: у відповіді немає версії",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
-            "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS."
+            "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
+            "folder_unreadable": "That folder could not be read: {error}"
         },
         "alert": {
             "rip_title": "Триває копіювання.",

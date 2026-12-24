@@ -373,6 +373,7 @@
         "fatal_diagnostic_hint": "Aby uzyskać dziennik diagnostyczny, uruchom ponownie z opcją --log-level 3 (zapisuje ./log.txt).",
         "flag_needs_value": "Błąd: {flag} wymaga wartości (np. {example}).",
         "presentation_language_unknown": "Nieznany język prezentacji „{value}”. Użyj kodu języka ISO 639, takiego jak en, de lub fra.",
+        "option_language_unknown": "Unknown language \"{value}\" for {option}. Use an ISO 639 language code such as en, de or fra.",
         "generic": "{code} {detail}",
         "invalid_title": "Błąd: nieprawidłowy tytuł „{value}” — tytuły są numerowane od 1 i muszą być liczbą >= 1.",
         "interrupted_incomplete": "Przerwano — wynik jest niekompletny i nie został sfinalizowany.",
@@ -860,7 +861,8 @@
             "update_available": "Dostępna aktualizacja: {latest} (masz {current}) — https://freemkv.org",
             "update_no_version": "Sprawdzanie aktualizacji nie powiodło się: brak wersji w odpowiedzi",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
-            "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS."
+            "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
+            "folder_unreadable": "That folder could not be read: {error}"
         },
         "alert": {
             "rip_title": "Trwa zgrywanie.",

@@ -350,6 +350,7 @@
         "fatal_diagnostic_hint": "Voer voor een diagnoselogboek opnieuw uit met --log-level 3 (schrijft ./log.txt).",
         "flag_needs_value": "Fout: {flag} vereist een waarde (bijv. {example}).",
         "presentation_language_unknown": "Onbekende presentatietaal \"{value}\". Gebruik een ISO 639-taalcode zoals en, de of fra.",
+        "option_language_unknown": "Unknown language \"{value}\" for {option}. Use an ISO 639 language code such as en, de or fra.",
         "generic": "{code} {detail}",
         "invalid_title": "Fout: ongeldige titel '{value}' — titels beginnen bij 1, moet een getal >= 1 zijn.",
         "interrupted_incomplete": "Onderbroken — de uitvoer is onvolledig en is niet afgerond.",
@@ -860,7 +861,8 @@
             "update_available": "Update beschikbaar: {latest} (u hebt {current}) — https://freemkv.org",
             "update_no_version": "Controle op updates mislukt: geen versie in antwoord",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
-            "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS."
+            "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
+            "folder_unreadable": "That folder could not be read: {error}"
         },
         "alert": {
             "rip_title": "Er is een rip bezig.",

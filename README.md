@@ -30,7 +30,7 @@ Without an override, the language comes from `LC_ALL`, `LC_MESSAGES` or `LANG`, 
 
 ## Fallback
 
-Codes are normalized first, so `pt_BR.UTF-8` becomes `pt-br`. Then the most specific catalog wins: `zh-hans-cn`, then `zh-hans`, then `zh`, and finally English. A key that is missing or blank in the chosen language shows the English text. Only a key that is in no catalog shows as its own path. A locale that cannot be found at all prints a notice and uses English.
+Codes are normalized first, so `pt_BR.UTF-8` becomes `pt-br`. Then the most specific catalog wins: `zh-hans-cn`, then `zh-hans`, then `zh`, and finally English. A key that is missing or blank in the chosen language shows the English text. Only a key that is in no catalog shows as its own path. A well-formed code (two or three letters, with or without a region) that has no catalog prints a notice and uses English; any other value, such as `german`, uses English without one.
 
 For each code, the bundled catalog is tried first, then these directories in order:
 
@@ -47,7 +47,7 @@ Translations are managed on [Weblate](https://hosted.weblate.org/engage/freemkv/
 
 You can start a new language on Weblate, or by hand:
 
-1. Copy `locales/en.json` to `locales/<code>.json`, for example `sw.json` or `pt-br.json`.
+1. Copy `locales/en.json` to `locales/<code>.json`, for example `sw.json` for Swahili. A language in `locales/` already has its file: improve that one.
 2. Translate the values. Keep every key and every `{placeholder}` exactly as it is in English, and leave no value empty.
 3. Run the tests. They fail if a key is missing or extra, if a placeholder differs from English, or if a value is blank.
 

@@ -373,6 +373,7 @@
         "fatal_diagnostic_hint": "Pentru un jurnal de diagnosticare, rulează din nou cu --log-level 3 (scrie ./log.txt).",
         "flag_needs_value": "Eroare: {flag} necesită o valoare (de ex. {example}).",
         "presentation_language_unknown": "Limbă de prezentare necunoscută „{value}”. Folosiți un cod de limbă ISO 639, precum en, de sau fra.",
+        "option_language_unknown": "Unknown language \"{value}\" for {option}. Use an ISO 639 language code such as en, de or fra.",
         "generic": "{code} {detail}",
         "invalid_title": "Eroare: titlu invalid '{value}' — titlurile încep de la 1, trebuie să fie un număr >= 1.",
         "interrupted_incomplete": "Întrerupt — ieșirea este incompletă și nu a fost finalizată.",
@@ -860,7 +861,8 @@
             "update_available": "Actualizare disponibilă: {latest} (aveți {current}) — https://freemkv.org",
             "update_no_version": "Verificarea actualizărilor a eșuat: niciun număr de versiune în răspuns",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
-            "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS."
+            "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
+            "folder_unreadable": "That folder could not be read: {error}"
         },
         "alert": {
             "rip_title": "O extragere este în curs.",

@@ -373,6 +373,7 @@
         "fatal_diagnostic_hint": "Για διαγνωστικό αρχείο καταγραφής, εκτελέστε ξανά με --log-level 3 (εγγράφει ./log.txt).",
         "flag_needs_value": "Σφάλμα: το {flag} απαιτεί τιμή (π.χ. {example}).",
         "presentation_language_unknown": "Άγνωστη γλώσσα παρουσίασης «{value}». Χρησιμοποιήστε έναν κωδικό γλώσσας ISO 639, όπως en, de ή fra.",
+        "option_language_unknown": "Unknown language \"{value}\" for {option}. Use an ISO 639 language code such as en, de or fra.",
         "generic": "{code} {detail}",
         "invalid_title": "Σφάλμα: μη έγκυρος τίτλος '{value}' — οι τίτλοι έχουν βάση το 1, πρέπει να είναι αριθμός >= 1.",
         "interrupted_incomplete": "Διακόπηκε — η έξοδος είναι ημιτελής και δεν οριστικοποιήθηκε.",
@@ -860,7 +861,8 @@
             "update_available": "Διαθέσιμη ενημέρωση: {latest} (έχετε {current}) — https://freemkv.org",
             "update_no_version": "Ο έλεγχος ενημερώσεων απέτυχε: δεν υπάρχει έκδοση στην απάντηση",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
-            "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS."
+            "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
+            "folder_unreadable": "That folder could not be read: {error}"
         },
         "alert": {
             "rip_title": "Μια εξαγωγή βρίσκεται σε εξέλιξη.",

@@ -5,6 +5,7 @@
 ### Added
 
 - Strings for the desktop app's TMDB matching: the search window, the match line, the key test and the file name preview (`gui.tmdb.*`, `gui.details.saves_as*`, `gui.set.tmdb_auto`, `gui.set.tmdb_test`), in every locale with English copy.
+- Strings for a disc folder that cannot be read (`gui.log.folder_unreadable`) and for a language the CLI does not know (`error.option_language_unknown`), in every locale with English copy.
 
 ### Fixed
 

@@ -373,6 +373,7 @@
         "fatal_diagnostic_hint": "Tanılama günlüğü için --log-level 3 ile yeniden çalıştırın (./log.txt yazar).",
         "flag_needs_value": "Hata: {flag} bir değer gerektirir (örneğin {example}).",
         "presentation_language_unknown": "Bilinmeyen sunum dili \"{value}\". en, de veya fra gibi bir ISO 639 dil kodu kullanın.",
+        "option_language_unknown": "Unknown language \"{value}\" for {option}. Use an ISO 639 language code such as en, de or fra.",
         "generic": "{code} {detail}",
         "invalid_title": "Hata: geçersiz başlık '{value}' — başlıklar 1 tabanlıdır, >= 1 olan bir sayı olmalıdır.",
         "interrupted_incomplete": "Kesintiye uğradı — çıktı eksik ve sonlandırılmadı.",
@@ -860,7 +861,8 @@
             "update_available": "Güncelleme mevcut: {latest} (sizdeki: {current}) — https://freemkv.org",
             "update_no_version": "Güncelleme denetimi başarısız oldu: yanıtta sürüm yok",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
-            "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS."
+            "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
+            "folder_unreadable": "That folder could not be read: {error}"
         },
         "alert": {
             "rip_title": "Bir kopyalama sürüyor.",

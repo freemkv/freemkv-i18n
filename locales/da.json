@@ -373,6 +373,7 @@
         "fatal_diagnostic_hint": "For en diagnostisk log, kør igen med --log-level 3 (skriver ./log.txt).",
         "flag_needs_value": "Fejl: {flag} kræver en værdi (f.eks. {example}).",
         "presentation_language_unknown": "Ukendt præsentationssprog \"{value}\". Brug en ISO 639-sprogkode som en, de eller fra.",
+        "option_language_unknown": "Unknown language \"{value}\" for {option}. Use an ISO 639 language code such as en, de or fra.",
         "generic": "{code} {detail}",
         "invalid_title": "Fejl: ugyldig titel '{value}' — titler er 1-baserede og skal være et tal >= 1.",
         "interrupted_incomplete": "Afbrudt — output er ufuldstændigt og blev ikke færdiggjort.",
@@ -860,7 +861,8 @@
             "update_available": "Opdatering tilgængelig: {latest} (du har {current}) — https://freemkv.org",
             "update_no_version": "Søgning efter opdateringer mislykkedes: ingen version i svaret",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
-            "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS."
+            "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
+            "folder_unreadable": "That folder could not be read: {error}"
         },
         "alert": {
             "rip_title": "Et rip er i gang.",

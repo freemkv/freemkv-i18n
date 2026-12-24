@@ -373,6 +373,7 @@
         "fatal_diagnostic_hint": "如需诊断日志，请使用 --log-level 3 重新运行（写入 ./log.txt）。",
         "flag_needs_value": "错误：{flag} 需要一个值（例如 {example}）。",
         "presentation_language_unknown": "未知的演示语言“{value}”。请使用 ISO 639 语言代码，例如 en、de 或 fra。",
+        "option_language_unknown": "Unknown language \"{value}\" for {option}. Use an ISO 639 language code such as en, de or fra.",
         "generic": "{code} {detail}",
         "invalid_title": "错误：无效的标题 '{value}' —— 标题从 1 起，必须是 >= 1 的数字。",
         "interrupted_incomplete": "已中断 —— 输出不完整且未最终化。",
@@ -860,7 +861,8 @@
             "update_available": "有可用更新：{latest}（当前版本 {current}）— https://freemkv.org",
             "update_no_version": "检查更新失败：响应中没有版本信息",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
-            "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS."
+            "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
+            "folder_unreadable": "That folder could not be read: {error}"
         },
         "alert": {
             "rip_title": "抓取正在进行中。",

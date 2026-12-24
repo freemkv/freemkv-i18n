@@ -373,6 +373,7 @@
         "fatal_diagnostic_hint": "Untuk log diagnostik, jalankan ulang dengan --log-level 3 (menulis ./log.txt).",
         "flag_needs_value": "Kesalahan: {flag} memerlukan nilai (mis. {example}).",
         "presentation_language_unknown": "Bahasa presentasi \"{value}\" tidak dikenal. Gunakan kode bahasa ISO 639 seperti en, de, atau fra.",
+        "option_language_unknown": "Unknown language \"{value}\" for {option}. Use an ISO 639 language code such as en, de or fra.",
         "generic": "{code} {detail}",
         "invalid_title": "Kesalahan: judul '{value}' tidak valid — judul berbasis 1, harus angka >= 1.",
         "interrupted_incomplete": "Terputus — keluaran tidak lengkap dan tidak difinalisasi.",
@@ -860,7 +861,8 @@
             "update_available": "Pembaruan tersedia: {latest} (Anda memakai {current}) — https://freemkv.org",
             "update_no_version": "Pemeriksaan pembaruan gagal: tidak ada versi dalam respons",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
-            "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS."
+            "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
+            "folder_unreadable": "That folder could not be read: {error}"
         },
         "alert": {
             "rip_title": "Rip sedang berlangsung.",
