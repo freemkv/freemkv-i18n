@@ -178,7 +178,7 @@ fn load_for(code: &str) -> Option<Value> {
 ///
 /// A key present in the active locale renders its value. A key present in
 /// English but missing (or blank) in the active locale falls back to the
-/// English string, reported once (see [`lookup_or_english`]). Only a key that
+/// English string, and the gap is reported once. Only a key that
 /// exists in NO catalog renders as the dotted path itself, which keeps a truly
 /// missing translation visible rather than blank.
 pub fn get(path: &str) -> String {
