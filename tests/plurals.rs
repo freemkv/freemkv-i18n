@@ -5,12 +5,6 @@ use std::path::Path;
 
 use serde_json::Value;
 
-const ALL: &[&str] = &[
-    "ca", "cs", "da", "de", "el", "en", "es", "es-419", "fi", "fr", "hu", "id", "it", "ja", "ko",
-    "nl", "no", "pl", "pt", "pt-br", "ro", "ru", "sk", "sv", "tr", "uk", "vi", "zh-hans",
-    "zh-hant",
-];
-
 // Each key with the locales whose singular rightly reads like the plural: no number
 // inflection, an invariant noun, or a "count: N" wording.
 const KEYS: &[(&str, &[&str])] = &[
@@ -45,15 +39,23 @@ fn text<'a>(catalog: &'a Value, key: &str) -> &'a str {
 fn a_singular_string_is_not_a_copy_of_the_plural() {
     let dir = Path::new(env!("CARGO_MANIFEST_DIR")).join("locales");
     let mut copied = Vec::new();
-    for code in ALL {
-        let json = std::fs::read_to_string(dir.join(format!("{code}.json"))).unwrap();
+    for entry in std::fs::read_dir(&dir).unwrap() {
+        let path = entry.unwrap().path();
+        let Some(code) = path
+            .file_name()
+            .and_then(|n| n.to_str()?.strip_suffix(".json"))
+        else {
+            continue;
+        };
+        let json = std::fs::read_to_string(&path).unwrap();
         let catalog: Value = serde_json::from_str(&json).unwrap();
         for (key, same) in KEYS {
             let one = text(&catalog, &format!("{key}_one"));
-            if !same.contains(code) && one == text(&catalog, key) {
+            if !same.contains(&code) && one == text(&catalog, key) {
                 copied.push(format!("{code}: {key}_one"));
             }
         }
     }
+    copied.sort();
     assert!(copied.is_empty(), "copies of the plural: {copied:#?}");
 }
