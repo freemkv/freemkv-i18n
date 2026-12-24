@@ -47,7 +47,7 @@ Translations are managed on [Weblate](https://hosted.weblate.org/engage/freemkv/
 
 You can start a new language on Weblate, or by hand:
 
-1. Copy `locales/en.json` to `locales/<code>.json`, for example `sw.json` for Swahili. A language in `locales/` already has its file: improve that one.
+1. Copy `locales/en.json` to `locales/<code>.json`, for example `gl.json` for Galician. A language in `locales/` already has its file: improve that one.
 2. Translate the values. Keep every key and every `{placeholder}` exactly as it is in English, and leave no value empty.
 3. Run the tests. They fail if a key is missing or extra, if a placeholder differs from English, or if a value is blank.
 
