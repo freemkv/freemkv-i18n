@@ -77,7 +77,7 @@ jobs:
 
   lint:
     needs: resolve-msrv
-    runs-on: ${{ fromJSON((!github.event.pull_request || github.event.pull_request.head.repo.full_name == github.repository) && contains(format(',{0},', vars.CI_LINUX_ARM), ',lint,') && '["self-hosted","linux-arm","dispatch:ram=4G","dispatch:cpu=4"]' || '"ubuntu-latest"') }}
+    runs-on: ${{ fromJSON((!github.event.pull_request || github.event.pull_request.head.repo.full_name == github.repository) && contains(format(',{0},', vars.CI_LINUX_ARM), ',lint,') && '["self-hosted","linux-arm","dispatch:ram=3G","dispatch:cpu=2"]' || '"ubuntu-latest"') }}
     steps:
       - uses: actions/checkout@v7
       # fmt runs on the pinned MSRV toolchain; clippy runs on stable. Linting on
@@ -99,7 +99,7 @@ jobs:
 
   test:
     needs: resolve-msrv
-    runs-on: ${{ fromJSON((!github.event.pull_request || github.event.pull_request.head.repo.full_name == github.repository) && contains(format(',{0},', vars.CI_LINUX_ARM), ',test,') && '["self-hosted","linux-arm","dispatch:ram=4G","dispatch:cpu=4"]' || '"ubuntu-latest"') }}
+    runs-on: ${{ fromJSON((!github.event.pull_request || github.event.pull_request.head.repo.full_name == github.repository) && contains(format(',{0},', vars.CI_LINUX_ARM), ',test,') && '["self-hosted","linux-arm","dispatch:ram=3G","dispatch:cpu=2"]' || '"ubuntu-latest"') }}
     steps:
       - uses: actions/checkout@v7
       - uses: dtolnay/rust-toolchain@master
@@ -165,7 +165,7 @@ jobs:
   # fails when one is missing from en.json or its English differs. See tests/freemkv_keys.rs.
   freemkv-key-drift:
     needs: resolve-msrv
-    runs-on: ${{ fromJSON((!github.event.pull_request || github.event.pull_request.head.repo.full_name == github.repository) && contains(format(',{0},', vars.CI_LINUX_ARM), ',freemkv-key-drift,') && '["self-hosted","linux-arm","dispatch:ram=4G","dispatch:cpu=4"]' || '"ubuntu-latest"') }}
+    runs-on: ${{ fromJSON((!github.event.pull_request || github.event.pull_request.head.repo.full_name == github.repository) && contains(format(',{0},', vars.CI_LINUX_ARM), ',freemkv-key-drift,') && '["self-hosted","linux-arm","dispatch:ram=3G","dispatch:cpu=2"]' || '"ubuntu-latest"') }}
     steps:
       - uses: actions/checkout@v7
       # Pair with freemkv's same-named branch so paired changes test together; else dev.
