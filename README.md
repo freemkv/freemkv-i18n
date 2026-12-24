@@ -5,7 +5,7 @@
 
 # freemkv-i18n
 
-Translated strings for the freemkv toolchain. The catalogs are compiled into the crate, and a catalog found on disk can replace a bundled one without a rebuild.
+Translated strings for the freemkv toolchain. The catalogs are compiled into the crate, and a catalog found on disk can add a language that is not bundled without a rebuild.
 
 ## Locales and keys
 

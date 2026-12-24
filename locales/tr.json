@@ -1035,7 +1035,7 @@
         "undelivered_header": "Not: {count} iz çıktıya yazılamadı ve dışarıda bırakıldı:",
         "undelivered_header_one": "Not: {count} iz çıktıya yazılamadı ve dışarıda bırakıldı:",
         "excluded_header": "Not: {count} iz {container} biçiminde saklanamaz ve dışarıda bırakılacak (bunları korumak için {keep}:// kullanın):",
-        "excluded_header_one": "Not: {count} iz {container} biçiminde saklanamaz ve dışarıda bırakılacak (bunları korumak için {keep}:// kullanın):",
+        "excluded_header_one": "Not: {count} iz {container} biçiminde saklanamaz ve dışarıda bırakılacak (bunu korumak için {keep}:// kullanın):",
         "reason": {
             "subtitle": "altyazı biçiminin {container} karşılığı yok",
             "audio": "ses codec'inin {container} karşılığı yok",

@@ -1035,7 +1035,7 @@
         "undelivered_header": "注意：{count} 条轨道无法写入输出，已被略去：",
         "undelivered_header_one": "注意：{count} 条轨道无法写入输出，已被略去：",
         "excluded_header": "注意：{count} 条轨道无法存入 {container}，将被略去（使用 {keep}:// 可保留它们）：",
-        "excluded_header_one": "注意：{count} 条轨道无法存入 {container}，将被略去（使用 {keep}:// 可保留它们）：",
+        "excluded_header_one": "注意：{count} 条轨道无法存入 {container}，将被略去（使用 {keep}:// 可保留它）：",
         "reason": {
             "subtitle": "字幕格式无对应的 {container} 映射",
             "audio": "音频编解码器无对应的 {container} 映射",

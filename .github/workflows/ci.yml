@@ -205,9 +205,9 @@ jobs:
           FREEMKV_ENGINE_SRC: .freemkv-engine-src/src
 
   # Additive, NON-REQUIRED coverage job: gathers line coverage with
-  # cargo-llvm-cov and uploads to Codecov (tokenless — public repo). It never
-  # gates a merge (codecov.yml marks the project status informational and
-  # fail_ci_if_error is false), and it is deliberately not wired into any
+  # cargo-llvm-cov and uploads to Codecov (tokenless — public repo). The upload
+  # never fails the job (fail_ci_if_error is false), but codecov.yml makes the
+  # project and patch statuses enforcing (90% target). It is not wired into any
   # release gate. --locked is intentionally omitted (the path-patch layout can't
   # satisfy it, see header), matching the test/lint jobs.
   coverage:

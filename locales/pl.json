@@ -1033,9 +1033,9 @@
     },
     "mux": {
         "undelivered_header": "Uwaga: nie udało się dostarczyć strumieni (liczba: {count}), więc zostały pominięte:",
-        "undelivered_header_one": "Uwaga: nie udało się dostarczyć strumieni (liczba: {count}), więc zostały pominięte:",
+        "undelivered_header_one": "Uwaga: nie udało się dostarczyć strumienia (liczba: {count}), więc został pominięty:",
         "excluded_header": "Uwaga: następujących ścieżek (liczba: {count}) nie można zapisać w formacie {container}, więc zostaną pominięte (użyj {keep}://, aby je zachować):",
-        "excluded_header_one": "Uwaga: następujących ścieżek (liczba: {count}) nie można zapisać w formacie {container}, więc zostaną pominięte (użyj {keep}://, aby je zachować):",
+        "excluded_header_one": "Uwaga: następującej ścieżki (liczba: {count}) nie można zapisać w formacie {container}, więc zostanie pominięta (użyj {keep}://, aby ją zachować):",
         "reason": {
             "subtitle": "format napisów nie ma odpowiednika w formacie {container}",
             "audio": "kodek dźwięku nie ma odpowiednika w formacie {container}",

@@ -1033,9 +1033,9 @@
     },
     "mux": {
         "undelivered_header": "Poznámka: následující stopy (počet: {count}) nebylo možné zapsat a byly vynechány:",
-        "undelivered_header_one": "Poznámka: následující stopy (počet: {count}) nebylo možné zapsat a byly vynechány:",
+        "undelivered_header_one": "Poznámka: následující stopu (počet: {count}) nebylo možné zapsat a byla vynechána:",
         "excluded_header": "Poznámka: následující stopy (počet: {count}) nelze uložit do formátu {container} a budou vynechány (pro jejich zachování použijte {keep}://):",
-        "excluded_header_one": "Poznámka: následující stopy (počet: {count}) nelze uložit do formátu {container} a budou vynechány (pro jejich zachování použijte {keep}://):",
+        "excluded_header_one": "Poznámka: následující stopu (počet: {count}) nelze uložit do formátu {container} a bude vynechána (pro její zachování použijte {keep}://):",
         "reason": {
             "subtitle": "formát titulků nemá mapování na {container}",
             "audio": "zvukový kodek nemá mapování na {container}",

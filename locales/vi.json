@@ -1035,7 +1035,7 @@
         "undelivered_header": "Lưu ý: {count} rãnh không thể ghi vào đầu ra và đã bị bỏ qua:",
         "undelivered_header_one": "Lưu ý: {count} rãnh không thể ghi vào đầu ra và đã bị bỏ qua:",
         "excluded_header": "Lưu ý: {count} rãnh không thể lưu trong {container} và sẽ bị bỏ qua (dùng {keep}:// để giữ chúng):",
-        "excluded_header_one": "Lưu ý: {count} rãnh không thể lưu trong {container} và sẽ bị bỏ qua (dùng {keep}:// để giữ chúng):",
+        "excluded_header_one": "Lưu ý: {count} rãnh không thể lưu trong {container} và sẽ bị bỏ qua (dùng {keep}:// để giữ nó):",
         "reason": {
             "subtitle": "định dạng phụ đề không có ánh xạ {container}",
             "audio": "codec âm thanh không có ánh xạ {container}",

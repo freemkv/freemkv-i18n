@@ -810,7 +810,7 @@
             "choose_folder_first": "Wählen Sie zuerst einen Ausgabeordner.",
             "starting_rip": "Rip wird gestartet → {dir}",
             "unreadable": "{n} unlesbare Sektoren bisher",
-            "unreadable_one": "{n} unlesbare Sektoren bisher",
+            "unreadable_one": "{n} unlesbarer Sektor bisher",
             "not_supported": "Keine unterstützte Quelle: {p}",
             "settings_saved": "Einstellungen gespeichert",
             "settings_save_error": "Einstellungen konnten nicht gespeichert werden: {e}",
@@ -1033,9 +1033,9 @@
     },
     "mux": {
         "undelivered_header": "Hinweis: {count} Stream(s) konnten nicht übernommen werden und wurden ausgelassen:",
-        "undelivered_header_one": "Hinweis: {count} Stream(s) konnten nicht übernommen werden und wurden ausgelassen:",
+        "undelivered_header_one": "Hinweis: {count} Stream konnte nicht übernommen werden und wurde ausgelassen:",
         "excluded_header": "Hinweis: {count} Spur(en) können nicht in {container} gespeichert werden und werden ausgelassen (mit {keep}:// bleiben sie erhalten):",
-        "excluded_header_one": "Hinweis: {count} Spur(en) können nicht in {container} gespeichert werden und werden ausgelassen (mit {keep}:// bleiben sie erhalten):",
+        "excluded_header_one": "Hinweis: {count} Spur kann nicht in {container} gespeichert werden und wird ausgelassen (mit {keep}:// bleibt sie erhalten):",
         "reason": {
             "subtitle": "Untertitelformat hat keine {container}-Zuordnung",
             "audio": "Audio-Codec hat keine {container}-Zuordnung",

@@ -6,6 +6,10 @@
 
 - Strings for the desktop app's TMDB matching: the search window, the match line, the key test and the file name preview (`gui.tmdb.*`, `gui.details.saves_as*`, `gui.set.tmdb_auto`, `gui.set.tmdb_test`), in every locale with English copy.
 
+### Fixed
+
+- The count-of-one log lines and notes (titles opened, unreadable sectors, tracks left out) are singular in the languages that inflect them.
+
 ## [1.8.12] — 2026-12-18
 
 ### Added

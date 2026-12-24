@@ -1035,7 +1035,7 @@
         "undelivered_header": "注意：{count} 條軌道無法寫入輸出，已略過：",
         "undelivered_header_one": "注意：{count} 條軌道無法寫入輸出，已略過：",
         "excluded_header": "注意：{count} 條軌道無法儲存於 {container} 中，將被略過（使用 {keep}:// 以保留它們）：",
-        "excluded_header_one": "注意：{count} 條軌道無法儲存於 {container} 中，將被略過（使用 {keep}:// 以保留它們）：",
+        "excluded_header_one": "注意：{count} 條軌道無法儲存於 {container} 中，將被略過（使用 {keep}:// 以保留它）：",
         "reason": {
             "subtitle": "字幕格式無對應的 {container} 格式",
             "audio": "音訊編碼無對應的 {container} 格式",

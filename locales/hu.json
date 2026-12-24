@@ -1033,9 +1033,9 @@
     },
     "mux": {
         "undelivered_header": "Megjegyzés: {count} adatfolyamot nem sikerült kiírni, ezek kimaradtak:",
-        "undelivered_header_one": "Megjegyzés: {count} adatfolyamot nem sikerült kiírni, ezek kimaradtak:",
+        "undelivered_header_one": "Megjegyzés: {count} adatfolyamot nem sikerült kiírni, ez kimaradt:",
         "excluded_header": "Megjegyzés: {count} sáv nem tárolható {container} formátumban, ezért kimarad (a megőrzésükhöz használd a {keep}:// formátumot):",
-        "excluded_header_one": "Megjegyzés: {count} sáv nem tárolható {container} formátumban, ezért kimarad (a megőrzésükhöz használd a {keep}:// formátumot):",
+        "excluded_header_one": "Megjegyzés: {count} sáv nem tárolható {container} formátumban, ezért kimarad (a megőrzéséhez használd a {keep}:// formátumot):",
         "reason": {
             "subtitle": "a feliratformátumhoz nincs {container}-leképezés",
             "audio": "a hangkodekhez nincs {container}-leképezés",
