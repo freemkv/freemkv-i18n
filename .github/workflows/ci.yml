@@ -112,14 +112,12 @@ jobs:
 
   deny:
     if: "${{ !(github.event_name == 'push' && github.ref_type == 'branch' && github.event.commits[0] != null && github.event.commits[1] == null && startsWith(github.event.head_commit.message, 'v') && contains(github.event.head_commit.message, ': bump version')) }}"
-    runs-on: ubuntu-latest
+    runs-on: ${{ fromJSON((!github.event.pull_request || github.event.pull_request.head.repo.full_name == github.repository) && contains(format(',{0},', vars.CI_LINUX_ARM), ',deny,') && '["self-hosted","linux-arm"]' || '"ubuntu-latest"') }}
     steps:
       - uses: actions/checkout@v7
       - uses: dtolnay/rust-toolchain@stable
-      - uses: EmbarkStudios/cargo-deny-action@v2
-        with:
-          command: check advisories bans licenses sources
-          manifest-path: Cargo.toml
+      - uses: taiki-e/install-action@cargo-deny
+      - run: cargo deny check advisories bans licenses sources
 
   # src/error_codes.rs is a CHECKED-IN copy of libfreemkv's error-code
   # constants: this crate must not DEPEND on libfreemkv (it git-deps the private
