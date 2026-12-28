@@ -606,7 +606,8 @@
             "usage": "  2    Használat: hibás parancs vagy kapcsolók (ez a szöveg is megjelent).",
             "damaged": "  3    Sérült (csak disc:// -> iso:// vagy disc:// -> null://): megtartva és használható, de néhány szektor hiányzik — futtassa újra (--multipass) további helyreállításhoz.",
             "interrupted": "  130  Egy második Ctrl-C azonnali kilépést kényszerített."
-        }
+        },
+        "close_window": "Az ablak bezárásához nyomja meg az Enter billentyűt."
     },
     "gui": {
         "menu": {

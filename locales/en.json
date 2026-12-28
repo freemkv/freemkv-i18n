@@ -606,7 +606,8 @@
             "usage": "  2    Usage: bad command or flags (this text was also printed).",
             "damaged": "  3    Damaged (disc:// -> iso:// or disc:// -> null:// only): kept and usable, but short some sectors — re-run (--multipass) to try for more.",
             "interrupted": "  130  A second Ctrl-C forced an immediate exit."
-        }
+        },
+        "close_window": "Press Enter to close this window."
     },
     "gui": {
         "menu": {

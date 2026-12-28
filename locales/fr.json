@@ -583,7 +583,8 @@
             "usage": "  2    Utilisation : commande ou options incorrectes (ce texte a aussi été affiché).",
             "damaged": "  3    Endommagé (disc:// -> iso:// ou disc:// -> null:// uniquement) : conservé et utilisable, mais il manque des secteurs — relancez (--multipass) pour tenter d'en récupérer davantage.",
             "interrupted": "  130  Un second Ctrl-C a forcé une sortie immédiate."
-        }
+        },
+        "close_window": "Appuyez sur Entrée pour fermer cette fenêtre."
     },
     "help": {
         "unknown_command": "Commande inconnue '{cmd}'. Essayez 'freemkv help' pour une liste des commandes.",

@@ -583,7 +583,8 @@
             "usage": "  2    Gebruik: onjuiste opdracht of vlaggen (deze tekst is ook afgedrukt).",
             "damaged": "  3    Beschadigd (alleen disc:// -> iso:// of disc:// -> null://): bewaard en bruikbaar, maar enkele sectoren ontbreken — voer opnieuw uit (--multipass) om meer te herstellen.",
             "interrupted": "  130  Een tweede Ctrl-C dwong een onmiddellijke afsluiting af."
-        }
+        },
+        "close_window": "Druk op Enter om dit venster te sluiten."
     },
     "help": {
         "unknown_command": "Onbekende opdracht '{cmd}'. Probeer 'freemkv help' voor een lijst met opdrachten.",

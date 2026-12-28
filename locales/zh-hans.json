@@ -606,7 +606,8 @@
             "usage": "  2    用法：命令或参数错误（此文本也已打印）。",
             "damaged": "  3    已损坏（仅限 disc:// -> iso:// 或 disc:// -> null://）：已保留且可用，但缺少部分扇区 — 重新运行（--multipass）以尝试恢复更多。",
             "interrupted": "  130  第二次 Ctrl-C 强制立即退出。"
-        }
+        },
+        "close_window": "按 Enter 键关闭此窗口。"
     },
     "gui": {
         "menu": {

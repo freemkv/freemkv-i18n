@@ -583,7 +583,8 @@
             "usage": "  2    Utilizzo: comando o opzioni errati (questo testo è stato stampato anche).",
             "damaged": "  3    Danneggiato (solo disc:// -> iso:// o disc:// -> null://): conservato e utilizzabile, ma mancano alcuni settori — rieseguire (--multipass) per provare a recuperarne altri.",
             "interrupted": "  130  Un secondo Ctrl-C ha forzato un'uscita immediata."
-        }
+        },
+        "close_window": "Premi Invio per chiudere questa finestra."
     },
     "help": {
         "unknown_command": "Comando sconosciuto '{cmd}'. Prova 'freemkv help' per un elenco dei comandi.",

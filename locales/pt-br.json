@@ -606,7 +606,8 @@
             "usage": "  2    Uso: comando ou opções incorretas (este texto também foi impresso).",
             "damaged": "  3    Danificado (apenas disc:// -> iso:// ou disc:// -> null://): mantido e utilizável, mas faltam alguns setores — execute novamente (--multipass) para tentar recuperar mais.",
             "interrupted": "  130  Um segundo Ctrl-C forçou uma saída imediata."
-        }
+        },
+        "close_window": "Pressione Enter para fechar esta janela."
     },
     "gui": {
         "menu": {

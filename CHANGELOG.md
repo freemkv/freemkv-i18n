@@ -5,6 +5,7 @@
 ### Added
 
 - Strings for the desktop app's Show Log File (`gui.menu.show_log_file`, `gui.alert.log_off_title`, `gui.alert.log_off_body`, `gui.alert.log_turn_on`, `gui.log.log_file_on`, `gui.log.log_file_stale`, `gui.log.log_file_failed`), translated in every locale.
+- `usage.close_window`, for the Windows command line started by a double-click, in every locale.
 
 ## [1.8.14] — 2026-12-28
 

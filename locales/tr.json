@@ -606,7 +606,8 @@
             "usage": "  2    Kullanım: hatalı komut veya bayraklar (bu metin de yazdırıldı).",
             "damaged": "  3    Hasarlı (yalnızca disc:// -> iso:// veya disc:// -> null://): korundu ve kullanılabilir, ancak bazı sektörler eksik — daha fazlasını almak için yeniden çalıştırın (--multipass).",
             "interrupted": "  130  İkinci bir Ctrl-C anında çıkışa zorladı."
-        }
+        },
+        "close_window": "Bu pencereyi kapatmak için Enter'a basın."
     },
     "gui": {
         "menu": {
