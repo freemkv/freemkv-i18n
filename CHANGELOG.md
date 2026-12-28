@@ -2,9 +2,17 @@
 
 ## [1.8.14] — UNRELEASED
 
+### Added
+
+- Messages for the key-service errors E7035–E7041 and for the key-service test's result (`gui.log.keyserver_accepted`, `gui.log.keyserver_unconfirmed`, `gui.log.keyserver_failed`), translated in every locale.
+
 ### Changed
 
-- Carry the 1.8.14 unified release version; no code changes.
+- The E7028 message says the connection failed or was cut off, and what to check.
+
+### Removed
+
+- `gui.log.keyserver_valid`: the test no longer only checks the URL.
 
 ## [1.8.13] — 2026-12-25
 
