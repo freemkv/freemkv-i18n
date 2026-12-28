@@ -95,3 +95,27 @@ fn libfreemkv_code_list_has_not_drifted() {
         source.display()
     );
 }
+
+// The front ends put the localized "Error: E<code>" in front of an error's text, so a text
+// that starts with its own "Error:" shows it twice.
+#[test]
+fn no_error_text_starts_with_its_own_error_label() {
+    let dir = Path::new(env!("CARGO_MANIFEST_DIR")).join("locales");
+    let mut doubled = Vec::new();
+    for entry in std::fs::read_dir(dir).unwrap() {
+        let path = entry.unwrap().path();
+        let text = std::fs::read_to_string(&path).unwrap();
+        let locale: Value = serde_json::from_str(&text).unwrap();
+        let label = lookup_in(&locale, "error.level_error").unwrap();
+        for (key, text) in locale["error"].as_object().unwrap() {
+            let coded = key
+                .strip_prefix('E')
+                .is_some_and(|d| d.parse::<u32>().is_ok());
+            let rest = text.as_str().and_then(|t| t.strip_prefix(label.as_str()));
+            if coded && rest.is_some_and(|r| r.trim_start().starts_with([':', '：'])) {
+                doubled.push(format!("{} {key}", path.file_name().unwrap().display()));
+            }
+        }
+    }
+    assert!(doubled.is_empty(), "{doubled:?}");
+}
