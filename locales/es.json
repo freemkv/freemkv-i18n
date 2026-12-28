@@ -422,7 +422,7 @@
         "E9070": "No se escribió nada — se descartaron todos los fotogramas. La salida habría quedado vacía.",
         "E9071": "Se intentó escribir en la salida después de que ya hubiera terminado o fallado, por lo que no se pudieron guardar los datos.",
         "E9072": "Los datos de las pistas se establecieron después de que ya se hubiera escrito la cabecera de la salida, por lo que no se pudieron aplicar.",
-        "E9073": "Error: la operación ha superado el límite de tiempo por falta de progreso durante demasiado rato.",
+        "E9073": "La operación ha superado el límite de tiempo por falta de progreso durante demasiado rato.",
         "E9074": "MPG necesita una pista de vídeo que pueda contener (MPEG-1/2); este título no tiene ninguna. Use mkv:// en su lugar.",
         "E9075": "La salida MPG terminó con audio o vídeo que no se pudo empaquetar en el flujo de programa, por lo que el archivo está incompleto. Use mkv:// en su lugar.",
         "E9077": "El MKV terminado no superó la comprobación de relectura ({detail}), así que no se colocó en su destino. Vuelve a ripear el título.",

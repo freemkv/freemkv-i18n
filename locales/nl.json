@@ -422,7 +422,7 @@
         "E9070": "Er is niets weggeschreven — elk frame is verworpen. De uitvoer zou leeg zijn geweest.",
         "E9071": "Er werd naar de uitvoer geschreven nadat die al was afgerond of mislukt, dus de gegevens konden niet worden opgeslagen.",
         "E9072": "De spoorgegevens werden ingesteld nadat de header van de uitvoer al was geschreven, dus ze konden niet worden toegepast.",
-        "E9073": "Fout: de bewerking is verlopen omdat er te lang geen voortgang was.",
+        "E9073": "De bewerking is verlopen omdat er te lang geen voortgang was.",
         "E9074": "MPG heeft een videospoor nodig dat het kan bevatten (MPEG-1/2); deze titel heeft er geen. Gebruik in plaats daarvan mkv://.",
         "E9075": "MPG-uitvoer eindigde met audio of video die niet in de programmastroom kon worden verpakt, dus het bestand is onvolledig. Gebruik in plaats daarvan mkv://.",
         "E9077": "De voltooide MKV is niet door de teruglees-controle gekomen ({detail}) en is daarom niet op zijn plaats gezet. Rip de titel opnieuw.",

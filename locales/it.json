@@ -422,7 +422,7 @@
         "E9070": "Non è stato scritto nulla — ogni fotogramma è stato scartato. L'output sarebbe stato vuoto.",
         "E9071": "Si è tentato di scrivere nell'output dopo che era già stato completato o era fallito, quindi i dati non sono stati salvati.",
         "E9072": "I dati delle tracce sono stati impostati dopo che l'intestazione dell'output era già stata scritta, quindi non è stato possibile applicarli.",
-        "E9073": "Errore: l'operazione è scaduta perché non ha fatto progressi per troppo tempo.",
+        "E9073": "L'operazione è scaduta perché non ha fatto progressi per troppo tempo.",
         "E9074": "MPG richiede una traccia video che possa contenere (MPEG-1/2); questo titolo non ne ha. Usa invece mkv://.",
         "E9075": "L'output MPG è terminato con audio o video che non è stato possibile impacchettare nel flusso di programma, quindi il file è incompleto. Usa invece mkv://.",
         "E9077": "L'MKV completato non ha superato il controllo di rilettura ({detail}), quindi non è stato messo al suo posto. Esegui di nuovo il rip del titolo.",

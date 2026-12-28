@@ -422,7 +422,7 @@
         "E9070": "Rien n'a été écrit — chaque image a été rejetée. La sortie aurait été vide.",
         "E9071": "Une écriture a visé la sortie alors qu'elle était déjà terminée ou en échec : les données n'ont pas pu être enregistrées.",
         "E9072": "Les informations des pistes ont été définies après l'écriture de l'en-tête de la sortie : elles n'ont pas pu être appliquées.",
-        "E9073": "Erreur : l'opération a expiré car aucune progression n'a été constatée pendant trop longtemps.",
+        "E9073": "L'opération a expiré car aucune progression n'a été constatée pendant trop longtemps.",
         "E9074": "MPG a besoin d'une piste vidéo qu'il peut contenir (MPEG-1/2) ; ce titre n'en a aucune. Utilisez plutôt mkv://.",
         "E9075": "La sortie MPG s'est terminée avec de l'audio ou de la vidéo impossible à empaqueter dans le flux de programme ; le fichier est donc incomplet. Utilisez plutôt mkv://.",
         "E9077": "Le MKV terminé a échoué à la vérification par relecture ({detail}) ; il n'a donc pas été mis en place. Rippez à nouveau le titre.",
