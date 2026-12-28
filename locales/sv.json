@@ -637,7 +637,8 @@
             "select_all_text": "Markera allt",
             "cut": "Klipp ut",
             "paste": "Klistra in",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "Visa loggfil"
         },
         "col": {
             "type": "Typ",
@@ -871,13 +872,19 @@
             "update_no_version": "Sökning efter uppdateringar misslyckades: ingen version i svaret",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "Loggdetaljnivå är nu Felsökning. Loggfilen är {path}",
+            "log_file_stale": "Inget nytt skrivs till loggfilen så länge Loggdetaljnivå är {level}.",
+            "log_file_failed": "Loggfilen kunde inte skapas: {path}"
         },
         "alert": {
             "rip_title": "En rippning pågår.",
             "rip_body": "Att avsluta stoppar den. Den partiella filen hittills behålls.",
             "stop_quit": "Stoppa och avsluta",
-            "keep_ripping": "Fortsätt rippa"
+            "keep_ripping": "Fortsätt rippa",
+            "log_off_title": "Det finns ingen loggfil än.",
+            "log_off_body": "freemkv skriver den bara när Loggdetaljnivå är Utförlig eller Felsökning. Vill du slå på Felsökning nu? Upprepa sedan det som gick fel och välj Visa loggfil igen.",
+            "log_turn_on": "Slå på Felsökning"
         },
         "panel": {
             "source_msg": "Välj en skivavbild eller videoström",

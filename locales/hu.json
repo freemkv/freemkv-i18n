@@ -637,7 +637,8 @@
             "select_all_text": "Az összes kijelölése",
             "cut": "Kivágás",
             "paste": "Beillesztés",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "Naplófájl megjelenítése"
         },
         "col": {
             "type": "Típus",
@@ -871,13 +872,19 @@
             "update_no_version": "A frissítések keresése sikertelen: a válaszban nincs verzió",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "A napló részletessége mostantól Hibakeresés. A naplófájl: {path}",
+            "log_file_stale": "Amíg a napló részletessége {level}, semmi új nem kerül a naplófájlba.",
+            "log_file_failed": "A naplófájlt nem sikerült létrehozni: {path}"
         },
         "alert": {
             "rip_title": "Kimásolás van folyamatban.",
             "rip_body": "A kilépés leállítja. Az eddigi részleges fájl megmarad.",
             "stop_quit": "Leállítás és kilépés",
-            "keep_ripping": "Kimásolás folytatása"
+            "keep_ripping": "Kimásolás folytatása",
+            "log_off_title": "Még nincs naplófájl.",
+            "log_off_body": "A freemkv csak akkor ír naplófájlt, ha a napló részletessége Részletes vagy Hibakeresés. Bekapcsolja most a Hibakeresést? Ezután ismételje meg, ami nem sikerült, és válassza újra a Naplófájl megjelenítése parancsot.",
+            "log_turn_on": "Hibakeresés bekapcsolása"
         },
         "panel": {
             "source_msg": "Válassz egy lemezképet vagy videó-adatfolyamot",

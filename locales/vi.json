@@ -637,7 +637,8 @@
             "select_all_text": "Chọn tất cả",
             "cut": "Cắt",
             "paste": "Dán",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "Hiện tệp nhật ký"
         },
         "col": {
             "type": "Loại",
@@ -871,13 +872,19 @@
             "update_no_version": "Kiểm tra cập nhật thất bại: không có phiên bản trong phản hồi",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "Chi tiết nhật ký hiện là Gỡ lỗi. Tệp nhật ký: {path}",
+            "log_file_stale": "Không có gì mới được ghi vào tệp nhật ký khi Chi tiết nhật ký là {level}.",
+            "log_file_failed": "Không thể tạo tệp nhật ký: {path}"
         },
         "alert": {
             "rip_title": "Quá trình trích xuất đang diễn ra.",
             "rip_body": "Thoát ứng dụng sẽ dừng quá trình này. Phần tệp đã ghi được vẫn được giữ lại.",
             "stop_quit": "Dừng & Thoát",
-            "keep_ripping": "Tiếp tục trích xuất"
+            "keep_ripping": "Tiếp tục trích xuất",
+            "log_off_title": "Chưa có tệp nhật ký.",
+            "log_off_body": "freemkv chỉ ghi tệp này khi Chi tiết nhật ký là Chi tiết hoặc Gỡ lỗi. Bật Gỡ lỗi ngay bây giờ? Sau đó hãy làm lại thao tác bị lỗi và chọn lại Hiện tệp nhật ký.",
+            "log_turn_on": "Bật Gỡ lỗi"
         },
         "panel": {
             "source_msg": "Chọn một ảnh đĩa hoặc luồng video",

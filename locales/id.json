@@ -637,7 +637,8 @@
             "select_all_text": "Pilih Semua",
             "cut": "Potong",
             "paste": "Tempel",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "Tampilkan File Log"
         },
         "col": {
             "type": "Tipe",
@@ -871,13 +872,19 @@
             "update_no_version": "Pemeriksaan pembaruan gagal: tidak ada versi dalam respons",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "Detail log sekarang Debug. File log ada di {path}",
+            "log_file_stale": "Tidak ada yang baru ditulis ke file log selama Detail log adalah {level}.",
+            "log_file_failed": "File log tidak dapat dibuat: {path}"
         },
         "alert": {
             "rip_title": "Rip sedang berlangsung.",
             "rip_body": "Keluar akan menghentikannya. Berkas parsial sejauh ini tetap disimpan.",
             "stop_quit": "Hentikan & Keluar",
-            "keep_ripping": "Lanjutkan Merip"
+            "keep_ripping": "Lanjutkan Merip",
+            "log_off_title": "Belum ada file log.",
+            "log_off_body": "freemkv hanya menulisnya jika Detail log adalah Terperinci atau Debug. Aktifkan Debug sekarang? Lalu ulangi hal yang gagal dan pilih lagi Tampilkan File Log.",
+            "log_turn_on": "Aktifkan Debug"
         },
         "panel": {
             "source_msg": "Pilih image disc atau stream video",

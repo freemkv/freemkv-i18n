@@ -637,7 +637,8 @@
             "select_all_text": "Seleziona tutto",
             "cut": "Taglia",
             "paste": "Incolla",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "Mostra file di registro"
         },
         "col": {
             "type": "Tipo",
@@ -871,13 +872,19 @@
             "update_no_version": "Verifica aggiornamenti non riuscita: nessuna versione nella risposta",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "Il livello di dettaglio del registro ora è Debug. Il file di registro è {path}",
+            "log_file_stale": "Nel file di registro non viene scritto nulla di nuovo finché il livello di dettaglio del registro è {level}.",
+            "log_file_failed": "Impossibile creare il file di registro: {path}"
         },
         "alert": {
             "rip_title": "È in corso un'estrazione.",
             "rip_body": "Uscendo la interromperai. Il file parziale finora prodotto viene conservato.",
             "stop_quit": "Interrompi ed esci",
-            "keep_ripping": "Continua l'estrazione"
+            "keep_ripping": "Continua l'estrazione",
+            "log_off_title": "Non esiste ancora un file di registro.",
+            "log_off_body": "freemkv lo scrive solo quando il livello di dettaglio del registro è Dettagliato o Debug. Attivare Debug adesso? Poi ripeti ciò che non ha funzionato e scegli di nuovo Mostra file di registro.",
+            "log_turn_on": "Attiva Debug"
         },
         "panel": {
             "source_msg": "Seleziona un'immagine disco o un flusso video",

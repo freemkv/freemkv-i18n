@@ -637,7 +637,8 @@
             "select_all_text": "Выделить все",
             "cut": "Вырезать",
             "paste": "Вставить",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "Показать файл журнала"
         },
         "col": {
             "type": "Тип",
@@ -871,13 +872,19 @@
             "update_no_version": "Не удалось проверить обновления: в ответе нет версии",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "Детализация журнала теперь «Отладка». Файл журнала: {path}",
+            "log_file_stale": "Пока детализация журнала — «{level}», в файл журнала ничего нового не записывается.",
+            "log_file_failed": "Не удалось создать файл журнала: {path}"
         },
         "alert": {
             "rip_title": "Выполняется копирование.",
             "rip_body": "Завершение остановит его. Записанный к этому моменту частичный файл сохраняется.",
             "stop_quit": "Остановить и выйти",
-            "keep_ripping": "Продолжить копирование"
+            "keep_ripping": "Продолжить копирование",
+            "log_off_title": "Файла журнала пока нет.",
+            "log_off_body": "freemkv записывает его, только когда детализация журнала — «Подробно» или «Отладка». Включить «Отладка» сейчас? Затем повторите то, что не удалось, и снова выберите «Показать файл журнала».",
+            "log_turn_on": "Включить отладку"
         },
         "panel": {
             "source_msg": "Выберите образ диска или видеопоток",

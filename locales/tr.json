@@ -637,7 +637,8 @@
             "select_all_text": "Tümünü Seç",
             "cut": "Kes",
             "paste": "Yapıştır",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "Günlük dosyasını göster"
         },
         "col": {
             "type": "Tür",
@@ -871,13 +872,19 @@
             "update_no_version": "Güncelleme denetimi başarısız oldu: yanıtta sürüm yok",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "Günlük ayrıntısı artık Hata ayıklama. Günlük dosyası: {path}",
+            "log_file_stale": "Günlük ayrıntısı {level} iken günlük dosyasına yeni bir şey yazılmaz.",
+            "log_file_failed": "Günlük dosyası oluşturulamadı: {path}"
         },
         "alert": {
             "rip_title": "Bir kopyalama sürüyor.",
             "rip_body": "Çıkmak bunu durduracak. Şu ana kadarki kısmi dosya korunur.",
             "stop_quit": "Durdur ve Çık",
-            "keep_ripping": "Kopyalamaya Devam Et"
+            "keep_ripping": "Kopyalamaya Devam Et",
+            "log_off_title": "Henüz günlük dosyası yok.",
+            "log_off_body": "freemkv bu dosyayı yalnızca günlük ayrıntısı Ayrıntılı veya Hata ayıklama olduğunda yazar. Hata ayıklama şimdi açılsın mı? Ardından sorun çıkaran işlemi yineleyin ve yeniden Günlük dosyasını göster'i seçin.",
+            "log_turn_on": "Hata ayıklamayı aç"
         },
         "panel": {
             "source_msg": "Bir disk imajı veya video akışı seçin",

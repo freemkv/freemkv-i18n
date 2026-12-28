@@ -637,7 +637,8 @@
             "select_all_text": "Vybrat vše",
             "cut": "Vyjmout",
             "paste": "Vložit",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "Zobrazit soubor protokolu"
         },
         "col": {
             "type": "Typ",
@@ -871,13 +872,19 @@
             "update_no_version": "Kontrola aktualizací selhala: v odpovědi chybí verze",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "Podrobnost protokolu je teď Ladění. Soubor protokolu: {path}",
+            "log_file_stale": "Dokud je podrobnost protokolu {level}, do souboru protokolu se nic nového nezapisuje.",
+            "log_file_failed": "Soubor protokolu se nepodařilo vytvořit: {path}"
         },
         "alert": {
             "rip_title": "Probíhá ripování.",
             "rip_body": "Ukončením se zastaví. Dosud vytvořený částečný soubor zůstane zachován.",
             "stop_quit": "Zastavit a ukončit",
-            "keep_ripping": "Pokračovat v ripování"
+            "keep_ripping": "Pokračovat v ripování",
+            "log_off_title": "Soubor protokolu zatím neexistuje.",
+            "log_off_body": "freemkv ho zapisuje, jen když je podrobnost protokolu Podrobný nebo Ladění. Zapnout teď Ladění? Potom zopakujte, co se nezdařilo, a znovu zvolte Zobrazit soubor protokolu.",
+            "log_turn_on": "Zapnout Ladění"
         },
         "panel": {
             "source_msg": "Vyberte obraz disku nebo videostream",

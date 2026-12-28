@@ -637,7 +637,8 @@
             "select_all_text": "Tout sélectionner",
             "cut": "Couper",
             "paste": "Coller",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "Afficher le fichier journal"
         },
         "col": {
             "type": "Type",
@@ -871,13 +872,19 @@
             "update_no_version": "Échec de la recherche de mises à jour : aucune version dans la réponse",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "Le détail du journal est maintenant Débogage. Le fichier journal est {path}",
+            "log_file_stale": "Rien de nouveau n’est écrit dans le fichier journal tant que le détail du journal est {level}.",
+            "log_file_failed": "Impossible de créer le fichier journal : {path}"
         },
         "alert": {
             "rip_title": "Une extraction est en cours.",
             "rip_body": "Quitter l'interrompra. Le fichier partiel obtenu jusqu'ici est conservé.",
             "stop_quit": "Arrêter et quitter",
-            "keep_ripping": "Poursuivre l'extraction"
+            "keep_ripping": "Poursuivre l'extraction",
+            "log_off_title": "Il n’y a pas encore de fichier journal.",
+            "log_off_body": "freemkv n’en écrit un que si le détail du journal est Détaillé ou Débogage. Activer Débogage maintenant ? Reproduisez ensuite le problème et choisissez à nouveau Afficher le fichier journal.",
+            "log_turn_on": "Activer Débogage"
         },
         "panel": {
             "source_msg": "Sélectionnez une image de disque ou un flux vidéo",

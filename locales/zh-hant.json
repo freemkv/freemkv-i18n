@@ -637,7 +637,8 @@
             "select_all_text": "全選",
             "cut": "剪下",
             "paste": "貼上",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "顯示紀錄檔"
         },
         "col": {
             "type": "類型",
@@ -871,13 +872,19 @@
             "update_no_version": "檢查更新失敗：回應中沒有版本資訊",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "紀錄詳細程度現在為「除錯」。紀錄檔：{path}",
+            "log_file_stale": "紀錄詳細程度為「{level}」時，不會向紀錄檔寫入新內容。",
+            "log_file_failed": "無法建立紀錄檔：{path}"
         },
         "alert": {
             "rip_title": "擷取正在進行中。",
             "rip_body": "結束將會停止它。目前的部分檔案會被保留。",
             "stop_quit": "停止並結束",
-            "keep_ripping": "繼續擷取"
+            "keep_ripping": "繼續擷取",
+            "log_off_title": "還沒有紀錄檔。",
+            "log_off_body": "只有當紀錄詳細程度為「詳細」或「除錯」時，freemkv 才會寫入紀錄檔。現在開啟「除錯」嗎？接著重複出錯的操作，再次選擇「顯示紀錄檔」。",
+            "log_turn_on": "開啟除錯"
         },
         "panel": {
             "source_msg": "選擇光碟映像檔或影片串流",

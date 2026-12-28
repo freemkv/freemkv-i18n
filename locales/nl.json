@@ -637,7 +637,8 @@
             "select_all_text": "Alles selecteren",
             "cut": "Knippen",
             "paste": "Plakken",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "Logbestand tonen"
         },
         "col": {
             "type": "Type",
@@ -871,13 +872,19 @@
             "update_no_version": "Controle op updates mislukt: geen versie in antwoord",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "Logdetail staat nu op Debug. Het logbestand is {path}",
+            "log_file_stale": "Er wordt niets nieuws naar het logbestand geschreven zolang Logdetail op {level} staat.",
+            "log_file_failed": "Het logbestand kon niet worden gemaakt: {path}"
         },
         "alert": {
             "rip_title": "Er is een rip bezig.",
             "rip_body": "Afsluiten stopt de rip. Het tot nu toe gedeeltelijke bestand blijft behouden.",
             "stop_quit": "Stoppen en afsluiten",
-            "keep_ripping": "Doorgaan met rippen"
+            "keep_ripping": "Doorgaan met rippen",
+            "log_off_title": "Er is nog geen logbestand.",
+            "log_off_body": "freemkv schrijft het alleen als Logdetail op Uitgebreid of Debug staat. Debug nu inschakelen? Herhaal daarna wat er misging en kies opnieuw Logbestand tonen.",
+            "log_turn_on": "Debug inschakelen"
         },
         "panel": {
             "source_msg": "Selecteer een disc-image of videostream",

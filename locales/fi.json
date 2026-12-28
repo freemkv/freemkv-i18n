@@ -637,7 +637,8 @@
             "select_all_text": "Valitse kaikki",
             "cut": "Leikkaa",
             "paste": "Liitä",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "Näytä lokitiedosto"
         },
         "col": {
             "type": "Tyyppi",
@@ -871,13 +872,19 @@
             "update_no_version": "Päivitysten tarkistus epäonnistui: vastauksessa ei ollut versiota",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "Lokin tarkkuus on nyt Virheenkorjaus. Lokitiedosto on {path}",
+            "log_file_stale": "Lokitiedostoon ei kirjoiteta mitään uutta, kun lokin tarkkuus on {level}.",
+            "log_file_failed": "Lokitiedostoa ei voitu luoda: {path}"
         },
         "alert": {
             "rip_title": "Rippaus on käynnissä.",
             "rip_body": "Lopettaminen pysäyttää sen. Tähän mennessä kertynyt osittainen tiedosto säilytetään.",
             "stop_quit": "Pysäytä ja lopeta",
-            "keep_ripping": "Jatka rippausta"
+            "keep_ripping": "Jatka rippausta",
+            "log_off_title": "Lokitiedostoa ei ole vielä.",
+            "log_off_body": "freemkv kirjoittaa sen vain, kun lokin tarkkuus on Yksityiskohtainen tai Virheenkorjaus. Otetaanko Virheenkorjaus käyttöön nyt? Toista sitten se, mikä epäonnistui, ja valitse uudelleen Näytä lokitiedosto.",
+            "log_turn_on": "Ota Virheenkorjaus käyttöön"
         },
         "panel": {
             "source_msg": "Valitse levykuva tai videovirta",

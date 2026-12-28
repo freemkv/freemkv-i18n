@@ -637,7 +637,8 @@
             "select_all_text": "Selecciona-ho tot",
             "cut": "Retalla",
             "paste": "Enganxa",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "Mostra el fitxer de registre"
         },
         "col": {
             "type": "Tipus",
@@ -871,13 +872,19 @@
             "update_no_version": "La comprovació d'actualitzacions ha fallat: la resposta no conté cap versió",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "El detall del registre ara és Depuració. El fitxer de registre és {path}",
+            "log_file_stale": "No s'escriu res de nou al fitxer de registre mentre el detall del registre sigui {level}.",
+            "log_file_failed": "No s'ha pogut crear el fitxer de registre: {path}"
         },
         "alert": {
             "rip_title": "Hi ha una extracció en curs.",
             "rip_body": "Si sortiu, s'aturarà. El fitxer parcial obtingut fins ara es conserva.",
             "stop_quit": "Atura i surt",
-            "keep_ripping": "Continua extraient"
+            "keep_ripping": "Continua extraient",
+            "log_off_title": "Encara no hi ha cap fitxer de registre.",
+            "log_off_body": "El freemkv només n'escriu un quan el detall del registre és Detallat o Depuració. Voleu activar Depuració ara? Després repetiu el que ha fallat i torneu a triar Mostra el fitxer de registre.",
+            "log_turn_on": "Activa Depuració"
         },
         "panel": {
             "source_msg": "Seleccioneu una imatge de disc o un flux de vídeo",

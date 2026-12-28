@@ -637,7 +637,8 @@
             "select_all_text": "Επιλογή όλων",
             "cut": "Αποκοπή",
             "paste": "Επικόλληση",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "Εμφάνιση του αρχείου καταγραφής στον δίσκο"
         },
         "col": {
             "type": "Τύπος",
@@ -871,13 +872,19 @@
             "update_no_version": "Ο έλεγχος ενημερώσεων απέτυχε: δεν υπάρχει έκδοση στην απάντηση",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "Η λεπτομέρεια καταγραφής είναι τώρα Εντοπισμός σφαλμάτων. Το αρχείο καταγραφής είναι {path}",
+            "log_file_stale": "Δεν γράφεται τίποτα νέο στο αρχείο καταγραφής όσο η λεπτομέρεια καταγραφής είναι {level}.",
+            "log_file_failed": "Δεν ήταν δυνατή η δημιουργία του αρχείου καταγραφής: {path}"
         },
         "alert": {
             "rip_title": "Μια εξαγωγή βρίσκεται σε εξέλιξη.",
             "rip_body": "Ο τερματισμός θα τη σταματήσει. Το μερικό αρχείο μέχρι στιγμής διατηρείται.",
             "stop_quit": "Διακοπή και έξοδος",
-            "keep_ripping": "Συνέχιση εξαγωγής"
+            "keep_ripping": "Συνέχιση εξαγωγής",
+            "log_off_title": "Δεν υπάρχει ακόμη αρχείο καταγραφής.",
+            "log_off_body": "Το freemkv το γράφει μόνο όταν η λεπτομέρεια καταγραφής είναι Αναλυτική ή Εντοπισμός σφαλμάτων. Ενεργοποίηση του Εντοπισμού σφαλμάτων τώρα; Έπειτα επαναλάβετε ό,τι απέτυχε και επιλέξτε ξανά την εμφάνιση του αρχείου.",
+            "log_turn_on": "Ενεργοποίηση εντοπισμού σφαλμάτων"
         },
         "panel": {
             "source_msg": "Επιλέξτε μια εικόνα δίσκου ή ροή βίντεο",

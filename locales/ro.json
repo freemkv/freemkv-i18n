@@ -637,7 +637,8 @@
             "select_all_text": "Selectează tot",
             "cut": "Decupează",
             "paste": "Lipește",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "Afișează fișierul jurnal"
         },
         "col": {
             "type": "Tip",
@@ -871,13 +872,19 @@
             "update_no_version": "Verificarea actualizărilor a eșuat: niciun număr de versiune în răspuns",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "Detaliul jurnalului este acum Depanare. Fișierul jurnal este {path}",
+            "log_file_stale": "Nu se scrie nimic nou în fișierul jurnal cât timp detaliul jurnalului este {level}.",
+            "log_file_failed": "Fișierul jurnal nu a putut fi creat: {path}"
         },
         "alert": {
             "rip_title": "O extragere este în curs.",
             "rip_body": "Dacă ieși, extragerea se va opri. Fișierul parțial de până acum este păstrat.",
             "stop_quit": "Oprește și ieși",
-            "keep_ripping": "Continuă extragerea"
+            "keep_ripping": "Continuă extragerea",
+            "log_off_title": "Nu există încă un fișier jurnal.",
+            "log_off_body": "freemkv îl scrie numai când detaliul jurnalului este Detaliat sau Depanare. Activezi Depanare acum? Apoi repetă ce nu a mers și alege din nou Afișează fișierul jurnal.",
+            "log_turn_on": "Activează Depanare"
         },
         "panel": {
             "source_msg": "Selectează o imagine de disc sau un flux video",

@@ -637,7 +637,8 @@
             "select_all_text": "Seleccionar todo",
             "cut": "Cortar",
             "paste": "Pegar",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "Mostrar archivo de registro"
         },
         "col": {
             "type": "Tipo",
@@ -871,13 +872,19 @@
             "update_no_version": "Error al buscar actualizaciones: no hay ninguna versión en la respuesta",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "El detalle del registro es ahora Depuración. El archivo de registro es {path}",
+            "log_file_stale": "No se escribe nada nuevo en el archivo de registro mientras el detalle del registro sea {level}.",
+            "log_file_failed": "No se ha podido crear el archivo de registro: {path}"
         },
         "alert": {
             "rip_title": "Hay una extracción en curso.",
             "rip_body": "Si sale, se detendrá. Se conserva el archivo parcial obtenido hasta ahora.",
             "stop_quit": "Detener y salir",
-            "keep_ripping": "Seguir extrayendo"
+            "keep_ripping": "Seguir extrayendo",
+            "log_off_title": "Todavía no hay ningún archivo de registro.",
+            "log_off_body": "freemkv solo lo escribe cuando el detalle del registro es Detallado o Depuración. ¿Activar Depuración ahora? Después repita lo que ha fallado y vuelva a elegir Mostrar archivo de registro.",
+            "log_turn_on": "Activar Depuración"
         },
         "panel": {
             "source_msg": "Seleccione una imagen de disco o un flujo de vídeo",

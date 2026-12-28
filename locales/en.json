@@ -637,7 +637,8 @@
             "select_all_text": "Select All",
             "cut": "Cut",
             "paste": "Paste",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "Show Log File"
         },
         "col": {
             "type": "Type",
@@ -871,13 +872,19 @@
             "update_no_version": "Update check failed: no version in response",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "Log detail is now Debug. The log file is {path}",
+            "log_file_stale": "Nothing new is written to the log file while Log detail is {level}.",
+            "log_file_failed": "The log file could not be created: {path}"
         },
         "alert": {
             "rip_title": "A rip is in progress.",
             "rip_body": "Quitting will stop it. The partial file so far is kept.",
             "stop_quit": "Stop & Quit",
-            "keep_ripping": "Keep Ripping"
+            "keep_ripping": "Keep Ripping",
+            "log_off_title": "There is no log file yet.",
+            "log_off_body": "freemkv writes one only when Log detail is Verbose or Debug. Turn on Debug now? Then repeat what went wrong and choose Show Log File again.",
+            "log_turn_on": "Turn On Debug"
         },
         "panel": {
             "source_msg": "Select a disc image or video stream",

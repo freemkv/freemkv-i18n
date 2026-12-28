@@ -637,7 +637,8 @@
             "select_all_text": "Alles auswählen",
             "cut": "Ausschneiden",
             "paste": "Einfügen",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "Protokolldatei anzeigen"
         },
         "col": {
             "type": "Typ",
@@ -871,13 +872,19 @@
             "update_no_version": "Update-Suche fehlgeschlagen: keine Version in der Antwort",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "Der Protokolldetailgrad ist jetzt Debug. Die Protokolldatei ist {path}",
+            "log_file_stale": "Solange der Protokolldetailgrad {level} ist, wird nichts Neues in die Protokolldatei geschrieben.",
+            "log_file_failed": "Die Protokolldatei konnte nicht erstellt werden: {path}"
         },
         "alert": {
             "rip_title": "Ein Rip läuft gerade.",
             "rip_body": "Beim Beenden wird er gestoppt. Die bisherige Teildatei bleibt erhalten.",
             "stop_quit": "Stoppen & Beenden",
-            "keep_ripping": "Weiter rippen"
+            "keep_ripping": "Weiter rippen",
+            "log_off_title": "Es gibt noch keine Protokolldatei.",
+            "log_off_body": "freemkv schreibt sie nur, wenn der Protokolldetailgrad Ausführlich oder Debug ist. Debug jetzt einschalten? Wiederholen Sie dann, was fehlgeschlagen ist, und wählen Sie erneut Protokolldatei anzeigen.",
+            "log_turn_on": "Debug einschalten"
         },
         "panel": {
             "source_msg": "Wählen Sie ein Disc-Abbild oder einen Videostream",

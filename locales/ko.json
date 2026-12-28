@@ -637,7 +637,8 @@
             "select_all_text": "모두 선택",
             "cut": "잘라내기",
             "paste": "붙여넣기",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "로그 파일 보기"
         },
         "col": {
             "type": "유형",
@@ -871,13 +872,19 @@
             "update_no_version": "업데이트 확인 실패: 응답에 버전 정보가 없습니다",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "로그 상세가 이제 디버그입니다. 로그 파일: {path}",
+            "log_file_stale": "로그 상세가 {level}인 동안에는 로그 파일에 새 내용이 기록되지 않습니다.",
+            "log_file_failed": "로그 파일을 만들 수 없습니다: {path}"
         },
         "alert": {
             "rip_title": "추출이 진행 중입니다.",
             "rip_body": "종료하면 중지됩니다. 지금까지의 부분 파일은 유지됩니다.",
             "stop_quit": "중지 및 종료",
-            "keep_ripping": "계속 추출"
+            "keep_ripping": "계속 추출",
+            "log_off_title": "아직 로그 파일이 없습니다.",
+            "log_off_body": "freemkv는 로그 상세가 자세히 또는 디버그일 때만 로그 파일을 기록합니다. 지금 디버그를 켤까요? 그런 다음 문제가 생긴 작업을 다시 하고 로그 파일 보기를 다시 선택하세요.",
+            "log_turn_on": "디버그 켜기"
         },
         "panel": {
             "source_msg": "디스크 이미지 또는 비디오 스트림 선택",

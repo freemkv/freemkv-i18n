@@ -637,7 +637,8 @@
             "select_all_text": "Vybrať všetko",
             "cut": "Vystrihnúť",
             "paste": "Prilepiť",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "Zobraziť súbor záznamu"
         },
         "col": {
             "type": "Typ",
@@ -871,13 +872,19 @@
             "update_no_version": "Kontrola aktualizácií zlyhala: odpoveď neobsahuje verziu",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "Podrobnosť záznamu je teraz Ladenie. Súbor záznamu: {path}",
+            "log_file_stale": "Kým je podrobnosť záznamu {level}, do súboru záznamu sa nič nové nezapisuje.",
+            "log_file_failed": "Súbor záznamu sa nepodarilo vytvoriť: {path}"
         },
         "alert": {
             "rip_title": "Prebieha kopírovanie.",
             "rip_body": "Ukončením sa zastaví. Doteraz vytvorený čiastočný súbor sa zachová.",
             "stop_quit": "Zastaviť a ukončiť",
-            "keep_ripping": "Pokračovať v kopírovaní"
+            "keep_ripping": "Pokračovať v kopírovaní",
+            "log_off_title": "Súbor záznamu zatiaľ neexistuje.",
+            "log_off_body": "freemkv ho zapisuje, len keď je podrobnosť záznamu Podrobné alebo Ladenie. Zapnúť teraz Ladenie? Potom zopakujte, čo zlyhalo, a znova vyberte Zobraziť súbor záznamu.",
+            "log_turn_on": "Zapnúť Ladenie"
         },
         "panel": {
             "source_msg": "Vyberte obraz disku alebo videotok",

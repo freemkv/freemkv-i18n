@@ -637,7 +637,8 @@
             "select_all_text": "Виділити все",
             "cut": "Вирізати",
             "paste": "Вставити",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "Показати файл журналу"
         },
         "col": {
             "type": "Тип",
@@ -871,13 +872,19 @@
             "update_no_version": "Не вдалося перевірити оновлення: у відповіді немає версії",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "Деталізація журналу тепер «Зневадження». Файл журналу: {path}",
+            "log_file_stale": "Поки деталізація журналу — «{level}», до файлу журналу нічого нового не записується.",
+            "log_file_failed": "Не вдалося створити файл журналу: {path}"
         },
         "alert": {
             "rip_title": "Триває копіювання.",
             "rip_body": "Вихід зупинить його. Частковий файл наразі буде збережено.",
             "stop_quit": "Зупинити й вийти",
-            "keep_ripping": "Продовжити копіювання"
+            "keep_ripping": "Продовжити копіювання",
+            "log_off_title": "Файлу журналу ще немає.",
+            "log_off_body": "freemkv записує його, лише коли деталізація журналу — «Докладно» або «Зневадження». Увімкнути «Зневадження» зараз? Потім повторіть те, що не вдалося, і знову виберіть «Показати файл журналу».",
+            "log_turn_on": "Увімкнути зневадження"
         },
         "panel": {
             "source_msg": "Оберіть образ диска або відеопотік",

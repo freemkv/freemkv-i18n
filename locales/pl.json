@@ -637,7 +637,8 @@
             "select_all_text": "Zaznacz wszystko",
             "cut": "Wytnij",
             "paste": "Wklej",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "Pokaż plik dziennika"
         },
         "col": {
             "type": "Typ",
@@ -871,13 +872,19 @@
             "update_no_version": "Sprawdzanie aktualizacji nie powiodło się: brak wersji w odpowiedzi",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "Szczegółowość dziennika to teraz Debugowanie. Plik dziennika: {path}",
+            "log_file_stale": "Gdy szczegółowość dziennika to {level}, do pliku dziennika nie jest zapisywane nic nowego.",
+            "log_file_failed": "Nie udało się utworzyć pliku dziennika: {path}"
         },
         "alert": {
             "rip_title": "Trwa zgrywanie.",
             "rip_body": "Zakończenie je zatrzyma. Dotychczas zapisany częściowy plik zostanie zachowany.",
             "stop_quit": "Zatrzymaj i zakończ",
-            "keep_ripping": "Kontynuuj zgrywanie"
+            "keep_ripping": "Kontynuuj zgrywanie",
+            "log_off_title": "Nie ma jeszcze pliku dziennika.",
+            "log_off_body": "freemkv zapisuje go tylko wtedy, gdy szczegółowość dziennika to Szczegółowy lub Debugowanie. Włączyć teraz Debugowanie? Następnie powtórz to, co się nie udało, i ponownie wybierz Pokaż plik dziennika.",
+            "log_turn_on": "Włącz Debugowanie"
         },
         "panel": {
             "source_msg": "Wybierz obraz płyty lub strumień wideo",

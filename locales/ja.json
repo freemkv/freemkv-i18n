@@ -637,7 +637,8 @@
             "select_all_text": "すべて選択",
             "cut": "切り取り",
             "paste": "貼り付け",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "ログファイルを表示"
         },
         "col": {
             "type": "種類",
@@ -871,13 +872,19 @@
             "update_no_version": "アップデートの確認に失敗しました: 応答にバージョンが含まれていません",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "ログの詳細度を「デバッグ」にしました。ログファイル: {path}",
+            "log_file_stale": "ログの詳細度が「{level}」の間は、ログファイルに新しい内容は書き込まれません。",
+            "log_file_failed": "ログファイルを作成できませんでした: {path}"
         },
         "alert": {
             "rip_title": "リッピングが進行中です。",
             "rip_body": "終了すると停止します。これまでの部分ファイルは保持されます。",
             "stop_quit": "停止して終了",
-            "keep_ripping": "リッピングを続行"
+            "keep_ripping": "リッピングを続行",
+            "log_off_title": "ログファイルはまだありません。",
+            "log_off_body": "freemkv がログファイルに書き込むのは、ログの詳細度が「詳細」または「デバッグ」のときだけです。今すぐ「デバッグ」にしますか? その後、うまくいかなかった操作をもう一度行い、「ログファイルを表示」を選んでください。",
+            "log_turn_on": "デバッグをオンにする"
         },
         "panel": {
             "source_msg": "ディスクイメージまたは映像ストリームを選択",

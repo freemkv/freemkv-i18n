@@ -637,7 +637,8 @@
             "select_all_text": "Selecionar tudo",
             "cut": "Recortar",
             "paste": "Colar",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "Mostrar arquivo de log"
         },
         "col": {
             "type": "Tipo",
@@ -871,13 +872,19 @@
             "update_no_version": "Falha ao verificar atualizações: nenhuma versão na resposta",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "O Detalhe do log agora é Depuração. O arquivo de log é {path}",
+            "log_file_stale": "Nada de novo é gravado no arquivo de log enquanto o Detalhe do log for {level}.",
+            "log_file_failed": "Não foi possível criar o arquivo de log: {path}"
         },
         "alert": {
             "rip_title": "Uma extração está em andamento.",
             "rip_body": "Sair vai interrompê-la. O arquivo parcial gerado até agora é mantido.",
             "stop_quit": "Parar e Sair",
-            "keep_ripping": "Continuar Extraindo"
+            "keep_ripping": "Continuar Extraindo",
+            "log_off_title": "Ainda não há arquivo de log.",
+            "log_off_body": "O freemkv só o grava quando o Detalhe do log é Detalhado ou Depuração. Ativar Depuração agora? Depois, repita o que deu errado e escolha Mostrar arquivo de log de novo.",
+            "log_turn_on": "Ativar Depuração"
         },
         "panel": {
             "source_msg": "Selecione uma imagem de disco ou fluxo de vídeo",

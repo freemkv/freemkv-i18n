@@ -637,7 +637,8 @@
             "select_all_text": "全选",
             "cut": "剪切",
             "paste": "粘贴",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "显示日志文件"
         },
         "col": {
             "type": "类型",
@@ -871,13 +872,19 @@
             "update_no_version": "检查更新失败：响应中没有版本信息",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "日志详细程度现在为“调试”。日志文件：{path}",
+            "log_file_stale": "日志详细程度为“{level}”时，不会向日志文件写入新内容。",
+            "log_file_failed": "无法创建日志文件：{path}"
         },
         "alert": {
             "rip_title": "抓取正在进行中。",
             "rip_body": "退出将停止它。目前已生成的部分文件会保留。",
             "stop_quit": "停止并退出",
-            "keep_ripping": "继续抓取"
+            "keep_ripping": "继续抓取",
+            "log_off_title": "还没有日志文件。",
+            "log_off_body": "只有当日志详细程度为“详细”或“调试”时，freemkv 才会写入日志文件。现在开启“调试”吗？然后重复出错的操作，再次选择“显示日志文件”。",
+            "log_turn_on": "开启调试"
         },
         "panel": {
             "source_msg": "选择一个光盘镜像或视频流",

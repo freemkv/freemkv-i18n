@@ -637,7 +637,8 @@
             "select_all_text": "Markér alt",
             "cut": "Klip",
             "paste": "Sæt ind",
-            "open_folder": "Open Folder…"
+            "open_folder": "Open Folder…",
+            "show_log_file": "Vis logfil"
         },
         "col": {
             "type": "Type",
@@ -871,13 +872,19 @@
             "update_no_version": "Søgning efter opdateringer mislykkedes: ingen version i svaret",
             "bad_number_detail": "“{name}” must be a whole number, not “{value}”. Fix it in the disc details, then start again.",
             "not_disc_folder": "That folder isn't a disc folder: choose the one containing BDMV or VIDEO_TS.",
-            "folder_unreadable": "That folder could not be read: {error}"
+            "folder_unreadable": "That folder could not be read: {error}",
+            "log_file_on": "Logdetalje er nu Fejlfinding. Logfilen er {path}",
+            "log_file_stale": "Der skrives ikke noget nyt i logfilen, så længe Logdetalje er {level}.",
+            "log_file_failed": "Logfilen kunne ikke oprettes: {path}"
         },
         "alert": {
             "rip_title": "Et rip er i gang.",
             "rip_body": "Afslutning stopper det. Den delvise fil indtil nu bevares.",
             "stop_quit": "Stop og afslut",
-            "keep_ripping": "Fortsæt ripning"
+            "keep_ripping": "Fortsæt ripning",
+            "log_off_title": "Der er ingen logfil endnu.",
+            "log_off_body": "freemkv skriver kun en, når Logdetalje er Uddybende eller Fejlfinding. Vil du slå Fejlfinding til nu? Gentag derefter det, der gik galt, og vælg Vis logfil igen.",
+            "log_turn_on": "Slå Fejlfinding til"
         },
         "panel": {
             "source_msg": "Vælg et diskimage eller en videostream",
