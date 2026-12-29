@@ -877,7 +877,7 @@ fn error_message_returns_real_string_not_key_path() {
 fn key_service_failure_codes_do_not_reuse_the_missing_key_wording() {
     let missing_key = error_message(7022);
     let mut seen = Vec::new();
-    for code in [7028u32, 7029, 7030] {
+    for code in [7028u32, 7029, 7030].into_iter().chain(7035..=7041) {
         let msg = error_message(code);
         assert_ne!(
             msg,
