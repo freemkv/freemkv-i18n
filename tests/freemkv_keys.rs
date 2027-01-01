@@ -387,8 +387,11 @@ fn extract(src: &str) -> Result<Extracted, String> {
             Tok::Ident(name) if i >= skip_until => {
                 let pending = is(i + 1, "::") && is(i + 2, "new") && name == "PendingDiag";
                 let bare = !is(i.wrapping_sub(1), ".") && !is(i.wrapping_sub(1), "::");
+                // windows.rs's `self.notice(key, english, args)` forwards to `fmt_or`.
+                let notice = name == "notice" && is(i.wrapping_sub(1), ".") && is(i + 1, "(");
                 let callee = CALLEES.contains(&name.as_str())
                     || pending
+                    || notice
                     || (bare && aliased(&blocks, cur, name));
                 if callee && !is(i.wrapping_sub(1), "fn") {
                     let open = if pending { i + 3 } else { i + 1 };
@@ -428,7 +431,7 @@ fn extract(src: &str) -> Result<Extracted, String> {
                     };
                     match parsed {
                         Some((k, e)) => {
-                            if name == "fmt_or" {
+                            if name == "fmt_or" || notice {
                                 let names = args.get(2).and_then(|a| fmt_arg_names(a));
                                 ex.fmt_args.push((k.clone(), e.clone(), names, line));
                             }
@@ -630,7 +633,27 @@ const ALLOWLIST: &[(&str, &str, usize, Covered, &str)] = &[
         Covered::Forwarder,
         "error.selection_review_reason.<reason> keys are built from the review reason key",
     ),
+    (
+        "windows.rs",
+        "notice",
+        1,
+        Covered::Forwarder,
+        "notice delegates to fmt_or; its callers are checked",
+    ),
 ];
+
+/// The ALLOWLIST `(file, fn)` an app branch may not have yet, so its absence is not stale.
+const MAY_BE_ABSENT: (&str, &str) = ("windows.rs", "notice");
+
+// ALLOWLIST entries that matched no call site.
+fn stale_allowlist_entries(used: &[bool]) -> Vec<String> {
+    ALLOWLIST
+        .iter()
+        .zip(used)
+        .filter(|((f, fun, ..), used)| !**used && (*f, *fun) != MAY_BE_ABSENT)
+        .map(|((f, fun, _, _, why), _)| format!("stale allowlist entry {f} fn {fun} ({why})"))
+        .collect()
+}
 
 /// The ALLOWLIST lookup (I005): matched on `(file, fn)`, then validated against the
 /// entry's expected unparsed-call-site COUNT. A second unparseable call added to an
@@ -807,11 +830,7 @@ fn freemkv_fallback_keys_ship_in_english_with_the_same_text() {
         }
         raw_sources.push((name, text));
     }
-    for (n, (f, fun, _, _, why)) in ALLOWLIST.iter().enumerate() {
-        if !used[n] {
-            problems.push(format!("stale allowlist entry {f} fn {fun} ({why})"));
-        }
-    }
+    problems.extend(stale_allowlist_entries(&used));
     assert!(
         checked.len() > 40,
         "only {} keys extracted from {src:?}; the call shape changed",
@@ -1094,6 +1113,37 @@ fn fmt_or_argument_names_must_match_the_english_placeholders() {
     let mut elsewhere = [false];
     let problems = fmt_arg_problems("y.rs", &ex.fmt_args, &opaque, &mut elsewhere);
     assert_eq!((problems.len(), elsewhere), (5, [false]), "{problems:?}");
+}
+
+#[test]
+fn notice_callers_are_checked_like_fmt_or() {
+    let src = "
+        fn notice(&self, key: &str, english: &str, args: &[(&str, &str)]) {
+            let text = crate::strings::fmt_or(key, english, args);
+        }
+        fn a(&self) {
+            self.notice(\"a.ok\", \"at {path}\", &[(\"path\", p)]);
+            me.notice(\"a.typo\", \"at {path}\", &[(\"pth\", p)]);
+            me.notice(key, \"Done\", &[]);
+            log(self.notice, notice(\"a.free_fn\", \"x\"));
+        }
+    ";
+    let ex = extract(src).unwrap();
+    assert_eq!(keys(&ex), [("a.ok", "at {path}"), ("a.typo", "at {path}")]);
+    let funcs: Vec<_> = ex.unparsed.iter().map(|(f, _)| f.as_str()).collect();
+    assert_eq!(funcs, ["notice", "a"]);
+    assert!(allowlist_check("windows.rs", "notice", 1).is_ok());
+    let problems = fmt_arg_problems("windows.rs", &ex.fmt_args, &[], &mut []);
+    assert_eq!(problems.len(), 1, "{problems:?}");
+    assert!(problems[0].contains(" a.typo:"), "{problems:?}");
+}
+
+#[test]
+fn only_the_notice_forwarder_may_be_absent() {
+    let stale = stale_allowlist_entries(&[false; ALLOWLIST.len()]);
+    assert_eq!(stale.len(), ALLOWLIST.len() - 1, "{stale:?}");
+    assert!(!stale.iter().any(|s| s.contains("fn notice")), "{stale:?}");
+    assert!(stale_allowlist_entries(&[true; ALLOWLIST.len()]).is_empty());
 }
 
 /// en.json key prefixes (ending in `.`) and exact keys that freemkv alone renders, each
