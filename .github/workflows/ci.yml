@@ -15,6 +15,10 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
+# For a runner whose user may not own HOME: rustup refuses to install there.
+env:
+  RUSTUP_INIT_SKIP_SUDO_CHECK: "yes"
+
 # freemkv-i18n has no freemkv dependencies — it is a leaf the front-ends
 # (freemkv, autorip) consume — so no sibling checkout is needed. It carries a
 # build.rs that bakes the `locales/` tree into the binary, and that codegen is
