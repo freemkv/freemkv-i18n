@@ -17,6 +17,7 @@ concurrency:
 
 # For a runner whose user may not own HOME: rustup refuses to install there.
 env:
+  RUSTUP_UPDATE_ROOT: https://static.rust-lang.org/rustup
   RUSTUP_INIT_SKIP_SUDO_CHECK: "yes"
 
 # freemkv-i18n has no freemkv dependencies — it is a leaf the front-ends
