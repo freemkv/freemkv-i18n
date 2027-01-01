@@ -386,6 +386,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Kesalahan: judul '{value}' tidak valid — judul berbasis 1, harus angka >= 1.",
         "interrupted_incomplete": "Terputus — keluaran tidak lengkap dan tidak difinalisasi.",
+        "mux_incomplete": "Mux tidak selesai — keluaran tidak lengkap dan tidak difinalisasi.",
         "invalid_log_level": "Kesalahan: --log-level memerlukan angka 1–4 (mendapat '{value}'). Gunakan 1=warn, 2=info, 3=debug, 4=trace.",
         "info_unknown_url": "'{url}' bukan URL yang valid — gunakan scheme://path (mis. disc://, mkv://movie.mkv).",
         "info_unsupported_url": "Tidak dapat memperoleh info untuk '{url}'.",

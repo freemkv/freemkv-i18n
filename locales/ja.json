@@ -386,6 +386,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "エラー: 無効なタイトル '{value}' です — タイトルは 1 始まりで、1 以上の数値である必要があります。",
         "interrupted_incomplete": "中断されました — 出力は不完全で、確定処理は行われていません。",
+        "mux_incomplete": "mux が完了しませんでした — 出力は不完全で、確定処理は行われていません。",
         "invalid_log_level": "エラー: --log-level には 1〜4 の数値が必要です（'{value}' が指定されました）。1=warn、2=info、3=debug、4=trace を使用してください。",
         "info_unknown_url": "'{url}' は有効な URL ではありません — scheme://path を使用してください（例: disc://、mkv://movie.mkv）。",
         "info_unsupported_url": "'{url}' の情報を取得できません。",

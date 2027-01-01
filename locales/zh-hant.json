@@ -386,6 +386,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "錯誤：無效的標題 '{value}' — 標題從 1 起算，必須是 >= 1 的數字。",
         "interrupted_incomplete": "已中斷 — 輸出不完整且未定案。",
+        "mux_incomplete": "混流未完成 — 輸出不完整且未定案。",
         "invalid_log_level": "錯誤：--log-level 需要 1–4 的數字（收到 '{value}'）。請使用 1=warn、2=info、3=debug、4=trace。",
         "info_unknown_url": "'{url}' 不是有效的 URL — 請使用 scheme://path（例如 disc://、mkv://movie.mkv）。",
         "info_unsupported_url": "無法取得 '{url}' 的資訊。",

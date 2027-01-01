@@ -363,6 +363,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Fout: ongeldige titel '{value}' — titels beginnen bij 1, moet een getal >= 1 zijn.",
         "interrupted_incomplete": "Onderbroken — de uitvoer is onvolledig en is niet afgerond.",
+        "mux_incomplete": "Het muxen is niet voltooid — de uitvoer is onvolledig en is niet afgerond.",
         "invalid_log_level": "Fout: --log-level vereist een getal 1–4 (ontvangen '{value}'). Gebruik 1=waarschuwing, 2=info, 3=debug, 4=trace.",
         "info_unknown_url": "'{url}' is geen geldige URL — gebruik schema://pad (bijv. disc://, mkv://film.mkv).",
         "info_unsupported_url": "Kan geen informatie ophalen voor '{url}'.",

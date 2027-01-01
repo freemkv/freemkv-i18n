@@ -363,6 +363,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Erreur : titre invalide '{value}' — les titres commencent a 1, ce doit etre un nombre >= 1.",
         "interrupted_incomplete": "Interrompu — la sortie est incomplete et n'a pas ete finalisee.",
+        "mux_incomplete": "Le multiplexage ne s'est pas terminé — la sortie est incomplète et n'a pas été finalisée.",
         "invalid_log_level": "Erreur : --log-level nécessite un nombre entre 1 et 4 (reçu : '{value}'). Utilisez 1=avert., 2=info, 3=debug, 4=trace.",
         "info_unknown_url": "'{url}' n'est pas une URL valide — utilisez scheme://chemin (p. ex. disc://, mkv://film.mkv).",
         "info_unsupported_url": "Impossible d'obtenir des informations pour '{url}'.",

@@ -386,6 +386,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "오류: 잘못된 타이틀 '{value}' — 타이틀은 1부터 시작하며 1 이상의 숫자여야 합니다.",
         "interrupted_incomplete": "중단됨 — 출력이 불완전하며 완료 처리되지 않았습니다.",
+        "mux_incomplete": "mux가 끝나지 않았습니다 — 출력이 불완전하며 완료 처리되지 않았습니다.",
         "invalid_log_level": "오류: --log-level에는 1–4의 숫자가 필요합니다 ('{value}' 입력됨). 1=warn, 2=info, 3=debug, 4=trace를 사용하세요.",
         "info_unknown_url": "'{url}'은(는) 유효한 URL이 아닙니다 — scheme://path를 사용하세요 (예: disc://, mkv://movie.mkv).",
         "info_unsupported_url": "'{url}'에 대한 정보를 가져올 수 없습니다.",

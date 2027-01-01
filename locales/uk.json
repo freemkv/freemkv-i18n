@@ -386,6 +386,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Помилка: недійсний розділ '{value}' — розділи нумеруються від 1, має бути числом >= 1.",
         "interrupted_incomplete": "Перервано — вивід неповний і не був фіналізований.",
+        "mux_incomplete": "Мультиплексування не завершилося — вивід неповний і не був фіналізований.",
         "invalid_log_level": "Помилка: --log-level потребує числа 1–4 (отримано '{value}'). Використайте 1=warn, 2=info, 3=debug, 4=trace.",
         "info_unknown_url": "'{url}' не є дійсною URL-адресою — використайте scheme://path (напр., disc://, mkv://movie.mkv).",
         "info_unsupported_url": "Неможливо отримати інформацію для '{url}'.",

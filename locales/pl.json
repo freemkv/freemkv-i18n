@@ -386,6 +386,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Błąd: nieprawidłowy tytuł „{value}” — tytuły są numerowane od 1 i muszą być liczbą >= 1.",
         "interrupted_incomplete": "Przerwano — wynik jest niekompletny i nie został sfinalizowany.",
+        "mux_incomplete": "Multipleksowanie nie zostało ukończone — wynik jest niekompletny i nie został sfinalizowany.",
         "invalid_log_level": "Błąd: --log-level wymaga liczby 1–4 (otrzymano „{value}”). Użyj 1=warn, 2=info, 3=debug, 4=trace.",
         "info_unknown_url": "„{url}” nie jest prawidłowym adresem URL — użyj schemat://ścieżka (np. disc://, mkv://movie.mkv).",
         "info_unsupported_url": "Nie można uzyskać informacji dla „{url}”.",

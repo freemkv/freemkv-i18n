@@ -386,6 +386,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Fejl: ugyldig titel '{value}' — titler er 1-baserede og skal være et tal >= 1.",
         "interrupted_incomplete": "Afbrudt — output er ufuldstændigt og blev ikke færdiggjort.",
+        "mux_incomplete": "Muxingen blev ikke færdig — output er ufuldstændigt og blev ikke færdiggjort.",
         "invalid_log_level": "Fejl: --log-level kræver et tal 1–4 (fik '{value}'). Brug 1=warn, 2=info, 3=debug, 4=trace.",
         "info_unknown_url": "'{url}' er ikke en gyldig URL — brug scheme://path (f.eks. disc://, mkv://movie.mkv).",
         "info_unsupported_url": "Kan ikke hente info for '{url}'.",

@@ -363,6 +363,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Errore: titolo non valido '{value}' — i titoli partono da 1, deve essere un numero >= 1.",
         "interrupted_incomplete": "Interrotto — l'output e incompleto e non e stato finalizzato.",
+        "mux_incomplete": "Il mux non è terminato — l'output è incompleto e non è stato finalizzato.",
         "invalid_log_level": "Errore: --log-level richiede un numero 1–4 (ricevuto '{value}'). Usa 1=avviso, 2=info, 3=debug, 4=trace.",
         "info_unknown_url": "'{url}' non è un URL valido — usa schema://percorso (es. disc://, mkv://film.mkv).",
         "info_unsupported_url": "Impossibile ottenere informazioni per '{url}'.",

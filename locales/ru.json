@@ -386,6 +386,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Ошибка: недопустимый тайтл «{value}» — тайтлы нумеруются с 1 и должны быть числом >= 1.",
         "interrupted_incomplete": "Прервано — вывод неполон и не был финализирован.",
+        "mux_incomplete": "Мультиплексирование не завершилось — вывод неполон и не был финализирован.",
         "invalid_log_level": "Ошибка: --log-level требует число 1–4 (получено «{value}»). Используйте 1=warn, 2=info, 3=debug, 4=trace.",
         "info_unknown_url": "«{url}» не является допустимым URL — используйте scheme://path (например, disc://, mkv://movie.mkv).",
         "info_unsupported_url": "Не удалось получить сведения для «{url}».",

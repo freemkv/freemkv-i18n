@@ -386,6 +386,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Hata: geçersiz başlık '{value}' — başlıklar 1 tabanlıdır, >= 1 olan bir sayı olmalıdır.",
         "interrupted_incomplete": "Kesintiye uğradı — çıktı eksik ve sonlandırılmadı.",
+        "mux_incomplete": "Muxlama tamamlanmadı — çıktı eksik ve sonlandırılmadı.",
         "invalid_log_level": "Hata: --log-level 1–4 arası bir sayı gerektirir ('{value}' alındı). 1=uyarı, 2=bilgi, 3=hata ayıklama, 4=izleme kullanın.",
         "info_unknown_url": "'{url}' geçerli bir URL değil — scheme://path kullanın (örneğin disc://, mkv://movie.mkv).",
         "info_unsupported_url": "'{url}' için bilgi alınamıyor.",

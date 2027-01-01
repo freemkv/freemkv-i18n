@@ -386,6 +386,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Virhe: virheellinen nimike '{value}' — nimikkeet ovat 1-pohjaisia ja niiden on oltava luku >= 1.",
         "interrupted_incomplete": "Keskeytetty — tuloste on epätäydellinen eikä sitä viimeistelty.",
+        "mux_incomplete": "Muksaus ei valmistunut — tuloste on epätäydellinen eikä sitä viimeistelty.",
         "invalid_log_level": "Virhe: --log-level vaatii luvun 1–4 (saatiin '{value}'). Käytä 1=warn, 2=info, 3=debug, 4=trace.",
         "info_unknown_url": "'{url}' ei ole kelvollinen URL — käytä muotoa scheme://path (esim. disc://, mkv://movie.mkv).",
         "info_unsupported_url": "Tietoja kohteelle '{url}' ei voi hakea.",

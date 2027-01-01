@@ -386,6 +386,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Eroare: titlu invalid '{value}' — titlurile încep de la 1, trebuie să fie un număr >= 1.",
         "interrupted_incomplete": "Întrerupt — ieșirea este incompletă și nu a fost finalizată.",
+        "mux_incomplete": "Multiplexarea nu s-a terminat — ieșirea este incompletă și nu a fost finalizată.",
         "invalid_log_level": "Eroare: --log-level necesită un număr 1–4 (s-a primit '{value}'). Folosește 1=warn, 2=info, 3=debug, 4=trace.",
         "info_unknown_url": "'{url}' nu este un URL valid — folosește scheme://path (de ex. disc://, mkv://movie.mkv).",
         "info_unsupported_url": "Nu se pot obține informații pentru '{url}'.",

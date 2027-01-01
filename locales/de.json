@@ -363,6 +363,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Fehler: ungültiger Titel '{value}' — Titel sind 1-basiert und müssen eine Zahl >= 1 sein.",
         "interrupted_incomplete": "Abgebrochen — die Ausgabe ist unvollständig und wurde nicht abgeschlossen.",
+        "mux_incomplete": "Das Muxen lief nicht bis zum Ende — die Ausgabe ist unvollständig und wurde nicht abgeschlossen.",
         "invalid_log_level": "Fehler: --log-level erwartet eine Zahl 1–4 (erhalten: '{value}'). Verwenden Sie 1=Warnung, 2=Info, 3=Debug, 4=Trace.",
         "info_unknown_url": "'{url}' ist keine gültige URL — verwenden Sie scheme://pfad (z. B. disc://, mkv://film.mkv).",
         "info_unsupported_url": "Kann keine Informationen für '{url}' abrufen.",
