@@ -84,15 +84,20 @@ jobs:
     runs-on: ${{ fromJSON((!github.event.pull_request || github.event.pull_request.head.repo.full_name == github.repository) && contains(format(',{0},', vars.CI_LINUX_ARM), ',lint,') && '["self-hosted","linux-arm","dispatch:ram=3G","dispatch:cpu=2"]' || '"ubuntu-latest"') }}
     steps:
       - uses: actions/checkout@v7
+      - uses: ./.github/actions/c-compiler
       # fmt runs on the pinned MSRV toolchain; clippy runs on stable. Linting on
       # stable makes new-lint debt a BLOCKING gate the pinned version would hide.
       # The MSRV pin is installed second so it stays the default toolchain (fmt
       # uses it implicitly); clippy is invoked explicitly with `+stable`.
       - uses: dtolnay/rust-toolchain@02cb101ec7c40f2c49e1d9714d64511d8e1b74de # master
+        env:
+          TMPDIR: ${{ runner.temp }}
         with:
           toolchain: stable
           components: clippy
       - uses: dtolnay/rust-toolchain@02cb101ec7c40f2c49e1d9714d64511d8e1b74de # master
+        env:
+          TMPDIR: ${{ runner.temp }}
         with:
           toolchain: ${{ needs.resolve-msrv.outputs.v }}
           components: rustfmt
@@ -107,7 +112,10 @@ jobs:
     runs-on: ${{ fromJSON((!github.event.pull_request || github.event.pull_request.head.repo.full_name == github.repository) && contains(format(',{0},', vars.CI_LINUX_ARM), ',test,') && '["self-hosted","linux-arm","dispatch:ram=3G","dispatch:cpu=2"]' || '"ubuntu-latest"') }}
     steps:
       - uses: actions/checkout@v7
+      - uses: ./.github/actions/c-compiler
       - uses: dtolnay/rust-toolchain@02cb101ec7c40f2c49e1d9714d64511d8e1b74de # master
+        env:
+          TMPDIR: ${{ runner.temp }}
         with:
           toolchain: ${{ needs.resolve-msrv.outputs.v }}
       - uses: Swatinem/rust-cache@v2
@@ -121,6 +129,8 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: dtolnay/rust-toolchain@02cb101ec7c40f2c49e1d9714d64511d8e1b74de # master
+        env:
+          TMPDIR: ${{ runner.temp }}
         with:
           toolchain: stable
       - uses: taiki-e/install-action@4ce04ff71051d1d43b3c1166c70c1e8a958d8dc9 # v2
@@ -202,7 +212,10 @@ jobs:
           ref: dev
           path: .freemkv-engine-src
           sparse-checkout: src
+      - uses: ./.github/actions/c-compiler
       - uses: dtolnay/rust-toolchain@02cb101ec7c40f2c49e1d9714d64511d8e1b74de # master
+        env:
+          TMPDIR: ${{ runner.temp }}
         with:
           toolchain: ${{ needs.resolve-msrv.outputs.v }}
       - uses: Swatinem/rust-cache@v2
@@ -224,7 +237,10 @@ jobs:
     runs-on: ${{ fromJSON((!github.event.pull_request || github.event.pull_request.head.repo.full_name == github.repository) && contains(format(',{0},', vars.CI_LINUX_ARM), ',coverage,') && '["self-hosted","linux-arm"]' || '"ubuntu-latest"') }}
     steps:
       - uses: actions/checkout@v7
+      - uses: ./.github/actions/c-compiler
       - uses: dtolnay/rust-toolchain@02cb101ec7c40f2c49e1d9714d64511d8e1b74de # master
+        env:
+          TMPDIR: ${{ runner.temp }}
         with:
           toolchain: ${{ needs.resolve-msrv.outputs.v }}
           components: llvm-tools-preview
