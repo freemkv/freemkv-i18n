@@ -363,6 +363,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Fout: ongeldige titel '{value}' — titels beginnen bij 1, moet een getal >= 1 zijn.",
         "interrupted_incomplete": "Onderbroken — de uitvoer is onvolledig en is niet afgerond.",
+        "mux_incomplete": "Het muxen is niet voltooid — de uitvoer is onvolledig en is niet afgerond.",
         "invalid_log_level": "Fout: --log-level vereist een getal 1–4 (ontvangen '{value}'). Gebruik 1=waarschuwing, 2=info, 3=debug, 4=trace.",
         "info_unknown_url": "'{url}' is geen geldige URL — gebruik schema://pad (bijv. disc://, mkv://film.mkv).",
         "info_unsupported_url": "Kan geen informatie ophalen voor '{url}'.",
@@ -583,7 +584,7 @@
             "ok": "  0    Geslaagd.",
             "failed": "  1    Mislukt: geen bruikbare uitvoer, of een andere fout.",
             "usage": "  2    Gebruik: onjuiste opdracht of vlaggen (deze tekst is ook afgedrukt).",
-            "damaged": "  3    Beschadigd (alleen disc:// -> iso:// of disc:// -> null://): bewaard en bruikbaar, maar enkele sectoren ontbreken — voer opnieuw uit (--multipass) om meer te herstellen.",
+            "damaged": "  3    Beschadigd (alleen disc:// -> iso:// of disc:// -> null://): bewaard en bruikbaar, maar enkele sectoren ontbreken — voer bij iso:// opnieuw uit (--multipass) om meer te herstellen.",
             "interrupted": "  130  Een tweede Ctrl-C dwong een onmiddellijke afsluiting af."
         },
         "close_window": "Druk op Enter om dit venster te sluiten."

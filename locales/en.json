@@ -386,6 +386,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Error: invalid title '{value}' — titles are 1-based, must be a number >= 1.",
         "interrupted_incomplete": "Interrupted — output is incomplete and was not finalized.",
+        "mux_incomplete": "The mux did not finish — output is incomplete and was not finalized.",
         "invalid_log_level": "Error: --log-level requires a number 1–4 (got '{value}'). Use 1=warn, 2=info, 3=debug, 4=trace.",
         "info_unknown_url": "'{url}' is not a valid URL — use scheme://path (e.g. disc://, mkv://movie.mkv).",
         "info_unsupported_url": "Cannot get info for '{url}'.",
@@ -606,7 +607,7 @@
             "ok": "  0    Success.",
             "failed": "  1    Failed: no usable output, or any other error.",
             "usage": "  2    Usage: bad command or flags (this text was also printed).",
-            "damaged": "  3    Damaged (disc:// -> iso:// or disc:// -> null:// only): kept and usable, but short some sectors — re-run (--multipass) to try for more.",
+            "damaged": "  3    Damaged (disc:// -> iso:// or disc:// -> null:// only): kept and usable, but short some sectors — for iso://, re-run (--multipass) to try for more.",
             "interrupted": "  130  A second Ctrl-C forced an immediate exit."
         },
         "close_window": "Press Enter to close this window."

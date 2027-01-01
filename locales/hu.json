@@ -386,6 +386,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Hiba: érvénytelen cím: „{value}” — a címek 1-alapúak, >= 1 értékű számnak kell lenniük.",
         "interrupted_incomplete": "Megszakítva — a kimenet hiányos, és nem lett véglegesítve.",
+        "mux_incomplete": "A muxolás nem fejeződött be — a kimenet hiányos, és nem lett véglegesítve.",
         "invalid_log_level": "Hiba: a --log-level 1–4 közötti számot igényel („{value}” érkezett). Használat: 1=warn, 2=info, 3=debug, 4=trace.",
         "info_unknown_url": "A(z) „{url}” nem érvényes URL — használj scheme://path formát (pl. disc://, mkv://movie.mkv).",
         "info_unsupported_url": "Nem szerezhető információ ehhez: „{url}”.",
@@ -606,7 +607,7 @@
             "ok": "  0    Siker.",
             "failed": "  1    Sikertelen: nincs használható kimenet, vagy más hiba történt.",
             "usage": "  2    Használat: hibás parancs vagy kapcsolók (ez a szöveg is megjelent).",
-            "damaged": "  3    Sérült (csak disc:// -> iso:// vagy disc:// -> null://): megtartva és használható, de néhány szektor hiányzik — futtassa újra (--multipass) további helyreállításhoz.",
+            "damaged": "  3    Sérült (csak disc:// -> iso:// vagy disc:// -> null://): megtartva és használható, de néhány szektor hiányzik — iso:// esetén futtassa újra (--multipass) további helyreállításhoz.",
             "interrupted": "  130  Egy második Ctrl-C azonnali kilépést kényszerített."
         },
         "close_window": "Az ablak bezárásához nyomja meg az Enter billentyűt."

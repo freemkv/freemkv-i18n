@@ -386,6 +386,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Error: títol no vàlid «{value}» — els títols comencen per 1 i han de ser un nombre >= 1.",
         "interrupted_incomplete": "Interromput — la sortida és incompleta i no s'ha finalitzat.",
+        "mux_incomplete": "El multiplexat no s'ha completat — la sortida és incompleta i no s'ha finalitzat.",
         "invalid_log_level": "Error: --log-level requereix un nombre de l'1 al 4 (s'ha rebut «{value}»). Useu 1=warn, 2=info, 3=debug, 4=trace.",
         "info_unknown_url": "«{url}» no és una URL vàlida — useu esquema://camí (p. ex. disc://, mkv://movie.mkv).",
         "info_unsupported_url": "No es pot obtenir informació de «{url}».",
@@ -606,7 +607,7 @@
             "ok": "  0    Èxit.",
             "failed": "  1    Fallit: cap sortida utilitzable, o qualsevol altre error.",
             "usage": "  2    Ús: ordre o opcions incorrectes (aquest text també s'ha mostrat).",
-            "damaged": "  3    Danyat (només disc:// -> iso:// o disc:// -> null://): es conserva i és utilitzable, però falten alguns sectors — torneu a executar-ho (--multipass) per intentar-ne més.",
+            "damaged": "  3    Danyat (només disc:// -> iso:// o disc:// -> null://): es conserva i és utilitzable, però falten alguns sectors — per a iso://, torneu a executar-ho (--multipass) per intentar-ne més.",
             "interrupted": "  130  Un segon Ctrl-C ha forçat una sortida immediata."
         },
         "close_window": "Premeu Retorn per tancar aquesta finestra."

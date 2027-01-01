@@ -386,6 +386,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Hata: geçersiz başlık '{value}' — başlıklar 1 tabanlıdır, >= 1 olan bir sayı olmalıdır.",
         "interrupted_incomplete": "Kesintiye uğradı — çıktı eksik ve sonlandırılmadı.",
+        "mux_incomplete": "Muxlama tamamlanmadı — çıktı eksik ve sonlandırılmadı.",
         "invalid_log_level": "Hata: --log-level 1–4 arası bir sayı gerektirir ('{value}' alındı). 1=uyarı, 2=bilgi, 3=hata ayıklama, 4=izleme kullanın.",
         "info_unknown_url": "'{url}' geçerli bir URL değil — scheme://path kullanın (örneğin disc://, mkv://movie.mkv).",
         "info_unsupported_url": "'{url}' için bilgi alınamıyor.",
@@ -606,7 +607,7 @@
             "ok": "  0    Başarılı.",
             "failed": "  1    Başarısız: kullanılabilir çıktı yok veya başka bir hata.",
             "usage": "  2    Kullanım: hatalı komut veya bayraklar (bu metin de yazdırıldı).",
-            "damaged": "  3    Hasarlı (yalnızca disc:// -> iso:// veya disc:// -> null://): korundu ve kullanılabilir, ancak bazı sektörler eksik — daha fazlasını almak için yeniden çalıştırın (--multipass).",
+            "damaged": "  3    Hasarlı (yalnızca disc:// -> iso:// veya disc:// -> null://): korundu ve kullanılabilir, ancak bazı sektörler eksik — iso:// için daha fazlasını almak için yeniden çalıştırın (--multipass).",
             "interrupted": "  130  İkinci bir Ctrl-C anında çıkışa zorladı."
         },
         "close_window": "Bu pencereyi kapatmak için Enter'a basın."

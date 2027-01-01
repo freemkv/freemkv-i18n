@@ -386,6 +386,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "错误：无效的标题 '{value}' —— 标题从 1 起，必须是 >= 1 的数字。",
         "interrupted_incomplete": "已中断 —— 输出不完整且未最终化。",
+        "mux_incomplete": "混流未完成 —— 输出不完整且未最终化。",
         "invalid_log_level": "错误：--log-level 需要 1–4 的数字（收到 '{value}'）。使用 1=warn，2=info，3=debug，4=trace。",
         "info_unknown_url": "'{url}' 不是有效的 URL —— 请使用 scheme://path（例如 disc://、mkv://movie.mkv）。",
         "info_unsupported_url": "无法获取 '{url}' 的信息。",
@@ -606,7 +607,7 @@
             "ok": "  0    成功。",
             "failed": "  1    失败：没有可用的输出，或发生其他错误。",
             "usage": "  2    用法：命令或参数错误（此文本也已打印）。",
-            "damaged": "  3    已损坏（仅限 disc:// -> iso:// 或 disc:// -> null://）：已保留且可用，但缺少部分扇区 — 重新运行（--multipass）以尝试恢复更多。",
+            "damaged": "  3    已损坏（仅限 disc:// -> iso:// 或 disc:// -> null://）：已保留且可用，但缺少部分扇区 — 对于 iso://，重新运行（--multipass）以尝试恢复更多。",
             "interrupted": "  130  第二次 Ctrl-C 强制立即退出。"
         },
         "close_window": "按 Enter 键关闭此窗口。"

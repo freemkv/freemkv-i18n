@@ -386,6 +386,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "エラー: 無効なタイトル '{value}' です — タイトルは 1 始まりで、1 以上の数値である必要があります。",
         "interrupted_incomplete": "中断されました — 出力は不完全で、確定処理は行われていません。",
+        "mux_incomplete": "mux が完了しませんでした — 出力は不完全で、確定処理は行われていません。",
         "invalid_log_level": "エラー: --log-level には 1〜4 の数値が必要です（'{value}' が指定されました）。1=warn、2=info、3=debug、4=trace を使用してください。",
         "info_unknown_url": "'{url}' は有効な URL ではありません — scheme://path を使用してください（例: disc://、mkv://movie.mkv）。",
         "info_unsupported_url": "'{url}' の情報を取得できません。",
@@ -606,7 +607,7 @@
             "ok": "  0    成功。",
             "failed": "  1    失敗: 使用可能な出力がない、またはその他のエラー。",
             "usage": "  2    使用方法: コマンドまたはフラグが不正です（このテキストも表示されました）。",
-            "damaged": "  3    損傷（disc:// -> iso:// または disc:// -> null:// のみ）: 保持され使用可能ですが、一部のセクタが不足しています — 再実行 (--multipass) してさらに回復を試みてください。",
+            "damaged": "  3    損傷（disc:// -> iso:// または disc:// -> null:// のみ）: 保持され使用可能ですが、一部のセクタが不足しています — iso:// の場合は再実行 (--multipass) してさらに回復を試みてください。",
             "interrupted": "  130  2 回目の Ctrl-C により即座に終了しました。"
         },
         "close_window": "Enter キーを押すと、このウィンドウを閉じます。"
