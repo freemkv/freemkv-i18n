@@ -28,6 +28,11 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
+# For a runner whose user may not own HOME: rustup refuses to install there.
+env:
+  RUSTUP_UPDATE_ROOT: https://static.rust-lang.org/rustup
+  RUSTUP_INIT_SKIP_SUDO_CHECK: "yes"
+
 # Runner: CI_NATIVE is tried before CI_LINUX_ARM; CI_MAC_ARM picks macOS legs (comma-separated, no
 # spaces). Entries are the names runs-on tests, not always job ids. Unlisted and forks: GitHub.
 jobs:
@@ -95,6 +100,7 @@ jobs:
     runs-on: ${{ fromJSON((!github.event.pull_request || github.event.pull_request.head.repo.full_name == github.repository) && contains(format(',{0},', vars.CI_MAC_ARM), ',release-tests,') && matrix.os == 'macos-latest' && '["self-hosted","native","macOS","ARM64"]' || (!github.event.pull_request || github.event.pull_request.head.repo.full_name == github.repository) && contains(format(',{0},', vars.CI_LINUX_ARM), ',release-tests,') && matrix.os == 'ubuntu-latest' && '["self-hosted","linux-arm","dispatch:ram=4G","dispatch:cpu=4"]' || toJSON(matrix.os)) }}
     steps:
       - uses: actions/checkout@v7
+      - uses: ./.github/actions/c-compiler
       - uses: dtolnay/rust-toolchain@02cb101ec7c40f2c49e1d9714d64511d8e1b74de # master
         with:
           toolchain: ${{ needs.resolve-msrv.outputs.v }}
@@ -109,6 +115,7 @@ jobs:
     runs-on: ${{ fromJSON((!github.event.pull_request || github.event.pull_request.head.repo.full_name == github.repository) && contains(format(',{0},', vars.CI_LINUX_ARM), ',cross-lint-linux,') && '["self-hosted","linux-arm"]' || '"ubuntu-latest"') }}
     steps:
       - uses: actions/checkout@v7
+      - uses: ./.github/actions/c-compiler
       # clippy runs on stable (matches ci.yml's lint job); build/test stay on
       # the MSRV pin. See ci.yml for why the lint toolchain need not be the MSRV.
       - uses: dtolnay/rust-toolchain@02cb101ec7c40f2c49e1d9714d64511d8e1b74de # master
