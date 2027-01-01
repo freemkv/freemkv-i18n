@@ -606,7 +606,7 @@
             "ok": "  0    Thành công.",
             "failed": "  1    Thất bại: không có đầu ra sử dụng được, hoặc lỗi khác.",
             "usage": "  2    Cách dùng: lệnh hoặc cờ không hợp lệ (văn bản này cũng đã được in ra).",
-            "damaged": "  3    Hư hỏng (chỉ disc:// -> iso:// hoặc disc:// -> null://): được giữ lại và sử dụng được, nhưng thiếu một số sector — chạy lại (--multipass) để thử khôi phục thêm.",
+            "damaged": "  3    Hư hỏng (chỉ disc:// -> iso:// hoặc disc:// -> null://): được giữ lại và sử dụng được, nhưng thiếu một số sector — với iso://, chạy lại (--multipass) để thử khôi phục thêm.",
             "interrupted": "  130  Ctrl-C lần thứ hai buộc thoát ngay lập tức."
         },
         "close_window": "Nhấn Enter để đóng cửa sổ này."

@@ -583,7 +583,7 @@
             "ok": "  0    Erfolg.",
             "failed": "  1    Fehlgeschlagen: keine nutzbare Ausgabe, oder ein anderer Fehler.",
             "usage": "  2    Verwendung: falscher Befehl oder falsche Flags (dieser Text wurde auch ausgegeben).",
-            "damaged": "  3    Beschädigt (nur disc:// -> iso:// oder disc:// -> null://): behalten und nutzbar, aber einige Sektoren fehlen — erneut ausführen (--multipass), um mehr wiederherzustellen.",
+            "damaged": "  3    Beschädigt (nur disc:// -> iso:// oder disc:// -> null://): behalten und nutzbar, aber einige Sektoren fehlen — bei iso:// erneut ausführen (--multipass), um mehr wiederherzustellen.",
             "interrupted": "  130  Ein zweites Ctrl-C erzwang einen sofortigen Abbruch."
         },
         "close_window": "Drücken Sie die Eingabetaste, um dieses Fenster zu schließen."

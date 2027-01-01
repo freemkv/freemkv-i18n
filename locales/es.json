@@ -583,7 +583,7 @@
             "ok": "  0    Éxito.",
             "failed": "  1    Fallido: ninguna salida utilizable, u otro error.",
             "usage": "  2    Uso: comando o indicadores incorrectos (este texto también se imprimió).",
-            "damaged": "  3    Dañado (solo disc:// -> iso:// o disc:// -> null://): se conserva y es utilizable, pero faltan algunos sectores — vuelva a ejecutarlo (--multipass) para intentar recuperar más.",
+            "damaged": "  3    Dañado (solo disc:// -> iso:// o disc:// -> null://): se conserva y es utilizable, pero faltan algunos sectores — con iso://, vuelva a ejecutarlo (--multipass) para intentar recuperar más.",
             "interrupted": "  130  Un segundo Ctrl-C forzó una salida inmediata."
         },
         "close_window": "Pulse Intro para cerrar esta ventana."

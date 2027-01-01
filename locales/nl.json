@@ -583,7 +583,7 @@
             "ok": "  0    Geslaagd.",
             "failed": "  1    Mislukt: geen bruikbare uitvoer, of een andere fout.",
             "usage": "  2    Gebruik: onjuiste opdracht of vlaggen (deze tekst is ook afgedrukt).",
-            "damaged": "  3    Beschadigd (alleen disc:// -> iso:// of disc:// -> null://): bewaard en bruikbaar, maar enkele sectoren ontbreken — voer opnieuw uit (--multipass) om meer te herstellen.",
+            "damaged": "  3    Beschadigd (alleen disc:// -> iso:// of disc:// -> null://): bewaard en bruikbaar, maar enkele sectoren ontbreken — voer bij iso:// opnieuw uit (--multipass) om meer te herstellen.",
             "interrupted": "  130  Een tweede Ctrl-C dwong een onmiddellijke afsluiting af."
         },
         "close_window": "Druk op Enter om dit venster te sluiten."

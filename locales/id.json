@@ -606,7 +606,7 @@
             "ok": "  0    Berhasil.",
             "failed": "  1    Gagal: tidak ada keluaran yang dapat digunakan, atau kesalahan lain.",
             "usage": "  2    Penggunaan: perintah atau flag salah (teks ini juga dicetak).",
-            "damaged": "  3    Rusak (hanya disc:// -> iso:// atau disc:// -> null://): disimpan dan dapat digunakan, tetapi beberapa sektor hilang — jalankan lagi (--multipass) untuk mencoba memulihkan lebih banyak.",
+            "damaged": "  3    Rusak (hanya disc:// -> iso:// atau disc:// -> null://): disimpan dan dapat digunakan, tetapi beberapa sektor hilang — untuk iso://, jalankan lagi (--multipass) untuk mencoba memulihkan lebih banyak.",
             "interrupted": "  130  Ctrl-C kedua memaksa keluar segera."
         },
         "close_window": "Tekan Enter untuk menutup jendela ini."

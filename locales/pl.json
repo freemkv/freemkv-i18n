@@ -606,7 +606,7 @@
             "ok": "  0    Sukces.",
             "failed": "  1    Niepowodzenie: brak użytecznego wyjścia lub inny błąd.",
             "usage": "  2    Użycie: nieprawidłowe polecenie lub flagi (ten tekst również został wypisany).",
-            "damaged": "  3    Uszkodzone (tylko disc:// -> iso:// lub disc:// -> null://): zachowane i użyteczne, ale brakuje niektórych sektorów — uruchom ponownie (--multipass), aby spróbować odzyskać więcej.",
+            "damaged": "  3    Uszkodzone (tylko disc:// -> iso:// lub disc:// -> null://): zachowane i użyteczne, ale brakuje niektórych sektorów — dla iso:// uruchom ponownie (--multipass), aby spróbować odzyskać więcej.",
             "interrupted": "  130  Drugi Ctrl-C wymusił natychmiastowe zakończenie."
         },
         "close_window": "Naciśnij Enter, aby zamknąć to okno."

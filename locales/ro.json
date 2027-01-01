@@ -606,7 +606,7 @@
             "ok": "  0    Succes.",
             "failed": "  1    Eșuat: nicio ieșire utilizabilă, sau o altă eroare.",
             "usage": "  2    Utilizare: comandă sau opțiuni incorecte (acest text a fost de asemenea afișat).",
-            "damaged": "  3    Deteriorat (doar disc:// -> iso:// sau disc:// -> null://): păstrat și utilizabil, dar lipsesc unele sectoare — rulați din nou (--multipass) pentru a încerca să recuperați mai mult.",
+            "damaged": "  3    Deteriorat (doar disc:// -> iso:// sau disc:// -> null://): păstrat și utilizabil, dar lipsesc unele sectoare — pentru iso://, rulați din nou (--multipass) pentru a încerca să recuperați mai mult.",
             "interrupted": "  130  Un al doilea Ctrl-C a forțat o ieșire imediată."
         },
         "close_window": "Apasă Enter pentru a închide această fereastră."

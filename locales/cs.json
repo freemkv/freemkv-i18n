@@ -606,7 +606,7 @@
             "ok": "  0    Úspěch.",
             "failed": "  1    Selhalo: žádný použitelný výstup, nebo jiná chyba.",
             "usage": "  2    Použití: chybný příkaz nebo přepínače (tento text byl také vypsán).",
-            "damaged": "  3    Poškozeno (pouze disc:// -> iso:// nebo disc:// -> null://): zachováno a použitelné, ale chybí některé sektory — spusťte to znovu (--multipass) a zkuste získat víc.",
+            "damaged": "  3    Poškozeno (pouze disc:// -> iso:// nebo disc:// -> null://): zachováno a použitelné, ale chybí některé sektory — u iso:// to spusťte znovu (--multipass) a zkuste získat víc.",
             "interrupted": "  130  Druhé Ctrl-C vynutilo okamžité ukončení."
         },
         "close_window": "Stisknutím klávesy Enter toto okno zavřete."

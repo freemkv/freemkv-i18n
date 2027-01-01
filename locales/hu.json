@@ -606,7 +606,7 @@
             "ok": "  0    Siker.",
             "failed": "  1    Sikertelen: nincs használható kimenet, vagy más hiba történt.",
             "usage": "  2    Használat: hibás parancs vagy kapcsolók (ez a szöveg is megjelent).",
-            "damaged": "  3    Sérült (csak disc:// -> iso:// vagy disc:// -> null://): megtartva és használható, de néhány szektor hiányzik — futtassa újra (--multipass) további helyreállításhoz.",
+            "damaged": "  3    Sérült (csak disc:// -> iso:// vagy disc:// -> null://): megtartva és használható, de néhány szektor hiányzik — iso:// esetén futtassa újra (--multipass) további helyreállításhoz.",
             "interrupted": "  130  Egy második Ctrl-C azonnali kilépést kényszerített."
         },
         "close_window": "Az ablak bezárásához nyomja meg az Enter billentyűt."

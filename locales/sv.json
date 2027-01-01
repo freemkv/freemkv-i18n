@@ -606,7 +606,7 @@
             "ok": "  0    Lyckades.",
             "failed": "  1    Misslyckades: ingen användbar utdata, eller ett annat fel.",
             "usage": "  2    Användning: felaktigt kommando eller flaggor (denna text skrevs också ut).",
-            "damaged": "  3    Skadad (endast disc:// -> iso:// eller disc:// -> null://): behållen och användbar, men saknar några sektorer — kör igen (--multipass) för att försöka hämta mer.",
+            "damaged": "  3    Skadad (endast disc:// -> iso:// eller disc:// -> null://): behållen och användbar, men saknar några sektorer — för iso://: kör igen (--multipass) för att försöka hämta mer.",
             "interrupted": "  130  En andra Ctrl-C tvingade fram en omedelbar avslutning."
         },
         "close_window": "Tryck på Enter för att stänga det här fönstret."

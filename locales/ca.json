@@ -606,7 +606,7 @@
             "ok": "  0    Èxit.",
             "failed": "  1    Fallit: cap sortida utilitzable, o qualsevol altre error.",
             "usage": "  2    Ús: ordre o opcions incorrectes (aquest text també s'ha mostrat).",
-            "damaged": "  3    Danyat (només disc:// -> iso:// o disc:// -> null://): es conserva i és utilitzable, però falten alguns sectors — torneu a executar-ho (--multipass) per intentar-ne més.",
+            "damaged": "  3    Danyat (només disc:// -> iso:// o disc:// -> null://): es conserva i és utilitzable, però falten alguns sectors — per a iso://, torneu a executar-ho (--multipass) per intentar-ne més.",
             "interrupted": "  130  Un segon Ctrl-C ha forçat una sortida immediata."
         },
         "close_window": "Premeu Retorn per tancar aquesta finestra."
