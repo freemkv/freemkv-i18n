@@ -387,6 +387,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Eroare: titlu invalid '{value}' — titlurile încep de la 1, trebuie să fie un număr >= 1.",
         "interrupted_incomplete": "Întrerupt — ieșirea este incompletă și nu a fost finalizată.",
+        "mux_incomplete": "Multiplexarea nu s-a terminat — ieșirea este incompletă și nu a fost finalizată.",
         "invalid_log_level": "Eroare: --log-level necesită un număr 1–4 (s-a primit '{value}'). Folosește 1=warn, 2=info, 3=debug, 4=trace.",
         "info_unknown_url": "'{url}' nu este un URL valid — folosește scheme://path (de ex. disc://, mkv://movie.mkv).",
         "info_unsupported_url": "Nu se pot obține informații pentru '{url}'.",
@@ -607,7 +608,7 @@
             "ok": "  0    Succes.",
             "failed": "  1    Eșuat: nicio ieșire utilizabilă, sau o altă eroare.",
             "usage": "  2    Utilizare: comandă sau opțiuni incorecte (acest text a fost de asemenea afișat).",
-            "damaged": "  3    Deteriorat (doar disc:// -> iso:// sau disc:// -> null://): păstrat și utilizabil, dar lipsesc unele sectoare — rulați din nou (--multipass) pentru a încerca să recuperați mai mult.",
+            "damaged": "  3    Deteriorat (doar disc:// -> iso:// sau disc:// -> null://): păstrat și utilizabil, dar lipsesc unele sectoare — pentru iso://, rulați din nou (--multipass) pentru a încerca să recuperați mai mult.",
             "interrupted": "  130  Un al doilea Ctrl-C a forțat o ieșire imediată."
         },
         "close_window": "Apasă Enter pentru a închide această fereastră."

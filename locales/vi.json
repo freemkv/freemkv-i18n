@@ -387,6 +387,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Lỗi: tiêu đề không hợp lệ '{value}' — tiêu đề đánh số từ 1, phải là số >= 1.",
         "interrupted_incomplete": "Bị gián đoạn — đầu ra chưa hoàn chỉnh và không được hoàn tất.",
+        "mux_incomplete": "Mux chưa hoàn tất — đầu ra chưa hoàn chỉnh và không được hoàn tất.",
         "invalid_log_level": "Lỗi: --log-level cần một số từ 1–4 (nhận '{value}'). Dùng 1=warn, 2=info, 3=debug, 4=trace.",
         "info_unknown_url": "'{url}' không phải URL hợp lệ — dùng scheme://path (ví dụ disc://, mkv://movie.mkv).",
         "info_unsupported_url": "Không thể lấy thông tin cho '{url}'.",
@@ -607,7 +608,7 @@
             "ok": "  0    Thành công.",
             "failed": "  1    Thất bại: không có đầu ra sử dụng được, hoặc lỗi khác.",
             "usage": "  2    Cách dùng: lệnh hoặc cờ không hợp lệ (văn bản này cũng đã được in ra).",
-            "damaged": "  3    Hư hỏng (chỉ disc:// -> iso:// hoặc disc:// -> null://): được giữ lại và sử dụng được, nhưng thiếu một số sector — chạy lại (--multipass) để thử khôi phục thêm.",
+            "damaged": "  3    Hư hỏng (chỉ disc:// -> iso:// hoặc disc:// -> null://): được giữ lại và sử dụng được, nhưng thiếu một số sector — với iso://, chạy lại (--multipass) để thử khôi phục thêm.",
             "interrupted": "  130  Ctrl-C lần thứ hai buộc thoát ngay lập tức."
         },
         "close_window": "Nhấn Enter để đóng cửa sổ này."

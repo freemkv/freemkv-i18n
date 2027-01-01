@@ -387,6 +387,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Błąd: nieprawidłowy tytuł „{value}” — tytuły są numerowane od 1 i muszą być liczbą >= 1.",
         "interrupted_incomplete": "Przerwano — wynik jest niekompletny i nie został sfinalizowany.",
+        "mux_incomplete": "Multipleksowanie nie zostało ukończone — wynik jest niekompletny i nie został sfinalizowany.",
         "invalid_log_level": "Błąd: --log-level wymaga liczby 1–4 (otrzymano „{value}”). Użyj 1=warn, 2=info, 3=debug, 4=trace.",
         "info_unknown_url": "„{url}” nie jest prawidłowym adresem URL — użyj schemat://ścieżka (np. disc://, mkv://movie.mkv).",
         "info_unsupported_url": "Nie można uzyskać informacji dla „{url}”.",
@@ -607,7 +608,7 @@
             "ok": "  0    Sukces.",
             "failed": "  1    Niepowodzenie: brak użytecznego wyjścia lub inny błąd.",
             "usage": "  2    Użycie: nieprawidłowe polecenie lub flagi (ten tekst również został wypisany).",
-            "damaged": "  3    Uszkodzone (tylko disc:// -> iso:// lub disc:// -> null://): zachowane i użyteczne, ale brakuje niektórych sektorów — uruchom ponownie (--multipass), aby spróbować odzyskać więcej.",
+            "damaged": "  3    Uszkodzone (tylko disc:// -> iso:// lub disc:// -> null://): zachowane i użyteczne, ale brakuje niektórych sektorów — dla iso:// uruchom ponownie (--multipass), aby spróbować odzyskać więcej.",
             "interrupted": "  130  Drugi Ctrl-C wymusił natychmiastowe zakończenie."
         },
         "close_window": "Naciśnij Enter, aby zamknąć to okno."

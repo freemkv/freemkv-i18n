@@ -387,6 +387,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Chyba: neplatný titul '{value}' — tituly sú číslované od 1, musí to byť číslo >= 1.",
         "interrupted_incomplete": "Prerušené — výstup je neúplný a nebol dokončený.",
+        "mux_incomplete": "Mux sa nedokončil — výstup je neúplný a nebol dokončený.",
         "invalid_log_level": "Chyba: --log-level vyžaduje číslo 1–4 (zadané '{value}'). Použite 1=warn, 2=info, 3=debug, 4=trace.",
         "info_unknown_url": "'{url}' nie je platná URL — použite scheme://path (napr. disc://, mkv://movie.mkv).",
         "info_unsupported_url": "Nedajú sa získať informácie pre '{url}'.",
@@ -607,7 +608,7 @@
             "ok": "  0    Úspech.",
             "failed": "  1    Zlyhalo: žiadny použiteľný výstup, alebo iná chyba.",
             "usage": "  2    Použitie: nesprávny príkaz alebo prepínače (tento text bol tiež vypísaný).",
-            "damaged": "  3    Poškodené (iba disc:// -> iso:// alebo disc:// -> null://): zachované a použiteľné, ale chýbajú niektoré sektory — spustite znova (--multipass) a skúste získať viac.",
+            "damaged": "  3    Poškodené (iba disc:// -> iso:// alebo disc:// -> null://): zachované a použiteľné, ale chýbajú niektoré sektory — pri iso:// spustite znova (--multipass) a skúste získať viac.",
             "interrupted": "  130  Druhé Ctrl-C vynútilo okamžité ukončenie."
         },
         "close_window": "Stlačením klávesu Enter toto okno zatvoríte."

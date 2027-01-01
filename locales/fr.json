@@ -364,6 +364,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Erreur : titre invalide '{value}' — les titres commencent a 1, ce doit etre un nombre >= 1.",
         "interrupted_incomplete": "Interrompu — la sortie est incomplete et n'a pas ete finalisee.",
+        "mux_incomplete": "Le multiplexage ne s'est pas terminé — la sortie est incomplète et n'a pas été finalisée.",
         "invalid_log_level": "Erreur : --log-level nécessite un nombre entre 1 et 4 (reçu : '{value}'). Utilisez 1=avert., 2=info, 3=debug, 4=trace.",
         "info_unknown_url": "'{url}' n'est pas une URL valide — utilisez scheme://chemin (p. ex. disc://, mkv://film.mkv).",
         "info_unsupported_url": "Impossible d'obtenir des informations pour '{url}'.",
@@ -584,7 +585,7 @@
             "ok": "  0    Succès.",
             "failed": "  1    Échec : aucune sortie utilisable, ou une autre erreur.",
             "usage": "  2    Utilisation : commande ou options incorrectes (ce texte a aussi été affiché).",
-            "damaged": "  3    Endommagé (disc:// -> iso:// ou disc:// -> null:// uniquement) : conservé et utilisable, mais il manque des secteurs — relancez (--multipass) pour tenter d'en récupérer davantage.",
+            "damaged": "  3    Endommagé (disc:// -> iso:// ou disc:// -> null:// uniquement) : conservé et utilisable, mais il manque des secteurs — pour iso://, relancez (--multipass) pour tenter d'en récupérer davantage.",
             "interrupted": "  130  Un second Ctrl-C a forcé une sortie immédiate."
         },
         "close_window": "Appuyez sur Entrée pour fermer cette fenêtre."

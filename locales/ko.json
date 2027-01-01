@@ -387,6 +387,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "오류: 잘못된 타이틀 '{value}' — 타이틀은 1부터 시작하며 1 이상의 숫자여야 합니다.",
         "interrupted_incomplete": "중단됨 — 출력이 불완전하며 완료 처리되지 않았습니다.",
+        "mux_incomplete": "mux가 끝나지 않았습니다 — 출력이 불완전하며 완료 처리되지 않았습니다.",
         "invalid_log_level": "오류: --log-level에는 1–4의 숫자가 필요합니다 ('{value}' 입력됨). 1=warn, 2=info, 3=debug, 4=trace를 사용하세요.",
         "info_unknown_url": "'{url}'은(는) 유효한 URL이 아닙니다 — scheme://path를 사용하세요 (예: disc://, mkv://movie.mkv).",
         "info_unsupported_url": "'{url}'에 대한 정보를 가져올 수 없습니다.",
@@ -607,7 +608,7 @@
             "ok": "  0    성공.",
             "failed": "  1    실패: 사용 가능한 출력이 없거나 다른 오류가 발생했습니다.",
             "usage": "  2    사용법: 잘못된 명령 또는 플래그(이 텍스트도 출력되었습니다).",
-            "damaged": "  3    손상됨(disc:// -> iso:// 또는 disc:// -> null:// 만 해당): 유지되어 사용 가능하지만 일부 섹터가 부족합니다 — 더 복구하려면 다시 실행하세요 (--multipass).",
+            "damaged": "  3    손상됨(disc:// -> iso:// 또는 disc:// -> null:// 만 해당): 유지되어 사용 가능하지만 일부 섹터가 부족합니다 — iso://의 경우 더 복구하려면 다시 실행하세요 (--multipass).",
             "interrupted": "  130  두 번째 Ctrl-C로 즉시 종료되었습니다."
         },
         "close_window": "이 창을 닫으려면 Enter 키를 누르세요."

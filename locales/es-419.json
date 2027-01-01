@@ -387,6 +387,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Error: título inválido '{value}' — los títulos son de base 1, deben ser un número >= 1.",
         "interrupted_incomplete": "Interrumpido — la salida está incompleta y no se finalizó.",
+        "mux_incomplete": "El multiplexado no terminó — la salida está incompleta y no se finalizó.",
         "invalid_log_level": "Error: --log-level requiere un número del 1 al 4 (se obtuvo '{value}'). Usa 1=warn, 2=info, 3=debug, 4=trace.",
         "info_unknown_url": "'{url}' no es una URL válida — usa scheme://path (p. ej. disc://, mkv://movie.mkv).",
         "info_unsupported_url": "No se puede obtener información de '{url}'.",
@@ -607,7 +608,7 @@
             "ok": "  0    Éxito.",
             "failed": "  1    Fallido: ninguna salida utilizable, u otro error.",
             "usage": "  2    Uso: comando o indicadores incorrectos (este texto también se imprimió).",
-            "damaged": "  3    Dañado (solo disc:// -> iso:// o disc:// -> null://): se conserva y es utilizable, pero faltan algunos sectores — vuelva a ejecutarlo (--multipass) para intentar recuperar más.",
+            "damaged": "  3    Dañado (solo disc:// -> iso:// o disc:// -> null://): se conserva y es utilizable, pero faltan algunos sectores — con iso://, vuelva a ejecutarlo (--multipass) para intentar recuperar más.",
             "interrupted": "  130  Un segundo Ctrl-C forzó una salida inmediata."
         },
         "close_window": "Presiona Intro para cerrar esta ventana."

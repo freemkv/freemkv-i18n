@@ -387,6 +387,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Feil: ugyldig tittel «{value}» — titler er 1-baserte og må være et tall >= 1.",
         "interrupted_incomplete": "Avbrutt — utdata er ufullstendig og ble ikke sluttført.",
+        "mux_incomplete": "Muxingen ble ikke ferdig — utdata er ufullstendig og ble ikke sluttført.",
         "invalid_log_level": "Feil: --log-level krever et tall 1–4 (fikk «{value}»). Bruk 1=advarsel, 2=info, 3=feilsøking, 4=sporing.",
         "info_unknown_url": "«{url}» er ikke en gyldig URL — bruk scheme://path (f.eks. disc://, mkv://movie.mkv).",
         "info_unsupported_url": "Kan ikke hente info for «{url}».",
@@ -607,7 +608,7 @@
             "ok": "  0    Vellykket.",
             "failed": "  1    Mislyktes: ingen brukbar utdata, eller en annen feil.",
             "usage": "  2    Bruk: feil kommando eller flagg (denne teksten ble også skrevet ut).",
-            "damaged": "  3    Skadet (kun disc:// -> iso:// eller disc:// -> null://): beholdt og brukbar, men mangler noen sektorer — kjør på nytt (--multipass) for å prøve å hente mer.",
+            "damaged": "  3    Skadet (kun disc:// -> iso:// eller disc:// -> null://): beholdt og brukbar, men mangler noen sektorer — for iso://: kjør på nytt (--multipass) for å prøve å hente mer.",
             "interrupted": "  130  En andre Ctrl-C tvang frem en umiddelbar avslutning."
         },
         "close_window": "Trykk på Enter for å lukke dette vinduet."

@@ -387,6 +387,7 @@
         "generic": "{code} {detail}",
         "invalid_title": "Fel: ogiltig titel '{value}' — titlar är 1-baserade och måste vara ett tal >= 1.",
         "interrupted_incomplete": "Avbruten — utdata är ofullständig och slutfördes inte.",
+        "mux_incomplete": "Muxningen blev inte klar — utdata är ofullständig och slutfördes inte.",
         "invalid_log_level": "Fel: --log-level kräver ett tal 1–4 (fick '{value}'). Använd 1=warn, 2=info, 3=debug, 4=trace.",
         "info_unknown_url": "'{url}' är inte en giltig URL — använd scheme://path (t.ex. disc://, mkv://movie.mkv).",
         "info_unsupported_url": "Kan inte hämta info för '{url}'.",
@@ -607,7 +608,7 @@
             "ok": "  0    Lyckades.",
             "failed": "  1    Misslyckades: ingen användbar utdata, eller ett annat fel.",
             "usage": "  2    Användning: felaktigt kommando eller flaggor (denna text skrevs också ut).",
-            "damaged": "  3    Skadad (endast disc:// -> iso:// eller disc:// -> null://): behållen och användbar, men saknar några sektorer — kör igen (--multipass) för att försöka hämta mer.",
+            "damaged": "  3    Skadad (endast disc:// -> iso:// eller disc:// -> null://): behållen och användbar, men saknar några sektorer — för iso://: kör igen (--multipass) för att försöka hämta mer.",
             "interrupted": "  130  En andra Ctrl-C tvingade fram en omedelbar avslutning."
         },
         "close_window": "Tryck på Enter för att stänga det här fönstret."
