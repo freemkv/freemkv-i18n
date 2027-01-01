@@ -443,7 +443,7 @@
         "E9068": "En mapp innehåller för många filer eller undermappar för att lagras på en skiva: '{path}'.",
         "E9069": "De flesta av den här titelns bildrutor låg utanför skivans egna uppspelningsmarkeringar, så utdata skulle bli grovt ofullständig.",
         "E9070": "Inget skrevs — varje bildruta kasserades. Utdata skulle ha blivit tom.",
-        "E9071": "Något skrevs till utdata efter att de redan hade avslutats eller misslyckats, så datan kunde inte sparas.",
+        "E9071": "Skrivning till utdata skedde efter att processen redan hade avslutats eller misslyckats, vilket innebar att data inte kunde sparas.",
         "E9072": "Spåruppgifterna angavs efter att utdatas huvud redan hade skrivits, så de kunde inte tillämpas.",
         "E9073": "Åtgärden fick timeout eftersom inga framsteg gjordes under för lång tid.",
         "E9074": "MPG behöver ett videospår som det kan innehålla (MPEG-1/2); den här titeln har inget. Använd mkv:// i stället.",
