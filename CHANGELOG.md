@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Added
+
+- Strings for a finished copy with blank parts that could not be decrypted (`rip.undecrypted_blank`), for a drive FreeBSD denies access to (`error.E1001_freebsd`), and for the library's remux queue: a queue file that cannot be written (`server.library.queue_unsaved`, `server.library.queue_unsaved_hint`), a crashed remux (`server.library.panicked`), a new MKV the share cannot put in place (`server.library.unpublished`) and a new file with loss (`server.library.lossy_kept_old`, `server.library.lossy_not_replaced`), translated in every locale.
+
 ## [1.8.15] — 2026-12-30
 
 ### Added
