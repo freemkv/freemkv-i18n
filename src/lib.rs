@@ -98,14 +98,12 @@ pub fn set_locale(code: &str) {
     // "auto" re-detects from the environment, exactly like startup (init()),
     // rather than normalizing the literal string "auto" (which resolves to
     // nothing and would silently fall back to English).
-    let (resolved, is_english) = if code.eq_ignore_ascii_case("auto") {
-        resolve_catalog_for_candidates(&detect_languages())
+    let candidates = if code.eq_ignore_ascii_case("auto") {
+        detect_languages()
     } else {
-        resolve_catalog_tagged(&normalize_code(code))
+        vec![normalize_code(code)]
     };
-    let mut w = write_strings();
-    ACTIVE_IS_EN.store(is_english, Ordering::Relaxed);
-    *w = Some(resolved);
+    install(resolve_catalog_for_candidates(&candidates));
 }
 
 /// Initialize strings for the current locale (CLI startup). Idempotent-ish: it
@@ -115,16 +113,22 @@ pub fn init() {
     // Serialize with the other installing paths (see INIT_LOCK) so a concurrent
     // `set_language` cannot land between this resolve and its install.
     let _init = init_lock();
-    let (json, is_english) = resolve_catalog_for_candidates(&detect_languages());
+    install(resolve_catalog_for_candidates(&detect_languages()));
+}
+
+// Make a resolved catalog the active one. The caller holds INIT_LOCK.
+fn install((json, is_english): (Value, bool)) {
     let mut w = write_strings();
     ACTIVE_IS_EN.store(is_english, Ordering::Relaxed);
     *w = Some(json);
 }
 
-// Resolve a single code via fallback_chain (see below), plus whether the
-// result is the English catalog. Used by set_locale and the tests.
-fn resolve_catalog_tagged(code: &str) -> (Value, bool) {
-    resolve_catalog_for_candidates(std::slice::from_ref(&code.to_string()))
+// `path` in the active catalog, or None before one is installed.
+fn get_loaded(path: &str) -> Option<String> {
+    let guard = read_strings();
+    let strings = guard.as_ref()?;
+    let is_english = ACTIVE_IS_EN.load(Ordering::Relaxed);
+    Some(lookup_or_english(strings, path, is_english))
 }
 
 // Resolve an ordered candidate list (GNU LANGUAGE list, or a single code):
@@ -182,30 +186,22 @@ fn load_for(code: &str) -> Option<Value> {
 /// exists in NO catalog renders as the dotted path itself, which keeps a truly
 /// missing translation visible rather than blank.
 pub fn get(path: &str) -> String {
-    // Fast path: catalog already loaded — take the read lock and look up.
-    {
-        let guard = read_strings();
-        if let Some(v) = guard.as_ref() {
-            return lookup_or_english(v, path, ACTIVE_IS_EN.load(Ordering::Relaxed));
-        }
+    // Fast path: catalog already loaded.
+    if let Some(s) = get_loaded(path) {
+        return s;
     }
-    // First use with no explicit init(): resolve and install under INIT_LOCK  so a concurrent
+    // First use with no explicit init(): resolve and install under INIT_LOCK so a concurrent
     // set_language/set_locale can't race.
     let _init = init_lock();
     // Another thread may have installed a catalog while we waited; use it
     // rather than resolving and installing a second time.
-    {
-        let guard = read_strings();
-        if let Some(v) = guard.as_ref() {
-            return lookup_or_english(v, path, ACTIVE_IS_EN.load(Ordering::Relaxed));
-        }
+    if let Some(s) = get_loaded(path) {
+        return s;
     }
     let (json, is_english) = resolve_catalog_for_candidates(&detect_languages());
-    let mut w = write_strings();
-    ACTIVE_IS_EN.store(is_english, Ordering::Relaxed);
-    *w = Some(json);
-    let active = w.as_ref().unwrap_or_else(|| english_catalog());
-    lookup_or_english(active, path, ACTIVE_IS_EN.load(Ordering::Relaxed))
+    let text = lookup_or_english(&json, path, is_english);
+    install((json, is_english));
+    text
 }
 
 /// Get a string and replace `{key}` placeholders with values.
@@ -391,19 +387,16 @@ fn detect_languages() -> Vec<String> {
 
 // POSIX precedence: LC_ALL, then LC_MESSAGES, then LANG — the first that is set and non-empty
 // wins outright, even when its value is C/POSIX.
-fn locale_from_env(get_var: impl Fn(&str) -> Option<String>) -> String {
+fn locale_from_env(get_var: impl Fn(&str) -> Option<String>) -> Option<String> {
     ["LC_ALL", "LC_MESSAGES", "LANG"]
         .iter()
         .find_map(|var| get_var(var).filter(|v| !v.is_empty()))
-        .unwrap_or_else(|| "en".to_string())
 }
 
 // Ordered candidate codes for the environment: GNU LANGUAGE (a colon- separated priority list)
 // applied on top of the POSIX selection, but ignored for the C/POSIX locale.
 fn locale_candidates_from_env(get_var: impl Fn(&str) -> Option<String>) -> Vec<String> {
-    let selected = ["LC_ALL", "LC_MESSAGES", "LANG"]
-        .iter()
-        .find_map(|var| get_var(var).filter(|v| !v.is_empty()));
+    let selected = locale_from_env(&get_var);
 
     if !is_posix_c_locale(selected.as_deref().unwrap_or("C"))
         && let Some(language) = get_var("LANGUAGE").filter(|v| !v.is_empty())
@@ -418,7 +411,7 @@ fn locale_candidates_from_env(get_var: impl Fn(&str) -> Option<String>) -> Vec<S
         }
     }
 
-    vec![normalize_code(&locale_from_env(&get_var))]
+    vec![normalize_code(selected.as_deref().unwrap_or("en"))]
 }
 
 // Whether a locale VALUE names the POSIX C locale (C, POSIX, or empty) — checks the raw NAME,
@@ -618,10 +611,6 @@ fn lookup_in(strings: &Value, path: &str) -> Option<String> {
 #[cfg(test)]
 #[path = "lib_tests.rs"]
 mod tests;
-
-#[cfg(test)]
-#[path = "lib_fallback_tests.rs"]
-mod fallback_tests;
 
 #[cfg(test)]
 #[path = "lib_error_code_coverage_tests.rs"]

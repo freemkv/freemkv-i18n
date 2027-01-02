@@ -97,13 +97,10 @@ fn fold_language(lang: &str) -> String {
 // attached.
 pub(crate) fn fallback_chain(code: &str) -> Vec<String> {
     let parts: Vec<&str> = code.split('-').filter(|p| !p.is_empty()).collect();
-    let mut out = Vec::with_capacity(parts.len());
-    for n in (1..=parts.len()).rev() {
-        let candidate = parts[..n].join("-");
-        if !out.contains(&candidate) {
-            out.push(candidate);
-        }
-    }
+    let mut out: Vec<String> = (1..=parts.len())
+        .rev()
+        .map(|n| parts[..n].join("-"))
+        .collect();
     if out.is_empty() {
         out.push(code.to_string());
     }

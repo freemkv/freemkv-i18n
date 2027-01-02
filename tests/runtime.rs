@@ -48,7 +48,7 @@ fn the_startup_and_live_switch_paths_select_the_right_catalog() {
         assert_ne!(got, english, "{tag} silently fell back to English");
         assert_eq!(got, simplified, "{tag} must land on the Simplified catalog");
     }
-    for tag in ["zh-Hant-TW", "zh-Hant-HK", "zh_TW"] {
+    for tag in ["zh-Hant-TW", "zh-Hant-HK", "zh_Hant_MO", "zh_TW"] {
         freemkv_i18n::set_locale(tag);
         assert_eq!(
             freemkv_i18n::get(KEY),
