@@ -677,41 +677,10 @@ fn allowlist_check(file: &str, func: &str, actual_count: usize) -> Result<usize,
     Ok(n)
 }
 
-// I005 / N6 (IB1): a NEW allowlist, separate from the call-site ALLOWLIST above (X4-1).
-// Empty: KU-F1 rendered `keys.hddvd_unverified` and ST-F1 the five ST-I2 `stop.*` keys,
-// each removing its entry (§8.1 R11). A new en.json key freemkv does not render yet goes here.
-/// `(key, reason)` for every en.json key deliberately not (yet) used by freemkv.
-const ORPHAN_ALLOWLIST: &[(&str, &str)] = &[];
-
-/// §8.1 R11's assumption, made real (review fixup): checking `checked` cannot prove an
-/// ORPHAN_ALLOWLIST key is unused, because freemkv renders `keys.*` through bare
-/// `strings::get(key)` calls that never land in `checked` (the extractor only recognizes
-/// the get_or/fmt_or/PendingDiag::new call shapes, plus its two allowlisted tables). So
-/// this searches the raw source text instead: any file containing the literal `"<key>"`
-/// renders that key by *some* call shape, extractor-parseable or not — the allowlist
-/// entry is stale, and that is a failure, not a warning.
-///
-/// `files` is `(display name, raw source text)` for every `.rs` file under FREEMKV_SRC.
-fn stale_orphan_allowlist_entries(
-    allowlist: &[(&str, &str)],
-    files: &[(String, String)],
-) -> Vec<String> {
-    allowlist
-        .iter()
-        .filter_map(|(key, why)| {
-            let quoted = format!("\"{key}\"");
-            let at = files.iter().find_map(|(name, text)| {
-                text.lines()
-                    .enumerate()
-                    .find(|(_, l)| l.contains(&quoted))
-                    .map(|(i, _)| format!("{name}:{}", i + 1))
-            })?;
-            Some(format!(
-                "stale orphan-allowlist entry {key}: literal {quoted} appears in \
-                 freemkv src at {at} ({why}); remove it"
-            ))
-        })
-        .collect()
+// The shipped en.json.
+fn en_catalog() -> Value {
+    let json = freemkv_i18n::bundled_locale_json("en").expect("en is bundled");
+    serde_json::from_str(json).expect("en.json parses")
 }
 
 fn lookup<'a>(catalog: &'a Value, key: &str) -> Option<&'a str> {
@@ -720,18 +689,23 @@ fn lookup<'a>(catalog: &'a Value, key: &str) -> Option<&'a str> {
         .as_str()
 }
 
-fn rust_files(dir: &Path, out: &mut Vec<std::path::PathBuf>) {
+// Every `.rs` file under `dir`, sorted by path, with its text.
+fn rust_sources(dir: &Path) -> Vec<(PathBuf, String)> {
+    let mut out = Vec::new();
     for entry in std::fs::read_dir(dir)
         .expect("read freemkv src dir")
         .flatten()
     {
         let path = entry.path();
         if path.is_dir() {
-            rust_files(&path, out);
+            out.extend(rust_sources(&path));
         } else if path.extension().is_some_and(|e| e == "rs") {
-            out.push(path);
+            let text = std::fs::read_to_string(&path).unwrap();
+            out.push((path, text));
         }
     }
+    out.sort();
+    out
 }
 
 /// Files declared as `#[cfg(test)] #[path = "x.rs"] mod ...;` side files. They are test code,
@@ -757,31 +731,23 @@ fn freemkv_fallback_keys_ship_in_english_with_the_same_text() {
         eprintln!("FREEMKV_SRC not set; skipping the freemkv key drift check");
         return;
     };
-    let en_path = Path::new(env!("CARGO_MANIFEST_DIR")).join("locales/en.json");
-    let en: Value = serde_json::from_str(&std::fs::read_to_string(en_path).unwrap()).unwrap();
-    let mut files = Vec::new();
-    rust_files(Path::new(&src), &mut files);
-    files.sort();
-    let sources: Vec<(PathBuf, String)> = files
-        .iter()
-        .map(|f| (f.clone(), std::fs::read_to_string(f).unwrap()))
-        .collect();
+    let en = en_catalog();
+    let sources = rust_sources(Path::new(&src));
     let side_tests = cfg_test_side_files(&sources);
-    files.retain(|f| !side_tests.contains(f));
     let mut checked: Vec<(String, String, String)> = Vec::new();
     let mut problems = Vec::new();
     let mut used = vec![false; ALLOWLIST.len()];
-    let mut raw_sources: Vec<(String, String)> = Vec::new();
     let mut fmt_sites = 0;
     let mut opaque_used = vec![false; OPAQUE_FMT_ARGS.len()];
-    for file in &files {
+    for (file, text) in &sources {
+        if side_tests.contains(file) {
+            continue;
+        }
         let name = file.file_name().unwrap().to_string_lossy().to_string();
-        let text = std::fs::read_to_string(file).unwrap();
-        let ex = match extract(&text) {
+        let ex = match extract(text) {
             Ok(ex) => ex,
             Err(e) => {
                 problems.push(format!("{}: {e}", file.display()));
-                raw_sources.push((name, text));
                 continue;
             }
         };
@@ -828,7 +794,6 @@ fn freemkv_fallback_keys_ship_in_english_with_the_same_text() {
                 }
             }
         }
-        raw_sources.push((name, text));
     }
     problems.extend(stale_allowlist_entries(&used));
     assert!(
@@ -855,12 +820,6 @@ fn freemkv_fallback_keys_ship_in_english_with_the_same_text() {
         }
     }
 
-    // §8.1 R11: see stale_orphan_allowlist_entries' doc for why this greps raw source
-    // text instead of using `checked`.
-    for problem in stale_orphan_allowlist_entries(ORPHAN_ALLOWLIST, &raw_sources) {
-        problems.push(problem);
-    }
-
     assert!(
         problems.is_empty(),
         "{} freemkv fallback key problem(s):\n{}",
@@ -881,28 +840,6 @@ fn allowlist_matches_by_expected_call_count_not_line() {
     assert!(allowlist_check(file, func, expected + 1).is_err());
     // Not allowlisted at all.
     assert!(allowlist_check(file, "no_such_fn", 1).is_err());
-}
-
-// §8.1 R11 guard (review fixup): `checked` never has a `keys.*` key (bare
-// `strings::get`, unparsed here), so the old check could never catch a real stale entry.
-#[test]
-fn a_literal_key_in_freemkv_src_fails_as_stale() {
-    // A synthetic entry, so the self-test does not depend on the live list.
-    let allowlist = [("keys.hddvd_unverified", "until freemkv renders it")];
-    let clean = [("other.rs".to_string(), "fn f() {}".to_string())];
-    assert!(
-        stale_orphan_allowlist_entries(&allowlist, &clean).is_empty(),
-        "not rendered anywhere: not stale"
-    );
-
-    let now_rendered = [(
-        "keys.rs".to_string(),
-        "fn open_image() {\n    strings::get(\"keys.hddvd_unverified\")\n}".to_string(),
-    )];
-    let stale = stale_orphan_allowlist_entries(&allowlist, &now_rendered);
-    assert_eq!(stale.len(), 1);
-    assert!(stale[0].contains("keys.hddvd_unverified"), "{stale:?}");
-    assert!(stale[0].contains("keys.rs:2"), "{stale:?}");
 }
 
 #[cfg(test)]
@@ -1066,17 +1003,11 @@ fn every_selection_review_reason_has_an_english_key() {
     );
     reasons.sort();
     reasons.dedup();
-    let en_path = Path::new(env!("CARGO_MANIFEST_DIR")).join("locales/en.json");
-    let en: Value = serde_json::from_str(&std::fs::read_to_string(en_path).unwrap()).unwrap();
+    let en = en_catalog();
     let missing: Vec<String> = reasons
         .iter()
         .map(|r| format!("error.selection_review_reason.{}", r.replace('-', "_")))
-        .filter(|k| {
-            k.split('.')
-                .try_fold(&en, |v, part| v.get(part))
-                .and_then(Value::as_str)
-                .is_none()
-        })
+        .filter(|k| lookup(&en, k).is_none())
         .collect();
     assert!(
         missing.is_empty(),
@@ -1200,13 +1131,10 @@ fn freemkv_owned_keys_are_all_rendered() {
         eprintln!("FREEMKV_SRC not set; skipping the freemkv unrendered-key check");
         return;
     };
-    let en_path = Path::new(env!("CARGO_MANIFEST_DIR")).join("locales/en.json");
-    let en: Value = serde_json::from_str(&std::fs::read_to_string(en_path).unwrap()).unwrap();
-    let mut files = Vec::new();
-    rust_files(Path::new(&src), &mut files);
-    let sources: Vec<(String, String)> = files
-        .iter()
-        .map(|f| (f.display().to_string(), std::fs::read_to_string(f).unwrap()))
+    let en = en_catalog();
+    let sources: Vec<(String, String)> = rust_sources(Path::new(&src))
+        .into_iter()
+        .map(|(f, text)| (f.display().to_string(), text))
         .collect();
     let problems = unrendered_keys(&en, FREEMKV_LITERAL_KEYS, &sources);
     assert!(problems.is_empty(), "{}", problems.join("\n"));

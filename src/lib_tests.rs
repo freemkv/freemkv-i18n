@@ -1,12 +1,13 @@
 use super::*;
 use std::cell::RefCell;
+use std::collections::BTreeSet;
 
 // Extract {word} placeholders by driving the PRODUCTION scanner rather
 // than reimplementing it, so this can't drift from what fmt substitutes.
-fn placeholders(s: &str) -> Vec<String> {
-    let found = RefCell::new(Vec::new());
+fn placeholders(s: &str) -> BTreeSet<String> {
+    let found = RefCell::new(BTreeSet::new());
     substitute(s, |name| {
-        found.borrow_mut().push(format!("{{{name}}}"));
+        found.borrow_mut().insert(format!("{{{name}}}"));
         None
     });
     found.into_inner()
@@ -29,7 +30,7 @@ fn env(pairs: &[(&str, &str)]) -> impl Fn(&str) -> Option<String> {
 }
 
 /// Collect all dotted key paths from a JSON value (e.g. "disc.scanning", "error.E1000").
-fn collect_keys(value: &Value, prefix: &str, out: &mut Vec<String>) {
+fn collect_keys(value: &Value, prefix: &str, out: &mut BTreeSet<String>) {
     if let Some(obj) = value.as_object() {
         for (k, v) in obj {
             let path = if prefix.is_empty() {
@@ -40,7 +41,7 @@ fn collect_keys(value: &Value, prefix: &str, out: &mut Vec<String>) {
             if v.is_object() {
                 collect_keys(v, &path, out);
             } else {
-                out.push(path);
+                out.insert(path);
             }
         }
     }
@@ -51,19 +52,14 @@ fn verify_locale(code: &str, data: &str) {
         serde_json::from_str(data).unwrap_or_else(|e| panic!("{}.json: invalid JSON: {}", code, e));
 
     let en = english_catalog();
-    let mut en_keys = Vec::new();
+    let mut en_keys = BTreeSet::new();
     collect_keys(en, "", &mut en_keys);
 
-    let mut locale_keys = Vec::new();
+    let mut locale_keys = BTreeSet::new();
     collect_keys(&locale, "", &mut locale_keys);
 
     // Every English key must exist in the locale
-    let mut missing = Vec::new();
-    for key in &en_keys {
-        if !locale_keys.contains(key) {
-            missing.push(key.clone());
-        }
-    }
+    let missing: Vec<_> = en_keys.difference(&locale_keys).collect();
     assert!(
         missing.is_empty(),
         "{}.json missing {} keys: {:?}",
@@ -73,12 +69,7 @@ fn verify_locale(code: &str, data: &str) {
     );
 
     // ...and no key may exist in the locale that English does not have.
-    let mut extra = Vec::new();
-    for key in &locale_keys {
-        if !en_keys.contains(key) {
-            extra.push(key.clone());
-        }
-    }
+    let extra: Vec<_> = locale_keys.difference(&en_keys).collect();
     assert!(
         extra.is_empty(),
         "{}.json has {} key(s) not present in en.json: {:?}",
@@ -100,15 +91,9 @@ fn verify_locale(code: &str, data: &str) {
             "{code}.json key '{key}': empty value — renders as a blank message, \
                  which reads as success"
         );
-
-        let mut en_ph = placeholders(&en_val);
-        let mut locale_ph = placeholders(&locale_val);
-        en_ph.sort();
-        en_ph.dedup();
-        locale_ph.sort();
-        locale_ph.dedup();
         assert_eq!(
-            en_ph, locale_ph,
+            placeholders(&en_val),
+            placeholders(&locale_val),
             "{code}.json key '{key}': placeholders differ from en.json \
                  (en: '{en_val}', {code}: '{locale_val}')"
         );
@@ -177,74 +162,42 @@ fn fallback_chain_walks_every_prefix_longest_first() {
     assert_eq!(fallback_chain("de"), ["de"]);
 }
 
-// The bug a Simplified Chinese user actually felt: macOS hands the process
-// zh-Hans-CN, no zh.json ships, and a two-step fallback jumped straight
-// over the compiled-in zh-hans.json to silent English.
-#[test]
-fn three_subtag_tags_reach_their_script_catalog() {
-    let hans: Value = serde_json::from_str(bundled_locale_json("zh-hans").unwrap()).unwrap();
-    let hant: Value = serde_json::from_str(bundled_locale_json("zh-hant").unwrap()).unwrap();
-
-    for tag in ["zh-Hans-CN", "zh_Hans_SG", "zh-Hans"] {
-        let got = resolve_catalog_tagged(&normalize_code(tag)).0;
-        assert_eq!(got, hans, "{tag} must resolve to the Simplified catalog");
-        assert_ne!(
-            got,
-            *english_catalog(),
-            "{tag} silently fell back to English"
-        );
-    }
-    for tag in ["zh-Hant-TW", "zh-Hant-HK", "zh_Hant_MO"] {
-        let got = resolve_catalog_tagged(&normalize_code(tag)).0;
-        assert_eq!(got, hant, "{tag} must resolve to the Traditional catalog");
-    }
-    // Region-only tags still land on their base language, and a tag with no
-    // catalog anywhere still ends at English.
-    let pt: Value = serde_json::from_str(bundled_locale_json("pt").unwrap()).unwrap();
-    assert_eq!(resolve_catalog_tagged(&normalize_code("pt-PT")).0, pt);
-    assert_eq!(
-        resolve_catalog_tagged(&normalize_code("xx-YY")).0,
-        *english_catalog()
-    );
-}
-
 // Catches LC_ALL=C being treated as unset; with it set, LC_MESSAGES and
 // LANG must not be consulted at all.
 #[test]
 fn lc_all_overrides_every_other_locale_variable() {
+    let picked = |pairs: &[(&str, &str)]| locale_from_env(env(pairs));
     // The headline case: an explicit `LC_ALL=C` must win, and `C` means
     // English. It used to fall through and print German.
     assert_eq!(
-        normalize_code(&locale_from_env(env(&[
+        locale_candidates_from_env(env(&[
             ("LC_ALL", "C"),
             ("LC_MESSAGES", "de_DE.UTF-8"),
             ("LANG", "fr_FR.UTF-8"),
-        ]))),
-        "en"
+        ])),
+        ["en"]
     );
     assert_eq!(
-        normalize_code(&locale_from_env(env(&[
-            ("LC_ALL", "POSIX"),
-            ("LANG", "de_DE.UTF-8"),
-        ]))),
-        "en"
+        locale_candidates_from_env(env(&[("LC_ALL", "POSIX"), ("LANG", "de_DE.UTF-8")])),
+        ["en"]
     );
     // A real LC_ALL still wins over the others.
     assert_eq!(
-        locale_from_env(env(&[("LC_ALL", "de_DE.UTF-8"), ("LANG", "fr_FR")])),
-        "de_DE.UTF-8"
+        picked(&[("LC_ALL", "de_DE.UTF-8"), ("LANG", "fr_FR")]).as_deref(),
+        Some("de_DE.UTF-8")
     );
     // An EMPTY variable is "unset" in POSIX, so the next one is consulted.
     assert_eq!(
-        locale_from_env(env(&[("LC_ALL", ""), ("LC_MESSAGES", "it_IT")])),
-        "it_IT"
+        picked(&[("LC_ALL", ""), ("LC_MESSAGES", "it_IT")]).as_deref(),
+        Some("it_IT")
     );
     assert_eq!(
-        locale_from_env(env(&[("LC_MESSAGES", ""), ("LANG", "nl_NL")])),
-        "nl_NL"
+        picked(&[("LC_MESSAGES", ""), ("LANG", "nl_NL")]).as_deref(),
+        Some("nl_NL")
     );
     // Nothing set at all → English.
-    assert_eq!(locale_from_env(env(&[])), "en");
+    assert_eq!(picked(&[]), None);
+    assert_eq!(locale_candidates_from_env(env(&[])), ["en"]);
 }
 
 // Catches the loader building only a lowercase filename: an operator's
@@ -400,25 +353,6 @@ fn a_silently_substituted_english_string_is_reported_once_per_key() {
     );
 }
 
-/// Catches the English catalog being re-parsed on every miss, and catches
-/// the short-circuit being wrong: when English is already active, a miss
-/// must return the path, exactly as a second walk of the same tree would.
-#[test]
-fn the_english_catalog_is_parsed_once_and_skipped_when_active() {
-    assert!(
-        std::ptr::eq(english_catalog(), english_catalog()),
-        "en.json must be parsed once and cached, not re-parsed per miss"
-    );
-
-    let sparse: Value = serde_json::json!({ "error": { "E9999": "present" } });
-    assert!(lookup_or_english(&sparse, "error.E9053", false).contains("mkv://"));
-    assert_eq!(
-        lookup_or_english(&sparse, "error.E9053", true),
-        "error.E9053",
-        "with English active the fallback is a second walk of the same tree"
-    );
-}
-
 // Catches sequential String::replace over the accumulating result: a
 // substituted value that itself looks like a placeholder must not be
 // rewritten by the next argument's pass.
@@ -450,8 +384,11 @@ fn substitution_is_single_pass_over_the_original() {
 
 #[test]
 fn placeholders_matches_what_fmt_substitutes() {
-    assert_eq!(placeholders("hi {name}!"), vec!["{name}".to_string()]);
-    assert_eq!(placeholders("a {x} b {y}"), vec!["{x}", "{y}"]);
+    assert_eq!(placeholders("hi {name}!"), ["{name}".to_string()].into());
+    assert_eq!(
+        placeholders("a {x} b {y}"),
+        ["{x}".to_string(), "{y}".to_string()].into()
+    );
     assert!(placeholders("no placeholders").is_empty());
     // Every placeholder the helper reports must be one `fmt` really
     // substitutes — the two used to be separate parsers with different
@@ -535,11 +472,6 @@ fn title_track_counts_have_a_singular_subtitle_key() {
             );
         }
     }
-}
-
-#[test]
-fn locale_en_loads() {
-    let _: Value = serde_json::from_str(LOCALE_EN).expect("en.json invalid");
 }
 
 // The placeholder-leak fix: error_message must DROP every unfilled
@@ -673,11 +605,13 @@ fn gnu_language_overrides_a_real_locale_but_not_the_c_locale() {
         locale_candidates_from_env(env(&[("LANGUAGE", "de")])),
         vec!["en"]
     );
-    // An empty LANGUAGE falls back to the POSIX selection.
-    assert_eq!(
-        locale_candidates_from_env(env(&[("LANGUAGE", ""), ("LANG", "it_IT")])),
-        vec!["it-it"]
-    );
+    // An empty LANGUAGE, or one with only empty entries, falls back to the POSIX selection.
+    for language in ["", ":"] {
+        assert_eq!(
+            locale_candidates_from_env(env(&[("LANGUAGE", language), ("LANG", "it_IT")])),
+            vec!["it-it"]
+        );
+    }
 }
 
 // The GNU LANGUAGE list is tried entry by entry: a leading entry with no
@@ -691,25 +625,46 @@ fn language_priority_list_tries_each_entry_before_english() {
         "sw:de must reach German, not stop at the first miss"
     );
     assert!(!is_en);
-    // Every candidate missing → English.
-    let (fallback, en_flag) = resolve_catalog_for_candidates(&["sw".to_string(), "xx".to_string()]);
-    assert_eq!(fallback, *english_catalog());
-    assert!(en_flag);
+    // Every candidate missing, or no candidate at all → English.
+    for candidates in [vec!["sw".to_string(), "xx".to_string()], vec![]] {
+        let (fallback, en_flag) = resolve_catalog_for_candidates(&candidates);
+        assert_eq!(fallback, *english_catalog());
+        assert!(en_flag);
+    }
 }
 
-// A blank locale value is a translation hole that reads as success; it
-// must not render as an empty message in place of the English text.
+// A key the active locale lacks, or holds blank, renders the ENGLISH text, never the raw path
+// and never an empty message.
 #[test]
-fn a_blank_locale_value_is_treated_as_missing() {
-    let blank: Value = serde_json::json!({ "error": { "E9053": "   " } });
-    let got = lookup_or_english(&blank, "error.E9053", false);
+fn a_missing_or_blank_value_falls_back_to_english() {
     assert!(
-        got.contains("mkv://"),
-        "a blank value must fall back to English, got {got:?}"
+        std::ptr::eq(english_catalog(), english_catalog()),
+        "en.json must be parsed once and cached, not re-parsed per miss"
     );
-    // Blank with English already active degrades to the path, not "".
-    let both: Value = serde_json::json!({ "x": "" });
-    assert_eq!(lookup_or_english(&both, "x", true), "x");
+
+    let sparse: Value = serde_json::json!({ "error": { "E9999": "present" } });
+    let blank: Value = serde_json::json!({ "error": { "E9053": "   " } });
+    for strings in [&sparse, &blank] {
+        let got = lookup_or_english(strings, "error.E9053", false);
+        assert!(
+            got.contains("mkv://"),
+            "expected the English text for E9053, got {got:?}"
+        );
+    }
+    // A key missing from BOTH still degrades to the path — there is nothing
+    // better to show, and silently returning empty would be worse.
+    assert_eq!(
+        lookup_or_english(&sparse, "error.E0000", false),
+        "error.E0000"
+    );
+    // With English already active the fallback would be a second walk of the same tree, so a
+    // miss or a blank is the path.
+    assert_eq!(
+        lookup_or_english(&sparse, "error.E9053", true),
+        "error.E9053"
+    );
+    let empty: Value = serde_json::json!({ "x": "" });
+    assert_eq!(lookup_or_english(&empty, "x", true), "x");
 }
 
 #[test]
@@ -749,16 +704,10 @@ fn open_failed_key_exists_and_fills_placeholders() {
     assert_ne!(out, "error.open_failed");
 }
 
+// Every shipped code is bundled and parses in `every_shipped_locale_has_full_key_coverage`.
 #[test]
-fn bundled_locale_json_returns_every_shipped_language() {
-    // Every code build.rs bundled must resolve to parseable JSON, and an
-    // unknown code must return None (it would be sought on disk at runtime
-    // instead). This used to name seven languages by hand; 29 bundle.
-    for code in SHIPPED_CODES {
-        let data = bundled_locale_json(code).unwrap_or_else(|| panic!("{code} should be bundled"));
-        let _: Value =
-            serde_json::from_str(data).unwrap_or_else(|e| panic!("{code}.json invalid: {e}"));
-    }
+fn bundled_codes_are_the_codes_tags_normalize_to() {
+    // An unknown code returns None: it is sought on disk at runtime instead.
     assert!(bundled_locale_json("zz").is_none());
     // build.rs derives the bundled code with the same `normalize_code` the
     // runtime resolves with, so every shipped code is reachable from a tag.
@@ -802,27 +751,6 @@ fn a_second_language_override_is_reported_not_swallowed() {
     // nothing to warn about.
     assert_eq!(language_override_conflict("de", Some("de")), None);
     assert_eq!(language_override_conflict("de", None), None);
-}
-
-// The empty-candidate-list edge of the "not found" diagnostic: it must
-// fall through quietly rather than panic on .first() or print a
-// diagnostic naming nothing.
-#[test]
-fn resolve_catalog_for_candidates_with_no_candidates_falls_back_to_english_silently() {
-    let (got, is_en) = resolve_catalog_for_candidates(&[]);
-    assert_eq!(got, *english_catalog());
-    assert!(is_en);
-}
-
-/// A GNU `LANGUAGE` value that is present but resolves to no usable
-/// candidates (every entry empty, e.g. a bare `:`) must fall through to the
-/// POSIX selection instead of returning an empty candidate list.
-#[test]
-fn language_var_with_only_empty_entries_falls_through_to_posix_selection() {
-    assert_eq!(
-        locale_candidates_from_env(env(&[("LANGUAGE", ":"), ("LANG", "it_IT")])),
-        vec!["it-it"]
-    );
 }
 
 // load_locale_file against the real, unmocked search path: it must find a

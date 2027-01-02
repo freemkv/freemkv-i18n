@@ -7,11 +7,11 @@
 # siblings) — and it would invert the layering besides: libfreemkv emits numeric
 # codes, this crate renders them.
 #
-# So the code list is checked in, and two tests keep it honest:
-#   * libfreemkv_error_codes_all_have_english_strings — runs everywhere,
-#     including CI, and fails if any listed code has no English string.
-#   * libfreemkv_code_list_has_not_drifted — runs wherever a sibling libfreemkv
-#     checkout exists, and fails if this file no longer matches error.rs.
+# So the code list is checked in, and two checks keep it honest:
+#   * libfreemkv_error_codes_all_have_english_strings — a test; fails if any listed
+#     code has no English string.
+#   * the error-code-drift CI job — runs this script against libfreemkv's error.rs
+#     and fails if src/error_codes.rs changes.
 #
 # Run this after adding an error code to libfreemkv, then write an English
 # string for the new code in locales/en.json AND a line in every other locale
