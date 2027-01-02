@@ -77,7 +77,22 @@
         "capture_unsafe_name": "güvenli olmayan dosya adı",
         "capture_aacs_unread": "AACS tanılama bilgileri yakalanmadı — disk şifreli ancak anahtarsız tarandı.",
         "unlocker": "Kilit açıcı: {name}",
-        "unlocker_none": "yok"
+        "unlocker_none": "yok",
+        "aacs_copy_never": "Kopyalama: hiçbir zaman izin verilmez (diskin kendi işaretine göre)",
+        "aacs_copy_once": "Kopyalama: tek nesil kopyaya izin verilir (diskin kendi işaretine göre)",
+        "aacs_copy_no_more": "Kopyalama: başka kopyaya izin verilmez (diskin kendi işaretine göre)",
+        "aacs_copy_free": "Kopyalama: izin verilir (diskin kendi işaretine göre)",
+        "aacs_copy_encrypted": "Kopyalama: kopya şifreli kalırsa izin verilir (diskin kendi işaretine göre)",
+        "aacs_copy_unknown": "Kopyalama: bilinmiyor (diskin işareti okunamıyor)",
+        "aacs_analog_reduced": "Analog çıkış: yalnızca düşürülmüş görüntü",
+        "aacs_analog_none": "Analog çıkış: izin verilmez",
+        "aacs_analog_protected": "Analog çıkış: kopya korumalı",
+        "aacs_server_titles": "Sunucu izni gerektiren başlıklar: {count}",
+        "aacs_certificate": "İçerik sertifikası: {id}",
+        "aacs_bdj_root": "BD-J kök sertifikası özeti: {hash}",
+        "aacs_revoked_hosts": "İptal edilmiş ana bilgisayar sertifikaları: {count} (liste sürümü {version})",
+        "aacs_revoked_drives": "İptal edilmiş sürücüler: {count} (liste sürümü {version})",
+        "aacs_serial": "Bu nüshanın seri numarası: {serial} (diskinizi tanımlayabilir, paylaşmayın)"
     },
     "stream": {
         "purpose": {

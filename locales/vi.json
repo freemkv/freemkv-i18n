@@ -77,7 +77,22 @@
         "capture_unsafe_name": "tên tệp không an toàn",
         "capture_aacs_unread": "Chưa ghi lại chẩn đoán AACS — đĩa đã được mã hóa nhưng được quét mà không có khóa.",
         "unlocker": "Trình mở khóa: {name}",
-        "unlocker_none": "không có"
+        "unlocker_none": "không có",
+        "aacs_copy_never": "Sao chép: không bao giờ được phép (theo cờ của chính đĩa)",
+        "aacs_copy_once": "Sao chép: cho phép một thế hệ bản sao (theo cờ của chính đĩa)",
+        "aacs_copy_no_more": "Sao chép: không cho phép thêm bản sao (theo cờ của chính đĩa)",
+        "aacs_copy_free": "Sao chép: được phép (theo cờ của chính đĩa)",
+        "aacs_copy_encrypted": "Sao chép: được phép nếu bản sao vẫn được mã hóa (theo cờ của chính đĩa)",
+        "aacs_copy_unknown": "Sao chép: không rõ (không đọc được cờ của đĩa)",
+        "aacs_analog_reduced": "Đầu ra analog: chỉ hình ảnh giảm độ phân giải",
+        "aacs_analog_none": "Đầu ra analog: không được phép",
+        "aacs_analog_protected": "Đầu ra analog: có bảo vệ chống sao chép",
+        "aacs_server_titles": "Tiêu đề cần sự cho phép của máy chủ: {count}",
+        "aacs_certificate": "Chứng chỉ nội dung: {id}",
+        "aacs_bdj_root": "Mã băm chứng chỉ gốc BD-J: {hash}",
+        "aacs_revoked_hosts": "Chứng chỉ host bị thu hồi: {count} (phiên bản danh sách {version})",
+        "aacs_revoked_drives": "Ổ đĩa bị thu hồi: {count} (phiên bản danh sách {version})",
+        "aacs_serial": "Số sê-ri của bản đĩa này: {serial} (có thể nhận dạng đĩa của bạn, đừng chia sẻ)"
     },
     "stream": {
         "purpose": {

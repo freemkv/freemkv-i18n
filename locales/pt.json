@@ -77,7 +77,22 @@
         "capture_unsafe_name": "nome de ficheiro inseguro",
         "capture_aacs_unread": "Diagnóstico AACS não capturado — o disco está encriptado, mas foi analisado sem chaves.",
         "unlocker": "Desbloqueador: {name}",
-        "unlocker_none": "nenhum"
+        "unlocker_none": "nenhum",
+        "aacs_copy_never": "Cópia: nunca permitida (segundo o indicador do próprio disco)",
+        "aacs_copy_once": "Cópia: permitida uma geração de cópias (segundo o indicador do próprio disco)",
+        "aacs_copy_no_more": "Cópia: não são permitidas mais cópias (segundo o indicador do próprio disco)",
+        "aacs_copy_free": "Cópia: permitida (segundo o indicador do próprio disco)",
+        "aacs_copy_encrypted": "Cópia: permitida se a cópia permanecer encriptada (segundo o indicador do próprio disco)",
+        "aacs_copy_unknown": "Cópia: desconhecida (não é possível ler o indicador do disco)",
+        "aacs_analog_reduced": "Saída analógica: apenas imagem reduzida",
+        "aacs_analog_none": "Saída analógica: não permitida",
+        "aacs_analog_protected": "Saída analógica: com proteção contra cópia",
+        "aacs_server_titles": "Títulos que precisam de autorização de um servidor: {count}",
+        "aacs_certificate": "Certificado de conteúdo: {id}",
+        "aacs_bdj_root": "Hash do certificado raiz BD-J: {hash}",
+        "aacs_revoked_hosts": "Certificados de host revogados: {count} (versão da lista: {version})",
+        "aacs_revoked_drives": "Unidades revogadas: {count} (versão da lista: {version})",
+        "aacs_serial": "Número de série deste exemplar: {serial} (pode identificar o seu disco, não o partilhe)"
     },
     "stream": {
         "purpose": {

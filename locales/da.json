@@ -77,7 +77,22 @@
         "capture_unsafe_name": "usikkert filnavn",
         "capture_aacs_unread": "AACS-diagnostik ikke registreret — disken er krypteret, men blev scannet uden nøgler.",
         "unlocker": "Oplåser: {name}",
-        "unlocker_none": "ingen"
+        "unlocker_none": "ingen",
+        "aacs_copy_never": "Kopiering: aldrig tilladt (ifølge diskens eget flag)",
+        "aacs_copy_once": "Kopiering: én generation af kopier tilladt (ifølge diskens eget flag)",
+        "aacs_copy_no_more": "Kopiering: ikke flere kopier tilladt (ifølge diskens eget flag)",
+        "aacs_copy_free": "Kopiering: tilladt (ifølge diskens eget flag)",
+        "aacs_copy_encrypted": "Kopiering: tilladt, hvis kopien forbliver krypteret (ifølge diskens eget flag)",
+        "aacs_copy_unknown": "Kopiering: ukendt (diskens eget flag kan ikke læses)",
+        "aacs_analog_reduced": "Analog udgang: kun reduceret billede",
+        "aacs_analog_none": "Analog udgang: ikke tilladt",
+        "aacs_analog_protected": "Analog udgang: med kopibeskyttelse",
+        "aacs_server_titles": "Titler, der kræver tilladelse fra en server: {count}",
+        "aacs_certificate": "Indholdscertifikat: {id}",
+        "aacs_bdj_root": "Hash af BD-J-rodcertifikatet: {hash}",
+        "aacs_revoked_hosts": "Tilbagekaldte værtscertifikater: {count} (listens version: {version})",
+        "aacs_revoked_drives": "Tilbagekaldte drev: {count} (listens version: {version})",
+        "aacs_serial": "Serienummer for dette eksemplar: {serial} (kan identificere din disk, del det ikke)"
     },
     "stream": {
         "purpose": {

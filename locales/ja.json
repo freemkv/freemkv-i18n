@@ -77,7 +77,22 @@
         "capture_unsafe_name": "安全でないファイル名",
         "capture_aacs_unread": "AACS 診断情報を取得できませんでした — ディスクは暗号化されていますが、キーなしでスキャンされました。",
         "unlocker": "アンロッカー: {name}",
-        "unlocker_none": "なし"
+        "unlocker_none": "なし",
+        "aacs_copy_never": "コピー: 常に禁止（ディスク自体のフラグによる）",
+        "aacs_copy_once": "コピー: 1 世代のみ許可（ディスク自体のフラグによる）",
+        "aacs_copy_no_more": "コピー: これ以上のコピーは禁止（ディスク自体のフラグによる）",
+        "aacs_copy_free": "コピー: 許可（ディスク自体のフラグによる）",
+        "aacs_copy_encrypted": "コピー: 暗号化されたままなら許可（ディスク自体のフラグによる）",
+        "aacs_copy_unknown": "コピー: 不明（ディスクのフラグを読み取れません）",
+        "aacs_analog_reduced": "アナログ出力: 解像度を下げた映像のみ",
+        "aacs_analog_none": "アナログ出力: 禁止",
+        "aacs_analog_protected": "アナログ出力: コピー防止あり",
+        "aacs_server_titles": "サーバーの許可が必要なタイトル: {count}",
+        "aacs_certificate": "コンテンツ証明書: {id}",
+        "aacs_bdj_root": "BD-J ルート証明書のハッシュ: {hash}",
+        "aacs_revoked_hosts": "失効したホスト証明書: {count}（リストのバージョン {version}）",
+        "aacs_revoked_drives": "失効したドライブ: {count}（リストのバージョン {version}）",
+        "aacs_serial": "このディスク固有のシリアル番号: {serial}（ディスクを特定できるため、共有しないでください）"
     },
     "stream": {
         "purpose": {

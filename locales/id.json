@@ -77,7 +77,22 @@
         "capture_unsafe_name": "nama berkas tidak aman",
         "capture_aacs_unread": "Diagnostik AACS tidak ditangkap — disc terenkripsi tetapi dipindai tanpa kunci.",
         "unlocker": "Pembuka kunci: {name}",
-        "unlocker_none": "tidak ada"
+        "unlocker_none": "tidak ada",
+        "aacs_copy_never": "Penyalinan: tidak pernah diizinkan (menurut penanda disc itu sendiri)",
+        "aacs_copy_once": "Penyalinan: satu generasi salinan diizinkan (menurut penanda disc itu sendiri)",
+        "aacs_copy_no_more": "Penyalinan: tidak boleh ada salinan lagi (menurut penanda disc itu sendiri)",
+        "aacs_copy_free": "Penyalinan: diizinkan (menurut penanda disc itu sendiri)",
+        "aacs_copy_encrypted": "Penyalinan: diizinkan jika salinan tetap terenkripsi (menurut penanda disc itu sendiri)",
+        "aacs_copy_unknown": "Penyalinan: tidak diketahui (penanda disc tidak dapat dibaca)",
+        "aacs_analog_reduced": "Keluaran analog: hanya gambar yang dikurangi",
+        "aacs_analog_none": "Keluaran analog: tidak diizinkan",
+        "aacs_analog_protected": "Keluaran analog: dengan perlindungan salinan",
+        "aacs_server_titles": "Judul yang memerlukan izin dari server: {count}",
+        "aacs_certificate": "Sertifikat konten: {id}",
+        "aacs_bdj_root": "Hash sertifikat akar BD-J: {hash}",
+        "aacs_revoked_hosts": "Sertifikat host yang dicabut: {count} (versi daftar {version})",
+        "aacs_revoked_drives": "Drive yang dicabut: {count} (versi daftar {version})",
+        "aacs_serial": "Nomor seri keping ini: {serial} (dapat mengidentifikasi disc Anda, jangan dibagikan)"
     },
     "stream": {
         "purpose": {

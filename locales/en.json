@@ -77,7 +77,22 @@
         "capture_unsafe_name": "unsafe file name",
         "capture_aacs_unread": "AACS diagnostics not captured — the disc is encrypted but was scanned without keys.",
         "unlocker": "Unlocker: {name}",
-        "unlocker_none": "none"
+        "unlocker_none": "none",
+        "aacs_copy_never": "Copying: never allowed (by the disc's own flag)",
+        "aacs_copy_once": "Copying: one generation of copies allowed (by the disc's own flag)",
+        "aacs_copy_no_more": "Copying: no more copies allowed (by the disc's own flag)",
+        "aacs_copy_free": "Copying: allowed (by the disc's own flag)",
+        "aacs_copy_encrypted": "Copying: allowed if the copy stays encrypted (by the disc's own flag)",
+        "aacs_copy_unknown": "Copying: unknown (the disc's own flag cannot be read)",
+        "aacs_analog_reduced": "Analog output: reduced picture only",
+        "aacs_analog_none": "Analog output: not allowed",
+        "aacs_analog_protected": "Analog output: with copy protection",
+        "aacs_server_titles": "Titles that need permission from a server: {count}",
+        "aacs_certificate": "Content certificate: {id}",
+        "aacs_bdj_root": "BD-J root certificate hash: {hash}",
+        "aacs_revoked_hosts": "Revoked host certificates: {count} (list version {version})",
+        "aacs_revoked_drives": "Revoked drives: {count} (list version {version})",
+        "aacs_serial": "Serial number of this copy: {serial} (can identify your disc, do not share it)"
     },
     "stream": {
         "purpose": {
