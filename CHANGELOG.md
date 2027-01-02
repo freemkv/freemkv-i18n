@@ -11,6 +11,10 @@
 
 - The help text for the "damaged" exit code (`usage.exit_code.damaged`) offers `--multipass` for an `iso://` output only, in every locale.
 
+### Removed
+
+- 85 keys that no freemkv code looks up, from every locale: the old `verify` and `rip` command output, most of `remux`, and a few unused `gui`, `error`, `usage` and `drive` texts. No other text changes.
+
 ## [1.8.15] — 2026-12-30
 
 ### Added
