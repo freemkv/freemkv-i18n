@@ -299,6 +299,7 @@
         "E7032": "無法產生整張光碟的解密複本（映像檔或資料夾）：光碟的一部分已加密，且現有金鑰都無法將其開啟，因此複本中仍會含有加密部分。請改為將標題擷取為 MKV，或保留加密的複本：以原始方式複製光碟（命令列使用 --raw，或在應用程式中選擇「保留加密（原始直通）」），或原樣保留來源映像檔。",
         "E7033": "已在您的金鑰來源中找到主機憑證，但沒有一個可用（已損壞或不完整）。請重新整理您的金鑰資料庫後再試一次。",
         "E7034": "此光碟的金鑰需要其磁碟區 ID（Volume ID），該 ID 只能從光碟本身讀取。請插入光碟以完成；不會再次擷取。",
+        "E7042": "This drive can't unlock this disc: it reported the disc's AACS format as incompatible. This usually means a 4K UHD (AACS 2.0) disc in a drive that only supports Blu-ray (AACS 1.0). Use a UHD-capable drive with a firmware unlocker.",
         "E7035": "金鑰服務 URL 無法使用，因此沒有傳送任何內容給該服務。請在設定中重新貼上 URL；它必須以 https:// 開頭。這並不代表此光碟沒有金鑰。",
         "E7036": "金鑰服務 token 含有無法傳送的字元，因此沒有傳送任何內容給該服務。請在設定中（或在命令列使用 --key-auth）重新貼上 token。這並不代表此光碟沒有金鑰。",
         "E7037": "找不到金鑰服務的位址，因此沒有傳送任何內容給它。請檢查設定中的金鑰服務 URL 和網路連線，然後再試一次。",
