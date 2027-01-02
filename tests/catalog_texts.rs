@@ -92,3 +92,37 @@ fn no_error_text_starts_with_its_own_error_label() {
     }
     assert!(doubled.is_empty(), "{doubled:?}");
 }
+
+// `freemkv info -v` shows what a disc's AACS files say about it. A serial number can name its
+// owner's copy, and the output is pasted into public reports: every language has the warning.
+#[test]
+fn the_facts_of_an_aacs_disc_have_a_text_in_every_language() {
+    const TEXTS: &[(&str, &[&str])] = &[
+        ("copy_never", &[]),
+        ("copy_once", &[]),
+        ("copy_no_more", &[]),
+        ("copy_free", &[]),
+        ("copy_encrypted", &[]),
+        ("copy_unknown", &[]),
+        ("analog_reduced", &[]),
+        ("analog_none", &[]),
+        ("analog_protected", &[]),
+        ("server_titles", &["{count}"]),
+        ("certificate", &["{id}"]),
+        ("bdj_root", &["{hash}"]),
+        ("revoked_hosts", &["{count}", "{version}"]),
+        ("revoked_drives", &["{count}", "{version}"]),
+        ("serial", &["{serial}"]),
+    ];
+    for (code, catalog) in catalogs() {
+        for (key, holes) in TEXTS {
+            let fact = text(&catalog, &format!("disc.aacs_{key}"));
+            for hole in *holes {
+                assert!(fact.contains(hole), "{code}: {key}: {fact}");
+            }
+        }
+        let serial = text(&catalog, "disc.aacs_serial");
+        let warning = serial.split_once("{serial}").unwrap().1;
+        assert!(warning.chars().count() > 10, "{code}: {serial}");
+    }
+}

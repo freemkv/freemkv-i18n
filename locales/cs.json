@@ -77,7 +77,22 @@
         "capture_unsafe_name": "nebezpečný název souboru",
         "capture_aacs_unread": "Diagnostika AACS nebyla zachycena — disk je šifrovaný, ale byl prohledán bez klíčů.",
         "unlocker": "Odemykač: {name}",
-        "unlocker_none": "žádný"
+        "unlocker_none": "žádný",
+        "aacs_copy_never": "Kopírování: nikdy povoleno (podle příznaku na disku)",
+        "aacs_copy_once": "Kopírování: povolena jedna generace kopií (podle příznaku na disku)",
+        "aacs_copy_no_more": "Kopírování: další kopie nejsou povoleny (podle příznaku na disku)",
+        "aacs_copy_free": "Kopírování: povoleno (podle příznaku na disku)",
+        "aacs_copy_encrypted": "Kopírování: povoleno, pokud kopie zůstane šifrovaná (podle příznaku na disku)",
+        "aacs_copy_unknown": "Kopírování: neznámo (příznak na disku nelze přečíst)",
+        "aacs_analog_reduced": "Analogový výstup: pouze zmenšený obraz",
+        "aacs_analog_none": "Analogový výstup: nepovolen",
+        "aacs_analog_protected": "Analogový výstup: s ochranou proti kopírování",
+        "aacs_server_titles": "Tituly vyžadující povolení ze serveru: {count}",
+        "aacs_certificate": "Certifikát obsahu: {id}",
+        "aacs_bdj_root": "Hash kořenového certifikátu BD-J: {hash}",
+        "aacs_revoked_hosts": "Odvolané hostitelské certifikáty: {count} (verze seznamu {version})",
+        "aacs_revoked_drives": "Odvolané mechaniky: {count} (verze seznamu {version})",
+        "aacs_serial": "Sériové číslo tohoto výtisku: {serial} (může identifikovat váš disk, nesdílejte ho)"
     },
     "stream": {
         "purpose": {

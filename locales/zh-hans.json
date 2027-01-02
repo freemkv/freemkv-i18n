@@ -77,7 +77,22 @@
         "capture_unsafe_name": "不安全的文件名",
         "capture_aacs_unread": "未采集 AACS 诊断信息 —— 光盘已加密，但扫描时未使用密钥。",
         "unlocker": "解锁器：{name}",
-        "unlocker_none": "无"
+        "unlocker_none": "无",
+        "aacs_copy_never": "复制：始终禁止（依据光盘自身的标志）",
+        "aacs_copy_once": "复制：允许一代副本（依据光盘自身的标志）",
+        "aacs_copy_no_more": "复制：不允许再复制（依据光盘自身的标志）",
+        "aacs_copy_free": "复制：允许（依据光盘自身的标志）",
+        "aacs_copy_encrypted": "复制：副本保持加密时允许（依据光盘自身的标志）",
+        "aacs_copy_unknown": "复制：未知（无法读取光盘自身的标志）",
+        "aacs_analog_reduced": "模拟输出：仅限降低分辨率的画面",
+        "aacs_analog_none": "模拟输出：不允许",
+        "aacs_analog_protected": "模拟输出：带复制保护",
+        "aacs_server_titles": "需要服务器许可的标题：{count}",
+        "aacs_certificate": "内容证书：{id}",
+        "aacs_bdj_root": "BD-J 根证书哈希：{hash}",
+        "aacs_revoked_hosts": "已吊销的主机证书：{count}（列表版本 {version}）",
+        "aacs_revoked_drives": "已吊销的驱动器：{count}（列表版本 {version}）",
+        "aacs_serial": "此张光盘的序列号：{serial}（可识别您的光盘，请勿分享）"
     },
     "stream": {
         "purpose": {

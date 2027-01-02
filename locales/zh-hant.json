@@ -77,7 +77,22 @@
         "capture_unsafe_name": "不安全的檔名",
         "capture_aacs_unread": "未擷取 AACS 診斷資訊 — 光碟已加密，但掃描時未使用金鑰。",
         "unlocker": "解鎖器：{name}",
-        "unlocker_none": "無"
+        "unlocker_none": "無",
+        "aacs_copy_never": "複製：一律禁止（依據光碟自身的旗標）",
+        "aacs_copy_once": "複製：允許一代副本（依據光碟自身的旗標）",
+        "aacs_copy_no_more": "複製：不允許再複製（依據光碟自身的旗標）",
+        "aacs_copy_free": "複製：允許（依據光碟自身的旗標）",
+        "aacs_copy_encrypted": "複製：副本保持加密時允許（依據光碟自身的旗標）",
+        "aacs_copy_unknown": "複製：未知（無法讀取光碟自身的旗標）",
+        "aacs_analog_reduced": "類比輸出：僅限降低解析度的畫面",
+        "aacs_analog_none": "類比輸出：不允許",
+        "aacs_analog_protected": "類比輸出：具防拷保護",
+        "aacs_server_titles": "需要伺服器許可的標題：{count}",
+        "aacs_certificate": "內容憑證：{id}",
+        "aacs_bdj_root": "BD-J 根憑證雜湊值：{hash}",
+        "aacs_revoked_hosts": "已撤銷的主機憑證：{count}（清單版本 {version}）",
+        "aacs_revoked_drives": "已撤銷的光碟機：{count}（清單版本 {version}）",
+        "aacs_serial": "此張光碟的序號：{serial}（可識別您的光碟，請勿分享）"
     },
     "stream": {
         "purpose": {

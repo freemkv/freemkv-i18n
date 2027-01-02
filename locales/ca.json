@@ -77,7 +77,22 @@
         "capture_unsafe_name": "nom de fitxer no segur",
         "capture_aacs_unread": "Diagnòstic AACS no capturat — el disc està xifrat però s'ha analitzat sense claus.",
         "unlocker": "Desbloquejador: {name}",
-        "unlocker_none": "cap"
+        "unlocker_none": "cap",
+        "aacs_copy_never": "Còpia: mai permesa (segons l'indicador del mateix disc)",
+        "aacs_copy_once": "Còpia: es permet una generació de còpies (segons l'indicador del mateix disc)",
+        "aacs_copy_no_more": "Còpia: no es permeten més còpies (segons l'indicador del mateix disc)",
+        "aacs_copy_free": "Còpia: permesa (segons l'indicador del mateix disc)",
+        "aacs_copy_encrypted": "Còpia: permesa si la còpia es manté xifrada (segons l'indicador del mateix disc)",
+        "aacs_copy_unknown": "Còpia: desconeguda (no es pot llegir l'indicador del disc)",
+        "aacs_analog_reduced": "Sortida analògica: només imatge reduïda",
+        "aacs_analog_none": "Sortida analògica: no permesa",
+        "aacs_analog_protected": "Sortida analògica: amb protecció contra còpia",
+        "aacs_server_titles": "Títols que necessiten permís d'un servidor: {count}",
+        "aacs_certificate": "Certificat de contingut: {id}",
+        "aacs_bdj_root": "Hash del certificat arrel BD-J: {hash}",
+        "aacs_revoked_hosts": "Certificats d'amfitrió revocats: {count} (versió de la llista: {version})",
+        "aacs_revoked_drives": "Unitats revocades: {count} (versió de la llista: {version})",
+        "aacs_serial": "Número de sèrie d'aquest exemplar: {serial} (pot identificar el vostre disc, no el compartiu)"
     },
     "stream": {
         "purpose": {

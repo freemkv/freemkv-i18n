@@ -77,7 +77,22 @@
         "capture_unsafe_name": "niebezpieczna nazwa pliku",
         "capture_aacs_unread": "Nie zebrano diagnostyki AACS — płyta jest zaszyfrowana, ale została przeskanowana bez kluczy.",
         "unlocker": "Odblokowanie: {name}",
-        "unlocker_none": "brak"
+        "unlocker_none": "brak",
+        "aacs_copy_never": "Kopiowanie: nigdy niedozwolone (według znacznika na płycie)",
+        "aacs_copy_once": "Kopiowanie: dozwolona jedna generacja kopii (według znacznika na płycie)",
+        "aacs_copy_no_more": "Kopiowanie: dalsze kopie niedozwolone (według znacznika na płycie)",
+        "aacs_copy_free": "Kopiowanie: dozwolone (według znacznika na płycie)",
+        "aacs_copy_encrypted": "Kopiowanie: dozwolone, jeśli kopia pozostanie zaszyfrowana (według znacznika na płycie)",
+        "aacs_copy_unknown": "Kopiowanie: nieznane (nie można odczytać znacznika na płycie)",
+        "aacs_analog_reduced": "Wyjście analogowe: tylko obraz o obniżonej rozdzielczości",
+        "aacs_analog_none": "Wyjście analogowe: niedozwolone",
+        "aacs_analog_protected": "Wyjście analogowe: z ochroną przed kopiowaniem",
+        "aacs_server_titles": "Tytuły wymagające zgody serwera: {count}",
+        "aacs_certificate": "Certyfikat zawartości: {id}",
+        "aacs_bdj_root": "Skrót certyfikatu głównego BD-J: {hash}",
+        "aacs_revoked_hosts": "Unieważnione certyfikaty hosta: {count} (wersja listy {version})",
+        "aacs_revoked_drives": "Unieważnione napędy: {count} (wersja listy {version})",
+        "aacs_serial": "Numer seryjny tego egzemplarza: {serial} (może zidentyfikować Twoją płytę, nie udostępniaj go)"
     },
     "stream": {
         "purpose": {

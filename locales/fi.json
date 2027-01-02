@@ -77,7 +77,22 @@
         "capture_unsafe_name": "vaarallinen tiedostonimi",
         "capture_aacs_unread": "AACS-diagnostiikkaa ei kaapattu — levy on salattu, mutta se skannattiin ilman avaimia.",
         "unlocker": "Avaaja: {name}",
-        "unlocker_none": "ei mitään"
+        "unlocker_none": "ei mitään",
+        "aacs_copy_never": "Kopiointi: ei koskaan sallittu (levyn oman merkinnän mukaan)",
+        "aacs_copy_once": "Kopiointi: yksi kopiosukupolvi sallittu (levyn oman merkinnän mukaan)",
+        "aacs_copy_no_more": "Kopiointi: lisäkopioita ei sallita (levyn oman merkinnän mukaan)",
+        "aacs_copy_free": "Kopiointi: sallittu (levyn oman merkinnän mukaan)",
+        "aacs_copy_encrypted": "Kopiointi: sallittu, jos kopio pysyy salattuna (levyn oman merkinnän mukaan)",
+        "aacs_copy_unknown": "Kopiointi: tuntematon (levyn omaa merkintää ei voi lukea)",
+        "aacs_analog_reduced": "Analoginen lähtö: vain pienennetty kuva",
+        "aacs_analog_none": "Analoginen lähtö: ei sallittu",
+        "aacs_analog_protected": "Analoginen lähtö: kopiosuojattu",
+        "aacs_server_titles": "Palvelimen luvan vaativat nimikkeet: {count}",
+        "aacs_certificate": "Sisältövarmenne: {id}",
+        "aacs_bdj_root": "BD-J-juurivarmenteen tiiviste: {hash}",
+        "aacs_revoked_hosts": "Kumotut isäntävarmenteet: {count} (luettelon versio {version})",
+        "aacs_revoked_drives": "Kumotut asemat: {count} (luettelon versio {version})",
+        "aacs_serial": "Tämän kappaleen sarjanumero: {serial} (voi yksilöidä levysi, älä jaa sitä)"
     },
     "stream": {
         "purpose": {

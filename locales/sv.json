@@ -77,7 +77,22 @@
         "capture_unsafe_name": "osäkert filnamn",
         "capture_aacs_unread": "AACS-diagnostik inte infångad — skivan är krypterad men skannades utan nycklar.",
         "unlocker": "Upplåsare: {name}",
-        "unlocker_none": "ingen"
+        "unlocker_none": "ingen",
+        "aacs_copy_never": "Kopiering: aldrig tillåten (enligt skivans egen flagga)",
+        "aacs_copy_once": "Kopiering: en generation kopior tillåten (enligt skivans egen flagga)",
+        "aacs_copy_no_more": "Kopiering: inga fler kopior tillåtna (enligt skivans egen flagga)",
+        "aacs_copy_free": "Kopiering: tillåten (enligt skivans egen flagga)",
+        "aacs_copy_encrypted": "Kopiering: tillåten om kopian förblir krypterad (enligt skivans egen flagga)",
+        "aacs_copy_unknown": "Kopiering: okänd (skivans egen flagga kan inte läsas)",
+        "aacs_analog_reduced": "Analog utgång: endast reducerad bild",
+        "aacs_analog_none": "Analog utgång: inte tillåten",
+        "aacs_analog_protected": "Analog utgång: med kopieringsskydd",
+        "aacs_server_titles": "Titlar som kräver tillstånd från en server: {count}",
+        "aacs_certificate": "Innehållscertifikat: {id}",
+        "aacs_bdj_root": "Hash för BD-J-rotcertifikatet: {hash}",
+        "aacs_revoked_hosts": "Återkallade värdcertifikat: {count} (listversion {version})",
+        "aacs_revoked_drives": "Återkallade enheter: {count} (listversion {version})",
+        "aacs_serial": "Serienummer för detta exemplar: {serial} (kan identifiera din skiva, dela det inte)"
     },
     "stream": {
         "purpose": {

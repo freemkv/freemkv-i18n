@@ -77,7 +77,22 @@
         "capture_unsafe_name": "unsicherer Dateiname",
         "capture_aacs_unread": "AACS-Diagnose nicht erfasst — die Disc ist verschlüsselt, wurde aber ohne Schlüssel gescannt.",
         "unlocker": "Entsperrer: {name}",
-        "unlocker_none": "keiner"
+        "unlocker_none": "keiner",
+        "aacs_copy_never": "Kopieren: nie erlaubt (laut Kennzeichen der Disc)",
+        "aacs_copy_once": "Kopieren: eine Kopiergeneration erlaubt (laut Kennzeichen der Disc)",
+        "aacs_copy_no_more": "Kopieren: keine weiteren Kopien erlaubt (laut Kennzeichen der Disc)",
+        "aacs_copy_free": "Kopieren: erlaubt (laut Kennzeichen der Disc)",
+        "aacs_copy_encrypted": "Kopieren: erlaubt, wenn die Kopie verschlüsselt bleibt (laut Kennzeichen der Disc)",
+        "aacs_copy_unknown": "Kopieren: unbekannt (das Kennzeichen der Disc ist nicht lesbar)",
+        "aacs_analog_reduced": "Analoge Ausgabe: nur mit verringerter Auflösung",
+        "aacs_analog_none": "Analoge Ausgabe: nicht erlaubt",
+        "aacs_analog_protected": "Analoge Ausgabe: mit Kopierschutz",
+        "aacs_server_titles": "Titel, die eine Freigabe von einem Server brauchen: {count}",
+        "aacs_certificate": "Inhaltszertifikat: {id}",
+        "aacs_bdj_root": "Hash des BD-J-Stammzertifikats: {hash}",
+        "aacs_revoked_hosts": "Gesperrte Host-Zertifikate: {count} (Listenversion {version})",
+        "aacs_revoked_drives": "Gesperrte Laufwerke: {count} (Listenversion {version})",
+        "aacs_serial": "Seriennummer dieses Exemplars: {serial} (kann Ihre Disc identifizieren, nicht weitergeben)"
     },
     "stream": {
         "purpose": {

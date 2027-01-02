@@ -77,7 +77,22 @@
         "capture_unsafe_name": "nume de fișier nesigur",
         "capture_aacs_unread": "Diagnosticul AACS nu a fost capturat — discul este criptat, dar a fost scanat fără chei.",
         "unlocker": "Deblocare: {name}",
-        "unlocker_none": "niciunul"
+        "unlocker_none": "niciunul",
+        "aacs_copy_never": "Copiere: niciodată permisă (conform indicatorului de pe disc)",
+        "aacs_copy_once": "Copiere: este permisă o generație de copii (conform indicatorului de pe disc)",
+        "aacs_copy_no_more": "Copiere: nu mai sunt permise alte copii (conform indicatorului de pe disc)",
+        "aacs_copy_free": "Copiere: permisă (conform indicatorului de pe disc)",
+        "aacs_copy_encrypted": "Copiere: permisă dacă copia rămâne criptată (conform indicatorului de pe disc)",
+        "aacs_copy_unknown": "Copiere: necunoscută (indicatorul de pe disc nu poate fi citit)",
+        "aacs_analog_reduced": "Ieșire analogică: doar imagine redusă",
+        "aacs_analog_none": "Ieșire analogică: nepermisă",
+        "aacs_analog_protected": "Ieșire analogică: cu protecție la copiere",
+        "aacs_server_titles": "Titluri care necesită permisiunea unui server: {count}",
+        "aacs_certificate": "Certificat de conținut: {id}",
+        "aacs_bdj_root": "Hash-ul certificatului rădăcină BD-J: {hash}",
+        "aacs_revoked_hosts": "Certificate de gazdă revocate: {count} (versiunea listei: {version})",
+        "aacs_revoked_drives": "Unități revocate: {count} (versiunea listei: {version})",
+        "aacs_serial": "Numărul de serie al acestui exemplar: {serial} (poate identifica discul tău, nu îl distribui)"
     },
     "stream": {
         "purpose": {

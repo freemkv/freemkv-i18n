@@ -77,7 +77,22 @@
         "capture_unsafe_name": "nom de fichier non sûr",
         "capture_aacs_unread": "Diagnostics AACS non capturés — le disque est chiffré mais a été analysé sans clés.",
         "unlocker": "Déverrouilleur : {name}",
-        "unlocker_none": "aucun"
+        "unlocker_none": "aucun",
+        "aacs_copy_never": "Copie : jamais autorisée (selon l'indicateur du disque)",
+        "aacs_copy_once": "Copie : une génération de copies autorisée (selon l'indicateur du disque)",
+        "aacs_copy_no_more": "Copie : aucune copie supplémentaire autorisée (selon l'indicateur du disque)",
+        "aacs_copy_free": "Copie : autorisée (selon l'indicateur du disque)",
+        "aacs_copy_encrypted": "Copie : autorisée si la copie reste chiffrée (selon l'indicateur du disque)",
+        "aacs_copy_unknown": "Copie : inconnue (l'indicateur du disque est illisible)",
+        "aacs_analog_reduced": "Sortie analogique : image réduite uniquement",
+        "aacs_analog_none": "Sortie analogique : non autorisée",
+        "aacs_analog_protected": "Sortie analogique : avec protection contre la copie",
+        "aacs_server_titles": "Titres nécessitant l'autorisation d'un serveur : {count}",
+        "aacs_certificate": "Certificat de contenu : {id}",
+        "aacs_bdj_root": "Empreinte du certificat racine BD-J : {hash}",
+        "aacs_revoked_hosts": "Certificats hôtes révoqués : {count} (version de la liste : {version})",
+        "aacs_revoked_drives": "Lecteurs révoqués : {count} (version de la liste : {version})",
+        "aacs_serial": "Numéro de série de cet exemplaire : {serial} (peut identifier votre disque, ne le partagez pas)"
     },
     "stream": {
         "purpose": {

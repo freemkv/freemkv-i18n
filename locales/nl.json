@@ -77,7 +77,22 @@
         "capture_unsafe_name": "onveilige bestandsnaam",
         "capture_aacs_unread": "AACS-diagnose niet vastgelegd — de disc is versleuteld maar werd zonder sleutels gescand.",
         "unlocker": "Ontgrendelaar: {name}",
-        "unlocker_none": "geen"
+        "unlocker_none": "geen",
+        "aacs_copy_never": "Kopiëren: nooit toegestaan (volgens de markering op de disc)",
+        "aacs_copy_once": "Kopiëren: één generatie kopieën toegestaan (volgens de markering op de disc)",
+        "aacs_copy_no_more": "Kopiëren: geen verdere kopieën toegestaan (volgens de markering op de disc)",
+        "aacs_copy_free": "Kopiëren: toegestaan (volgens de markering op de disc)",
+        "aacs_copy_encrypted": "Kopiëren: toegestaan als de kopie versleuteld blijft (volgens de markering op de disc)",
+        "aacs_copy_unknown": "Kopiëren: onbekend (de markering op de disc is niet leesbaar)",
+        "aacs_analog_reduced": "Analoge uitvoer: alleen verkleind beeld",
+        "aacs_analog_none": "Analoge uitvoer: niet toegestaan",
+        "aacs_analog_protected": "Analoge uitvoer: met kopieerbeveiliging",
+        "aacs_server_titles": "Titels die toestemming van een server nodig hebben: {count}",
+        "aacs_certificate": "Inhoudscertificaat: {id}",
+        "aacs_bdj_root": "Hash van het BD-J-rootcertificaat: {hash}",
+        "aacs_revoked_hosts": "Ingetrokken hostcertificaten: {count} (lijstversie {version})",
+        "aacs_revoked_drives": "Ingetrokken stations: {count} (lijstversie {version})",
+        "aacs_serial": "Serienummer van dit exemplaar: {serial} (kan uw disc identificeren, deel het niet)"
     },
     "stream": {
         "purpose": {

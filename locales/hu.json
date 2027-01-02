@@ -77,7 +77,22 @@
         "capture_unsafe_name": "nem biztonságos fájlnév",
         "capture_aacs_unread": "Az AACS-diagnosztika nem került rögzítésre — a lemez titkosított, de kulcsok nélkül lett beolvasva.",
         "unlocker": "Feloldó: {name}",
-        "unlocker_none": "nincs"
+        "unlocker_none": "nincs",
+        "aacs_copy_never": "Másolás: soha nem engedélyezett (a lemez saját jelzése szerint)",
+        "aacs_copy_once": "Másolás: egy másolatgeneráció engedélyezett (a lemez saját jelzése szerint)",
+        "aacs_copy_no_more": "Másolás: további másolat nem engedélyezett (a lemez saját jelzése szerint)",
+        "aacs_copy_free": "Másolás: engedélyezett (a lemez saját jelzése szerint)",
+        "aacs_copy_encrypted": "Másolás: engedélyezett, ha a másolat titkosított marad (a lemez saját jelzése szerint)",
+        "aacs_copy_unknown": "Másolás: ismeretlen (a lemez saját jelzése nem olvasható)",
+        "aacs_analog_reduced": "Analóg kimenet: csak csökkentett felbontású kép",
+        "aacs_analog_none": "Analóg kimenet: nem engedélyezett",
+        "aacs_analog_protected": "Analóg kimenet: másolásvédelemmel",
+        "aacs_server_titles": "Kiszolgálói engedélyt igénylő címek: {count}",
+        "aacs_certificate": "Tartalomtanúsítvány: {id}",
+        "aacs_bdj_root": "A BD-J gyökértanúsítvány hash értéke: {hash}",
+        "aacs_revoked_hosts": "Visszavont gazdatanúsítványok: {count} (a lista verziója: {version})",
+        "aacs_revoked_drives": "Visszavont meghajtók: {count} (a lista verziója: {version})",
+        "aacs_serial": "E példány sorozatszáma: {serial} (azonosíthatja a lemezedet, ne oszd meg)"
     },
     "stream": {
         "purpose": {

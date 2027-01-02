@@ -77,7 +77,22 @@
         "capture_unsafe_name": "utrygt filnavn",
         "capture_aacs_unread": "AACS-diagnostikk ble ikke fanget opp — platen er kryptert, men ble skannet uten nøkler.",
         "unlocker": "Opplåser: {name}",
-        "unlocker_none": "ingen"
+        "unlocker_none": "ingen",
+        "aacs_copy_never": "Kopiering: aldri tillatt (ifølge platens eget flagg)",
+        "aacs_copy_once": "Kopiering: én generasjon kopier tillatt (ifølge platens eget flagg)",
+        "aacs_copy_no_more": "Kopiering: ingen flere kopier tillatt (ifølge platens eget flagg)",
+        "aacs_copy_free": "Kopiering: tillatt (ifølge platens eget flagg)",
+        "aacs_copy_encrypted": "Kopiering: tillatt hvis kopien forblir kryptert (ifølge platens eget flagg)",
+        "aacs_copy_unknown": "Kopiering: ukjent (platens eget flagg kan ikke leses)",
+        "aacs_analog_reduced": "Analog utgang: bare redusert bilde",
+        "aacs_analog_none": "Analog utgang: ikke tillatt",
+        "aacs_analog_protected": "Analog utgang: med kopibeskyttelse",
+        "aacs_server_titles": "Titler som krever tillatelse fra en server: {count}",
+        "aacs_certificate": "Innholdssertifikat: {id}",
+        "aacs_bdj_root": "Hash av BD-J-rotsertifikatet: {hash}",
+        "aacs_revoked_hosts": "Tilbakekalte vertssertifikater: {count} (listeversjon {version})",
+        "aacs_revoked_drives": "Tilbakekalte stasjoner: {count} (listeversjon {version})",
+        "aacs_serial": "Serienummer for dette eksemplaret: {serial} (kan identifisere platen din, ikke del det)"
     },
     "stream": {
         "purpose": {
