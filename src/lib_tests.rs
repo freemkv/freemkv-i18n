@@ -679,7 +679,7 @@ fn open_failed_key_exists_and_fills_placeholders() {
     );
     let ph = placeholders(&val);
     assert!(
-        ph.contains(&"{device}".to_string()) && ph.contains(&"{error}".to_string()),
+        ph.contains("{device}") && ph.contains("{error}"),
         "error.open_failed must contain {{device}} and {{error}} placeholders, got: '{}'",
         val
     );
